@@ -1,3 +1,35 @@
+/* Squish animation */
+@keyframes squishPop {
+  0% {
+    transform: scale(1, 1);
+  }
+  30% {
+    transform: scale(1.3, 0.7); /* aplastado + crece */
+  }
+  60% {
+    transform: scale(0.9, 1.2); /* rebote */
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+
+/* Squish animation */
+@keyframes squishPopSpan {
+  0% {
+    transform: translate(-50%, -50%) scale(1, 1);
+  }
+  30% {
+    transform: translate(-50%, -50%) scale(1.3, 0.7); /* aplastado + crece */
+  }
+  60% {
+    transform: translate(-50%, -50%) scale(0.9, 1.2); /* rebote */
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1, 1);
+  }
+}
+
 /* 🔹 RESET */
 * {
   margin: 0;
@@ -42,10 +74,7 @@ html, body {
   font-weight: 700;
   letter-spacing: 1px;
   color: var(--green-logo);
-
-  text-shadow: 
-    1px 1px 1px rgba(0, 0, 0, 0.5);
-
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
   cursor: pointer;
   transition: transform 0.2s ease;
 }
@@ -120,6 +149,12 @@ html, body {
 .splash {
   position: absolute;
   width: 30vw;
+  user-select: none;
+  cursor: pointer;
+}
+
+.splash:hover {
+  z-index: 1000;
 }
 
 .splash img {
@@ -130,28 +165,34 @@ html, body {
 }
 
 /* Hover */
-.splash img:hover {
-  animation: squishPop 0.5s ease;
+
+.splash:hover img{
+  animation: squishPop 0.5s ease forwards;
+  transform-origin: center;
 }
 
-/* Animación combinada */
-@keyframes squishPop {
-  0% {
-    transform: scale(1, 1);
-  }
-
-  30% {
-    transform: scale(1.3, 0.7); /* aplastado + crece */
-  }
-
-  60% {
-    transform: scale(0.9, 1.2); /* rebote */
-  }
-
-  100% {
-    transform: scale(1, 1);
-  }
+.splash span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "DynaPuff", cursive;
+  color: white;
+  font-size: 3rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  transition: opacity 0.2s ease;
 }
+
+@keyframes bounceText {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50%      { transform: translate(-50%, -50%) translateY(-3px); }
+}
+
+.splash:hover span {
+  opacity: 0.7;
+  animation: squishPopSpan 0.5s ease forwards;
+}
+
 .red {
   top: 45%;
   left: 18%;
@@ -164,6 +205,10 @@ html, body {
   transform: translate(-50%, -50%);
 }
 
+.yellow span {
+  font-size: 1.5rem;
+}
+
 .blue {
   width: 35vw;
   top: 45%;
@@ -171,11 +216,19 @@ html, body {
   transform: translate(-50%, -50%);
 }
 
+.blue span {
+  top: 45%;
+}
 
 .orange {
   top: 75%;
   left: 70%;
   transform: translate(-50%, -50%);
+}
+
+.orange span {
+  top: 55%;
+  font-size: 2rem;
 }
 
 .green {
@@ -185,7 +238,10 @@ html, body {
   rotate: 20deg;
 }
 
-
+.green span {
+  top: 45%;
+  rotate: -20deg;
+}
 
 /* 🔹 FOOTER */
 .footer {
