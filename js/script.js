@@ -16,3 +16,18 @@ document.addEventListener("DOMContentLoaded", () => {
         lastScroll = currentScroll;
     });
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    const splashes = document.querySelectorAll(".splash");
+
+    splashes.forEach(splash => {
+        splash.addEventListener("click", () => {
+
+            // 🔹 Opcional: desactivar otros splashes
+            splashes.forEach(s => s.classList.remove("active"));
+
+            // 🔹 activar el clickeado
+            splash.classList.add("active");
+        });
+    });
+});
