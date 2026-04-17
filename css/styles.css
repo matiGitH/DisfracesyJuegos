@@ -203,11 +203,9 @@ body {
 }
 
 /* Click */
-
-
 .splash.active {
   transform: scale(20);
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 1s ease;
   z-index: 999;
   z-index: 999;
   pointer-events: none;
@@ -230,6 +228,7 @@ body {
   opacity: 0.7;
   animation: squishPopSpan 0.5s ease forwards;
 }
+
 
 .red {
   top: 45%;

@@ -19,7 +19,6 @@ body {
 }
 
 .splash {
-  /* 🔥 transición SIEMPRE en el estado base */
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -27,13 +26,10 @@ body {
 .splash img {
   width: 100%;
   transform-origin: center;
-
-  /* 🔥 transición SIEMPRE en el estado base */
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* 🔹 HOVER (solo si NO está activo) */
-.splash:not(.active):hover img {
+.splash:hover img {
   animation: squishPop 0.5s ease;
 }
 
