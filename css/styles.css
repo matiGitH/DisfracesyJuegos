@@ -207,7 +207,7 @@ body {
 }
 
 /* Hover */
-.splash:not(.active):hover img {
+.container:hover img {
   animation: squishPop 0.5s ease forwards;
 }
 
@@ -215,10 +215,13 @@ body {
 .splash.active {
   transform: scale(20);
   transition: transform 1s ease;
+}
+
+.container.active {
   pointer-events: none;
 }
 
-.splash span {
+.container span {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -229,9 +232,10 @@ body {
   font-size: clamp(2rem, 5vw, 3rem);
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
   transition: opacity 0.2s ease;
+  pointer-events: none;
 }
 
-.splash:hover span {
+.container:hover span {
   opacity: 0.7;
   animation: squishPopSpan 0.5s ease forwards;
 }
