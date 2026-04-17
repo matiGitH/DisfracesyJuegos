@@ -178,22 +178,31 @@ body {
   line-height: 1.5;
 }
 
-.splash {
+.container {
   position: absolute;
   width: 30vw;
   user-select: none;
   cursor: pointer;
+  z-index: 1;
 }
 
-.splash:hover {
+.container:hover {
+  z-index: 5;
+}
+
+.container.active {
   z-index: 10;
 }
 
+.splash {
+  position: relative;
+}
+
 .splash img {
+  position: relative;
   overflow: hidden;
   width: 100%;
   cursor: pointer;
-  will-change: transform;
   transition: transform 1.5s ease forwards;
 }
 
@@ -206,8 +215,6 @@ body {
 .splash.active {
   transform: scale(20);
   transition: transform 1s ease;
-  z-index: 999;
-  z-index: 999;
   pointer-events: none;
 }
 

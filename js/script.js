@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener("DOMContentLoaded", () => {
     const splashes = document.querySelectorAll(".splash");
+    const containers = document.querySelectorAll(".container");
 
     splashes.forEach(splash => {
         splash.addEventListener("click", () => {
@@ -28,6 +29,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
             // 🔹 activar el clickeado
             splash.classList.add("active");
+            
         });
     });
+
+    containers.forEach(container => {
+        container.addEventListener("click", () => {
+
+            // 🔹 Opcional: desactivar otros splashes
+            containers.forEach(c => c.classList.remove("active"));
+
+            // 🔹 activar el clickeado
+            container.classList.add("active");
+            
+        });
+    });
+
 });
