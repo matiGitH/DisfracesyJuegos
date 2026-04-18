@@ -64,23 +64,31 @@
 }
 
 :root {
-  /* 🎯 Logo colors */
+  /* Logo colors */
   --yellow-logo: #fce22f;
   --blue-logo: #24acfa;
   --red-logo: #ff1b1c;
   --green-logo: #7de42a;
 }
 
-/* 🔹 GENERAL */
+/* GENERAL */
 html, body {
   font-family: sans-serif;
   background-color: #f9fbff;
 }
 
-body {
-  padding-top: 80px;
-  overflow-x: hidden; 
+#view-main {
+    width: 100%;
+    max-height: 200vh; 
+    overflow-y: hidden;  
+    overflow-x: hidden; 
+    position: relative;
 }
+
+/* #app-wrapper {
+  
+} */
+
 
 /* NAVBAR */
 .navbar {
@@ -153,6 +161,7 @@ body {
 }
 
 .hero{
+  margin-top: 4rem;
   position: relative;
   display: flex;
   justify-content: center;
