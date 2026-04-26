@@ -28,10 +28,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
             // Click
             splash.classList.add("active");
-            document.body.classList.add("no-interaction");
-            
+            document.body.classList.add("no-interaction");  
         });
-    });
+        // When splash animation ends
+        splash.addEventListener("transitionend", (e) => {
+            // 
+            const mainView = document.getElementById("view-main");
+            mainView.style.display = "none";
+
+            // Get target id
+            const targetId = splash.dataset.target;
+
+            // 🔹 3. Get view by target id
+            const targetView = document.getElementById(targetId);
+
+            // 🔹 4. Remove hidden property
+            targetView.classList.remove("hidden");
+        });
+
+        });
 
     containers.forEach(container => {
         container.addEventListener("click", () => {
