@@ -1,3 +1,4 @@
+// Navbar scroll animation
 document.addEventListener("DOMContentLoaded", () => {
     let lastScroll = 0;
     const threshold = 8;
@@ -17,6 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
+// splashes click animation
 document.addEventListener("DOMContentLoaded", () => {
     const splashes = document.querySelectorAll(".splash");
     const containers = document.querySelectorAll(".container");
@@ -24,11 +26,9 @@ document.addEventListener("DOMContentLoaded", () => {
     splashes.forEach(splash => {
         splash.addEventListener("click", () => {
 
-            // 🔹 Opcional: desactivar otros splashes
-            splashes.forEach(s => s.classList.remove("active"));
-
-            // 🔹 activar el clickeado
+            // Click
             splash.classList.add("active");
+            document.body.classList.add("no-interaction");
             
         });
     });
@@ -36,10 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
     containers.forEach(container => {
         container.addEventListener("click", () => {
 
-            // 🔹 Opcional: desactivar otros splashes
-            containers.forEach(c => c.classList.remove("active"));
-
-            // 🔹 activar el clickeado
+            // Click
             container.classList.add("active");
             
         });
