@@ -367,13 +367,6 @@ html, body {
   rotate: -20deg;
 }
 
-/* 🔹 FOOTER */
-.footer {
-  text-align: center;
-  padding: 1rem;
-  background: #222;
-  color: white;
-}
 
 /* Css for views */
 
@@ -411,7 +404,7 @@ html, body {
 
 .view h1 {
   font-family: "DynaPuff", cursive;
-  color: white;
+  color: var(--accent-color);
   font-size: 3rem;
   font-size: clamp(2rem, 5vw, 3rem);
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
@@ -419,8 +412,8 @@ html, body {
 }
 
 #view-disfraces {
-  --accent-color:var(--blue-rgb);
-  --accent-bg:var(--blue-bg);
+  --accent-color: rgb(var(--blue-rgb));
+  --accent-bg: rgb(var(--blue-bg));
 } 
 
 .nav-blue{
@@ -432,23 +425,23 @@ html, body {
 }
 
 #view-globos {
-  --accent-color:var(--red-rgb);
-  --accent-bg:var(--red-bg);
+  --accent-color: rgb(var(--red-rgb));
+  --accent-bg: rgb(var(--red-bg));
 }
 
 #view-living {
-  --accent-color:var(--green-rgb);
-  --accent-bg:var(--green-bg);
+  --accent-color: rgb(var(--green-rgb));
+  --accent-bg: rgb(var(--green-bg));
 }
 
 #view-informacion {
-  --accent-color: var(--yellow-rgb);
-  --accent-bg:var(--yellow-bg);
+  --accent-color: rgb(var(--yellow-rgb));
+  --accent-bg:rgb(var(--yellow-bg));
 }
 
 #view-animaciones {
-  --accent-color:var(--orange-rgb);
-  --accent-bg:var(--orange-bg);
+  --accent-color:rgb(var(--orange-rgb));
+  --accent-bg:rgb(var(--orange-bg));
 }
 
 
@@ -478,4 +471,15 @@ html, body {
 #transition-overlay.fade-out {
   opacity: 0;
   pointer-events: none;
+}
+
+/* 🔹 FOOTER */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
 }

@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const overlay = document.getElementById("transition-overlay");
             const color = getComputedStyle(targetView)
                 .getPropertyValue("--accent-color");
-            overlay.style.backgroundColor = `rgb(${color})`;
+            overlay.style.backgroundColor = color;
             overlay.classList.remove("hidden");
 
             // Hide old content instantly
