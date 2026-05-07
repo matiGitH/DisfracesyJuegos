@@ -1,0 +1,288 @@
+/* GENERAL */
+body.no-interaction {
+  pointer-events: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: sans-serif;
+  background-color: #f9fbff;
+}
+
+:root {
+  /* Main colors */
+  --yellow-rgb: 252, 226, 47;
+  --blue-rgb: 36, 172, 250;
+  --red-rgb: 255, 27, 28;
+  --green-rgb: 125, 228, 42;
+  --orange-rgb: 254, 145, 76;
+  
+  --yellow-shadow-rgb: 255, 210, 60;
+  --blue-shadow-rgb: 50, 190, 255;
+  --red-shadow-rgb: 255, 60, 70;
+  --green-shadow-rgb: 37, 211, 102;
+  --orange-shadow-rgb: 255, 170, 90;
+
+  --yellow-bg: #ffec99;
+  --blue-bg:   #d8edff;
+  --red-bg:    #ffc5c5;
+  --green-bg:  #c4fcb8;
+  --orange-bg: #ffd0b5;
+
+  --accent-color: #000;
+  --accent-bg: white;
+
+  --nav-bg: white;
+  --nav-text: rgb(var(--green-rgb));
+  --nav-text2: rgb(var(--yellow-rgb));
+  --nav-wsp-bg: #22cc60;
+  --nav-wsp-border-color: rgba(0, 0, 0, 0.5);
+  --nav-wsp-color: white;
+  --nav-wsp-shadow-rgb: 37, 211, 102;
+}
+
+#splash-wrap {
+  width: 100%;
+  max-height: 200vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+
+
+.hero{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  margin-top: 4rem;
+  width: 100%;
+  min-height: 150vh;
+  height: auto;
+}
+
+.hero-text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 2rem;
+  padding: 2rem 3rem;
+  gap: 1rem;
+  height: fit-content;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+} 
+
+.hero-text p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.container {
+  position: absolute;
+  width: 30vw;
+  user-select: none;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.container:hover {
+  z-index: 5;
+}
+
+.container.active {
+  z-index: 999;
+  pointer-events: none;
+}
+
+.splash {
+  position: relative;
+}
+
+.splash img {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Hover */
+.container:hover img {
+  animation: squishPop 0.5s ease forwards;
+}
+
+/* Click */
+.splash.active {
+  transform: scale(20);
+  transition: transform 1s ease;
+}
+
+.container.active {
+  pointer-events: none;
+}
+
+.container.active span{
+  opacity: 0;
+}
+
+.container span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "DynaPuff", cursive;
+  color: white;
+  font-size: 3rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.container:hover span {
+  opacity: 0.7;
+  animation: squishPopSpan 0.5s ease forwards;
+}
+
+
+.red.container {
+  top: 45%;
+  left: 18%;
+  transform: translate(-50%, -50%);
+}
+
+.yellow.container {
+  top: 75%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+}
+
+.yellow.container span {
+  font-size: 2rem;
+}
+
+.blue.container {
+  width: 35vw;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.blue.container span {
+  top: 45%;
+}
+
+.orange.container {
+  top: 75%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+}
+
+.orange.container span {
+  top: 55%;
+  font-size: 2rem;
+}
+
+.green.container {
+  top: 50%;
+  left: 73%;
+  transform: translate(-50%, -50%);
+  rotate: 20deg;
+}
+
+.green.container span {
+  top: 45%;
+  rotate: -20deg;
+}
+
+/* 🔹 FOOTER */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+}
+
+/* CSS for transition */
+#transition-overlay {
+  position: fixed;
+
+  opacity: 1;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  pointer-events: none;
+
+  z-index: 5000;
+
+  transition: opacity 1s ease;
+}
+
+#transition-overlay.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Css for views */
+#view-main {
+  opacity: 1;
+  transition: opacity 1s ease;
+  z-index: 2;
+}
+
+#view-main.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#view-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.view {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: 150%;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: var(--accent-bg);
+}
+
+.view h1 {
+  font-family: "DynaPuff", cursive;
+  color: var(--accent-color);
+  font-size: clamp(2rem, 5vw, 5rem);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  transition: opacity 0.2s ease;
+  margin-top: 7rem;
+}

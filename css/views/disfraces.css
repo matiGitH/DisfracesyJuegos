@@ -1,0 +1,14 @@
+#view-disfraces {
+  --accent-color: rgb(var(--blue-rgb));
+  --accent-bg: rgb(var(--blue-bg));
+} 
+
+.nav-blue{
+  --nav-bg: rgb(var(--blue-rgb));
+  --nav-text: white;
+  --nav-text2: white;
+  --nav-wsp-bg: rgb(var(--blue-rgb));
+  --nav-wsp-border-color: rgba(255, 255, 255, 1);
+  --nav-wsp-color: white;
+  --nav-wsp-shadow: var(--blue-shadow-rgb)
+}

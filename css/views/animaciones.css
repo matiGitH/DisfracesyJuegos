@@ -1,0 +1,5 @@
+
+#view-animaciones {
+  --accent-color:rgb(var(--orange-rgb));
+  --accent-bg:rgb(var(--orange-bg));
+}

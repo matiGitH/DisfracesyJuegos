@@ -1,0 +1,4 @@
+#view-living {
+  --accent-color: rgb(var(--green-rgb));
+  --accent-bg: rgb(var(--green-bg));
+}

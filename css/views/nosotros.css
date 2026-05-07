@@ -1,0 +1,4 @@
+#view-nosotros {
+  --accent-color: rgb(var(--yellow-rgb));
+  --accent-bg:rgb(var(--yellow-bg));
+}

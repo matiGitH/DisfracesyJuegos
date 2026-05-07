@@ -1,0 +1,4 @@
+#view-globos {
+  --accent-color: rgb(var(--red-rgb));
+  --accent-bg: rgb(var(--red-bg));
+}
