@@ -26,35 +26,55 @@ document.addEventListener("DOMContentLoaded", () => {
     splashes.forEach(splash => {
         splash.addEventListener("click", () => {
 
-            // Click
+            // Splash is clicked
             splash.classList.add("active");
             document.body.classList.add("no-interaction");  
         });
-        // When splash animation ends
+        // When splash animation ends:
         splash.addEventListener("transitionend", (e) => {
-            // 
+            if (e.propertyName !== "transform") return;
+            
+            // put main-view on top of everything
             const mainView = document.getElementById("view-main");
-            mainView.style.display = "none";
+            mainView.style.zIndex = "1000";
 
-            // Get target id
+            // Get target view and show it
             const targetId = splash.dataset.target;
-
-            // 🔹 3. Get view by target id
             const targetView = document.getElementById(targetId);
-
-            // 🔹 4. Remove hidden property
+            const ViewContainer = document.getElementById("view-container");
             targetView.classList.remove("hidden");
+            ViewContainer.classList.remove("hidden");
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+
+            // Change nav color
+            const nav = document.querySelector(".navbar");
+            const color = targetView.getAttribute("color");
+            nav.classList.add("nav-" + color);
+
+            // fade main view from splash wrap
+            mainView.classList.add("fade-out");
+
+            // Remove no interaction body
+            document.body.classList.remove("no-interaction");  
         });
 
-        });
+    });
+
 
     containers.forEach(container => {
         container.addEventListener("click", () => {
-
             // Click
             container.classList.add("active");
-            
         });
     });
-
 });
+
+// Me queda pendiente usar este codigo. Debe ejecutarse si el usuario regresa al main page. Este código elimina la etiqueta de color del nav volviendolo a la normalidad
+// // 🔹 Limpiar clases anteriores del tipo "nav-*"
+// nav.classList.forEach(cls => {
+//     if (cls.startsWith("nav-")) {
+//         nav.classList.remove(cls);
+//     }
+// });

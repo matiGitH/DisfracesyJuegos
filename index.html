@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <div id="view-main">
+    <div id="splash-wrap">
         <!-- NAVBAR -->
         <header class="navbar">
             <div class="logo">
@@ -21,15 +21,14 @@
                     Disfraces<span>yJuegos</span>
                 </div>
             </div>
-
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#">Productos</a></li>
-                    <li><a href="#">+ Información</a></li>
-                </ul>
-            </nav>
+            <a href="https://wa.me/5491123456789" target="_blank" class="whatsapp-btn">
+                <span class="whatsapp-icon">
+                    <img src="images/wsp_icon.png" alt="WhatsApp">
+                </span>
+                <span class="whatsapp-text">Consultá!</span>
+            </a>
         </header>
-        <main>
+        <main id="view-main">
             <section class="hero">
                 <div class="hero-text">
                     <h2>¡Hacé tu evento inolvidable!</h2>
@@ -79,21 +78,21 @@
 
     <div id="transition-overlay"></div>
 
-    <div id="view-container">
-        <section class="view hidden" id="view-globos">
-            <h1 class="view-title hidden">Globos</h1>
+    <div id="view-container" class="hidden">
+        <section class="view hidden" id="view-globos" color="red">
+            <h1 class="view-title">Globos</h1>
         </section>
-        <section class="view hidden" id="view-disfraces">
-            <h1 class="view-title hidden">Disfraces</h1>
+        <section class="view hidden" id="view-disfraces" color="blue">
+            <h1 class="view-title">Disfraces</h1>
         </section>
-        <section class="view hidden" id="view-animaciones">
-            <h1 class="view-title hidden">Animaciones</h1>
+        <section class="view hidden" id="view-animaciones" color="orange">
+            <h1 class="view-title">Animaciones</h1>
         </section>
-        <section class="view hidden" id="view-living">
-            <h1 class="view-title hidden">Living</h1>
+        <section class="view hidden" id="view-living" color="green">
+            <h1 class="view-title">Living</h1>
         </section>
-        <section class="view hidden" id="view-informacion">
-            <h1 class="view-title hidden">+ Información</h1>
+        <section class="view hidden" id="view-informacion" color="yellow">
+            <h1 class="view-title">+ Información</h1>
         </section>
     </div>
 
