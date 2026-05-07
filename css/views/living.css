@@ -1,4 +1,15 @@
 #view-living {
   --accent-color: rgb(var(--green-rgb));
-  --accent-bg: rgb(var(--green-bg));
+  --accent-bg: var(--green-bg);
+}
+
+.nav-green{
+  --nav-bg: rgb(var(--green-rgb));
+  --nav-text: white;
+  --nav-text2: white;
+  --nav-ig-bg: rgb(var(--green-rgb));
+  --nav-wsp-bg: rgb(var(--green-rgb));
+  --nav-wsp-border-color: rgba(255, 255, 255, 1);
+  --nav-wsp-color: white;
+  --nav-wsp-shadow-rgb: (0,0,0);
 }

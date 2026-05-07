@@ -1,5 +1,16 @@
 
 #view-animaciones {
   --accent-color:rgb(var(--orange-rgb));
-  --accent-bg:rgb(var(--orange-bg));
+  --accent-bg: var(--orange-bg);
+}
+
+.nav-orange{
+  --nav-bg: rgb(var(--orange-rgb));
+  --nav-text: white;
+  --nav-text2: white;
+  --nav-ig-bg: rgb(var(--orange-rgb));
+  --nav-wsp-bg: rgb(var(--orange-rgb));
+  --nav-wsp-border-color: rgba(255, 255, 255, 1);
+  --nav-wsp-color: white;
+  --nav-wsp-shadow-rgb: (0,0,0);
 }
