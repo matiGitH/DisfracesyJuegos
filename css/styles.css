@@ -59,20 +59,33 @@ body.no-interaction {
 
 :root {
   /* Main colors */
-  --yellow: #fce22f;
-  --blue: #24acfa;
-  --red: #ff1b1c;
-  --green: #7de42a;
-  --orange: #fe914c;
+  --yellow-rgb: 252, 226, 47;
+  --blue-rgb: 36, 172, 250;
+  --red-rgb: 255, 27, 28;
+  --green-rgb: 125, 228, 42;
+  --orange-rgb: 254, 145, 76;
+  
+  --yellow-shadow-rgb: 255, 210, 60;
+  --blue-shadow-rgb: 50, 190, 255;
+  --red-shadow-rgb: 255, 60, 70;
+  --green-shadow-rgb: 37, 211, 102;
+  --orange-shadow-rgb: 255, 170, 90;
 
   --yellow-bg: #ffec99;
-  --blue-bg:   #bfe4ff;
+  --blue-bg:   #d8edff;
   --red-bg:    #ffc5c5;
   --green-bg:  #c4fcb8;
   --orange-bg: #ffd0b5;
 
   --accent-color: #000;
-  --accent-bg: #fff;
+  --accent-bg: white;
+
+  --nav-bg: white;
+  --nav-text: rgb(var(--green-rgb));
+  --nav-text2: rgb(var(--yellow-rgb));
+  --nav-wsp-bg: #22cc60;
+  --nav-wsp-border-color: rgba(0, 0, 0, 0.5);
+  --nav-wsp-color: white;
 }
 
 /* GENERAL */
@@ -98,7 +111,7 @@ html, body {
   align-items: center;
   width: 100%;
   padding: .5rem 2rem;
-  background: white;
+  background: var(--nav-bg);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   top: 0;
   z-index: 100;
@@ -117,10 +130,11 @@ html, body {
   font-size: 2rem;
   font-weight: 700;
   letter-spacing: 1px;
-  color: var(--green);
+  color: var(--nav-text);
   text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
   cursor: pointer;
   transition: transform 0.2s ease;
+  text-decoration: none;
 }
 
 .logo .logo-img img {
@@ -130,7 +144,7 @@ html, body {
 }
 
 .logo span {
-  color: var(--yellow);
+  color: var(--nav-text2);
 }
 
 /* interacción */
@@ -143,8 +157,8 @@ html, body {
   display: flex;
   align-items: center;
 
-  background: #22cc60;
-  color: white;
+  background: var(--nav-wsp-bg);
+  color: var(--nav-wsp-color);
   text-decoration: none;
 
   padding: .2rem 1rem;
@@ -173,7 +187,7 @@ html, body {
   position: absolute;
   inset: 0;
 
-  border: 2px solid rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--nav-wsp-border-color);
   border-radius: 999px;
 
   /* 🔹 oculto inicialmente */
@@ -363,17 +377,6 @@ html, body {
 
 /* Css for views */
 
-/* #splash-wrap {
-  opacity: 1;
-  transition: opacity 1s ease;
-  z-index: 2;
-}
-
-#splash-wrap.fade-out {
-  opacity: 0;
-  pointer-events: none;
-} */
-
 #view-main {
   opacity: 1;
   transition: opacity 1s ease;
@@ -416,27 +419,35 @@ html, body {
 }
 
 #view-disfraces {
-  --accent-color:var(--blue);
+  --accent-color:var(--blue-rgb);
   --accent-bg:var(--blue-bg);
 } 
 
+.nav-blue{
+  --nav-bg: var(--blue-rgb);
+  --nav-text: white;
+  --nav-text2: white;
+  --nav-wsp-bg: white;
+  --nav-wsp-border-color: var(--blue-rgb);
+}
+
 #view-globos {
-  --accent-color:var(--red);
+  --accent-color:var(--red-rgb);
   --accent-bg:var(--red-bg);
 }
 
 #view-living {
-  --accent-color:var(--green);
+  --accent-color:var(--green-rgb);
   --accent-bg:var(--green-bg);
 }
 
 #view-informacion {
-  --accent-color:var(--yellow);
+  --accent-color: var(--yellow-rgb);
   --accent-bg:var(--yellow-bg);
 }
 
 #view-animaciones {
-  --accent-color:var(--orange);
+  --accent-color:var(--orange-rgb);
   --accent-bg:var(--orange-bg);
 }
 
@@ -444,4 +455,27 @@ html, body {
 /* Last in the document so it has higher hierarchy */
 .hidden {
   display: none;
+}
+
+#transition-overlay {
+  position: fixed;
+
+  opacity: 1;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  pointer-events: none;
+
+  z-index: 5000;
+
+  transition: opacity 1s ease;
+}
+
+#transition-overlay.fade-out {
+  opacity: 0;
+  pointer-events: none;
 }

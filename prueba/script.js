@@ -1,7 +1,16 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const splash = document.getElementById("splash");
+document.addEventListener('DOMContentLoaded', () => {
 
-  splash.addEventListener("click", () => {
-    splash.classList.add("active");
-  });
+    const overlay = document.getElementById('transition-overlay');
+  
+    overlay.classList.remove('hidden'); 
+    
+    // Hide old content instantly
+    const main = document.getElementById('view-main');
+    if (main) {
+        main.style.display = 'none'; 
+    }
+    
+    // Start overlay fade out
+    overlay.classList.add('fade-out');
 });
+

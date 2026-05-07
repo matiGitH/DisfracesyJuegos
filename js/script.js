@@ -34,9 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
         splash.addEventListener("transitionend", (e) => {
             if (e.propertyName !== "transform") return;
             
-            // put main-view on top of everything
-            const mainView = document.getElementById("view-main");
-            mainView.style.zIndex = "1000";
 
             // Get target view and show it
             const targetId = splash.dataset.target;
@@ -45,16 +42,32 @@ document.addEventListener("DOMContentLoaded", () => {
             targetView.classList.remove("hidden");
             ViewContainer.classList.remove("hidden");
 
-            // Scroll to top
-            window.scrollTo(0, 0);
+            // Get overlay and color
+            const overlay = document.getElementById("transition-overlay");
+            const color = getComputedStyle(targetView)
+                .getPropertyValue("--accent-color");
+            overlay.style.backgroundColor = `rgb(${color})`;
+            overlay.classList.remove("hidden");
+
+            // Hide old content instantly
+            const mainView = document.getElementById("view-main");
+            mainView.style.display = "none";
 
             // Change nav color
             const nav = document.querySelector(".navbar");
-            const color = targetView.getAttribute("color");
-            nav.classList.add("nav-" + color);
+            const colorName = targetView.getAttribute("color");
+            nav.classList.add("nav-" + colorName);
 
-            // fade main view from splash wrap
-            mainView.classList.add("fade-out");
+            // Scroll to top
+            window.scrollTo(0, 0);
+                
+            setTimeout(() => {
+
+                // Start overlay fade out
+                overlay.classList.add("fade-out");
+
+            }, 500);
+
 
             // Remove no interaction body
             document.body.classList.remove("no-interaction");  
