@@ -1,13 +1,16 @@
 #view-globos {
   --accent-color: rgb(var(--red-rgb));
+  --accent-color-rgb: var(--red-rgb);
   --accent-bg: var(--red-bg);
 }
 
 .nav-red{
   --nav-bg: rgb(var(--red-rgb));
+  --nav-shadow: rgba(0, 0, 0, 0.3);
   --nav-text: white;
   --nav-text2: white;
   --nav-ig-bg: rgb(var(--red-rgb));
+  --nav-ig-shadow-rgb: (0,0,0);
   --nav-wsp-bg: rgb(var(--red-rgb));
   --nav-wsp-border-color: rgba(255, 255, 255, 1);
   --nav-wsp-color: white;

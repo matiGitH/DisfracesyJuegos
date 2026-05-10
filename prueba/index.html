@@ -1,96 +1,679 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-<title>Box Shadow Test</title>
+<title>Disfraces - Demo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
-  /* RESET */
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
+/* =========================
+   RESET
+========================= */
 
-  body {
-    min-height: 100vh;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 4rem;
+body{
+    font-family:"Nunito", sans-serif;
+    background:#eef7ff;
+    color:#18415f;
+}
 
-    background: #f4f4f4;
+/* =========================
+   VARIABLES
+========================= */
 
-    font-family: sans-serif;
-  }
+:root{
 
-  /* ===================================================== */
-  /* 🔹 BOX NORMAL (sin variables) */
-  /* ===================================================== */
+    --blue-main:#24acfa;
 
-  .box-normal {
+    --blue-soft:#dff3ff;
+    --blue-soft-2:#edf8ff;
 
-    width: 220px;
-    height: 220px;
+    --blue-dark:#1277b3;
 
-    border-radius: 24px;
+    --white:#ffffff;
 
-    background: white;
+    --shadow:
+        0 10px 30px rgba(36,172,250,.16);
 
-    /* 
-      Primer shadow:
-      sombra exterior grande y fuerte
+    --radius-xl:32px;
+    --radius-lg:24px;
+}
 
-      Segundo shadow:
-      sombra interior (inset)
-    */
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.page{
+    width:min(1200px, 92%);
+    margin:auto;
+    padding:4rem 0 6rem;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.hero{
+    text-align:center;
+    margin-bottom:2rem;
+}
+
+.hero h1{
+    font-family:"DynaPuff", cursive;
+    font-size:clamp(2.5rem, 7vw, 5rem);
+
+    color:var(--blue-main);
+
+    text-shadow:
+        0 4px 12px rgba(36,172,250,.2);
+}
+
+.hero p{
+    margin-top:1rem;
+
+    font-size:1.15rem;
+
+    color:#4d6d85;
+}
+
+/* =========================
+   PROMO BOX
+========================= */
+
+.promo-box{
+
+    margin-top:2.5rem;
+
+    background:linear-gradient(
+        135deg,
+        var(--blue-soft),
+        var(--white)
+    );
+
+    border:3px solid rgba(36,172,250,.15);
+
+    border-radius:var(--radius-xl);
+
+    padding:2rem;
+
+    display:flex;
+    gap:2rem;
+    align-items:center;
+
+    box-shadow:var(--shadow);
+}
+
+/* izquierda */
+
+.promo-left{
+    flex:1;
+}
+
+.promo-tag{
+
+    display:inline-block;
+
+    background:var(--blue-main);
+    color:white;
+
+    font-weight:800;
+
+    padding:.5rem 1rem;
+
+    border-radius:999px;
+
+    margin-bottom:1rem;
+
     box-shadow:
-      0 20px 50px rgba(128, 235, 48, 0.7),
-      inset 0 0 40px rgba(255,255,255,0.5);
+        0 8px 18px rgba(36,172,250,.25);
+}
 
-  }
+.promo-left h2{
 
-  /* ===================================================== */
-  /* 🔹 BOX CON VARIABLES */
-  /* ===================================================== */
+    font-size:2rem;
+    font-weight:800;
 
-  :root {
+    line-height:1.1;
 
-    /* color base */
-    --green-rgb: 125, 228, 42;
+    color:var(--blue-dark);
 
-    /* versión más brillante para glow/shadow */
-    --green-shadow-rgb: 128, 235, 48;
+    margin-bottom:1rem;
+}
 
-  }
+.promo-left p{
 
-  .box-var {
+    font-size:1.05rem;
+    line-height:1.6;
 
-    width: 220px;
-    height: 220px;
+    color:#54738a;
+}
 
-    border-radius: 24px;
+/* derecha */
 
-    background: white;
+.promo-right{
+
+    width:320px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:1.5rem;
 
     box-shadow:
-      0 20px 50px rgba(var(--green-shadow-rgb), 0.7),
-      inset 0 0 40px rgba(255,255,255,0.5);
+        0 10px 25px rgba(36,172,250,.14);
+}
 
-  }
+.price-box{
+    display:flex;
+    justify-content:space-between;
+
+    padding:.9rem 0;
+
+    border-bottom:2px dashed rgba(36,172,250,.12);
+}
+
+.price-box:last-child{
+    border:none;
+}
+
+.price-label{
+    font-weight:700;
+    color:#54738a;
+}
+
+.price-value{
+    font-weight:800;
+    color:var(--blue-main);
+}
+
+/* =========================
+   SEARCH SECTION
+========================= */
+
+.search-section{
+    margin-top:3rem;
+}
+
+/* buscador */
+
+.search-bar{
+
+    position:relative;
+
+    width:100%;
+}
+
+.search-bar input{
+
+    width:100%;
+
+    border:none;
+    outline:none;
+
+    background:white;
+
+    padding:1.2rem 1.5rem;
+
+    border-radius:999px;
+
+    font-size:1rem;
+
+    box-shadow:
+        0 8px 24px rgba(36,172,250,.12);
+
+    transition:.25s ease;
+}
+
+.search-bar input:focus{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(36,172,250,.2);
+}
+
+/* =========================
+   QUICK CATEGORIES
+========================= */
+
+.quick-categories{
+
+    display:flex;
+    flex-wrap:wrap;
+
+    gap:1rem;
+
+    margin-top:1.5rem;
+}
+
+.category{
+
+    background:white;
+
+    border:none;
+
+    padding:.8rem 1.2rem;
+
+    border-radius:999px;
+
+    font-family:"Nunito", sans-serif;
+    font-weight:800;
+
+    color:var(--blue-dark);
+
+    cursor:pointer;
+
+    box-shadow:
+        0 6px 18px rgba(36,172,250,.1);
+
+    transition:.25s ease;
+}
+
+.category:hover{
+
+    background:var(--blue-main);
+    color:white;
+
+    transform:translateY(-3px);
+}
+
+/* =========================
+   CARDS GRID
+========================= */
+
+.cards-grid{
+
+    margin-top:2.5rem;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap:1.5rem;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+    background:white;
+
+    border-radius:var(--radius-lg);
+
+    overflow:hidden;
+
+    box-shadow:
+        0 10px 25px rgba(36,172,250,.12);
+
+    transition:.28s ease;
+
+    cursor:pointer;
+}
+
+.card:hover{
+
+    transform:
+        translateY(-8px)
+        scale(1.02);
+
+    box-shadow:
+        0 18px 35px rgba(36,172,250,.18);
+}
+
+/* imagen */
+
+.card-image{
+
+    width:100%;
+    height:240px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #bfe7ff,
+            #e7f7ff
+        );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:4rem;
+}
+
+/* contenido */
+
+.card-content{
+    padding:1.2rem;
+}
+
+.card-title{
+
+    font-size:1.25rem;
+    font-weight:800;
+
+    color:var(--blue-dark);
+
+    margin-bottom:.6rem;
+}
+
+.card-info{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card-type{
+
+    background:var(--blue-soft);
+
+    color:var(--blue-dark);
+
+    font-size:.85rem;
+    font-weight:800;
+
+    padding:.4rem .8rem;
+
+    border-radius:999px;
+}
+
+.card-price{
+
+    font-weight:900;
+
+    color:var(--blue-main);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:850px){
+
+    .promo-box{
+        flex-direction:column;
+    }
+
+    .promo-right{
+        width:100%;
+    }
+}
 
 </style>
 </head>
-
 <body>
 
-  <div class="box-normal"></div>
+<div class="page">
 
-  <div class="box-var"></div>
+    <!-- =====================
+         TITULO
+    ====================== -->
+
+    <section class="hero">
+
+        <h1>Disfraces</h1>
+
+        <p>
+            Explorá personajes, buscá tu favorito y encontrá el disfraz ideal para tu evento ✨
+        </p>
+
+    </section>
+
+    <!-- =====================
+         PROMO BOX
+    ====================== -->
+
+    <section class="promo-box">
+
+        <div class="promo-left">
+
+            <div class="promo-tag">
+                Promos de esta semana 🎉
+            </div>
+
+            <h2>
+                Más de 80 personajes para elegir
+            </h2>
+
+            <p>
+                Tenemos disfraces clásicos, infantiles y cabezones.
+                Si no encontrás el personaje que buscás, consultanos igual 💙
+                ¡Siempre estamos agregando nuevos!
+            </p>
+
+        </div>
+
+        <div class="promo-right">
+
+            <div class="price-box">
+                <span class="price-label">
+                    Disfraces clásicos
+                </span>
+
+                <span class="price-value">
+                    desde $12.000
+                </span>
+            </div>
+
+            <div class="price-box">
+                <span class="price-label">
+                    Disfraces cabezones
+                </span>
+
+                <span class="price-value">
+                    desde $18.000
+                </span>
+            </div>
+
+            <div class="price-box">
+                <span class="price-label">
+                    Promo 2 disfraces
+                </span>
+
+                <span class="price-value">
+                    -15%
+                </span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================
+         SEARCH + CATEGORIES
+    ====================== -->
+
+    <section class="search-section">
+
+        <!-- buscador -->
+
+        <div class="search-bar">
+
+            <input
+                type="text"
+                placeholder="Buscar personaje..."
+            >
+
+        </div>
+
+        <!-- categorias -->
+
+        <div class="quick-categories">
+
+            <button class="category">
+                Princesas
+            </button>
+
+            <button class="category">
+                Superhéroes
+            </button>
+
+            <button class="category">
+                Disney
+            </button>
+
+            <button class="category">
+                TV
+            </button>
+
+            <button class="category">
+                Terror
+            </button>
+
+            <button class="category">
+                Cabezones
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- =====================
+         CARDS
+    ====================== -->
+
+    <section class="cards-grid">
+
+        <!-- CARD -->
+
+        <article class="card">
+
+            <div class="card-image">
+                🦸
+            </div>
+
+            <div class="card-content">
+
+                <h3 class="card-title">
+                    Spider-Man
+                </h3>
+
+                <div class="card-info">
+
+                    <span class="card-type">
+                        Superhéroe
+                    </span>
+
+                    <span class="card-price">
+                        $12.000
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- CARD -->
+
+        <article class="card">
+
+            <div class="card-image">
+                👑
+            </div>
+
+            <div class="card-content">
+
+                <h3 class="card-title">
+                    Elsa
+                </h3>
+
+                <div class="card-info">
+
+                    <span class="card-type">
+                        Princesa
+                    </span>
+
+                    <span class="card-price">
+                        $13.500
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- CARD -->
+
+        <article class="card">
+
+            <div class="card-image">
+                🐭
+            </div>
+
+            <div class="card-content">
+
+                <h3 class="card-title">
+                    Mickey
+                </h3>
+
+                <div class="card-info">
+
+                    <span class="card-type">
+                        Cabezón
+                    </span>
+
+                    <span class="card-price">
+                        $19.000
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- CARD -->
+
+        <article class="card">
+
+            <div class="card-image">
+                🧙
+            </div>
+
+            <div class="card-content">
+
+                <h3 class="card-title">
+                    Harry Potter
+                </h3>
+
+                <div class="card-info">
+
+                    <span class="card-type">
+                        Películas
+                    </span>
+
+                    <span class="card-price">
+                        $14.000
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</div>
 
 </body>
 </html>

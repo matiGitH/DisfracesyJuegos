@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DisfracesyJuegos</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
     </style>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/navbar.css">
@@ -51,45 +51,42 @@
                 </div>
                 <div class="red container">
                     <div class="splash" data-target="view-globos">
-                        <img src="images\red_splash.png" alt="">
+                        <img src="images\splashes\red_splash.png" alt="">
                     </div>
                     <span>Globos</span>
                 </div>
                 <div class="yellow container">
                     <div class="splash" data-target="view-nosotros">
-                        <img src="images\yellow_splash.png" alt="">
+                        <img src="images\splashes\yellow_splash.png" alt="">
                     </div>
                     <span>Nosotros</span>
                 </div>
                 <div class="blue container">
                     <div class="splash" data-target="view-disfraces">
-                        <img src="images\blue_splash.png" alt="">                   
+                        <img src="images\splashes\blue_splash.png" alt="">                   
                     </div>
                     <span>Disfraces</span>
                 </div>
                 <div class="orange container">
                     <div class="splash" data-target="view-animaciones">
-                        <img src="images\orange_splash.png" alt="">
+                        <img src="images\splashes\orange_splash.png" alt="">
                     </div>
                     <span>Animaciones</span>
                 </div>
                 <div class="green container">
                     <div class="splash" data-target="view-living">
-                        <img src="images\green_splash.png" alt="">
+                        <img src="images\splashes\green_splash.png" alt="">
                     </div>
                     <span>Living</span>
                 </div>
             </section>
         </main>
 
-
         <!-- FOOTER -->
         <footer class="footer">
             <p>© 2026 - DisfracesyJuegos</p>
         </footer>
-
     </div>
-
 
     <div id="transition-overlay" class="hidden"></div>
 
@@ -98,7 +95,115 @@
             <h1 class="view-title">Globos</h1>
         </section>
         <section class="view hidden" id="view-disfraces" color="blue">
-            <h1 class="view-title">Disfraces</h1>
+            <section class="dis-hero">
+                <h1 class="view-title">Disfraces</h1>
+                <p class="dis-hero-subtitle">
+                    Encontrá tu personaje favorito entre nuestros 80+ disfraces infantiles.
+                </p>
+                <div class="dis-promo-box">
+                    <h2 class="dis-promo-title">
+                        Promos y precios ✨
+                    </h2>
+                    <div class="dis-promo-list">
+                        <div class="dis-promo-item">
+                            <div class="dis-promo-icon">
+                                🎉
+                            </div>
+                            <div class="dis-promo-text">
+                                <strong>Disfraces clásicos</strong><br>
+                                $45.000
+                            </div>
+                        </div>
+                        <div class="dis-promo-item">
+                            <div class="dis-promo-icon">
+                                🎪
+                            </div>
+                            <div class="dis-promo-text">
+                                <strong>Disfraces cabezones</strong><br>
+                                $65.000
+                            </div>
+                        </div>
+                        <div class="dis-promo-item">
+                            <div class="dis-promo-icon">
+                                🗓️
+                            </div>
+                            <div class="dis-promo-text">
+                                <strong>Promoción del mes:</strong><br>
+                                2 disfraces cabezones por $110.000
+                            </div>
+                        </div>
+                        <div class="dis-promo-item">
+                            <div class="dis-promo-icon">
+                                💬
+                            </div>
+                            <div class="dis-promo-text">
+                                ¿Tenés alguna duda?<br>
+                                <strong>Consultanos por nuestras redes.</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="dis-promo-cta">
+                        Consultar disponibilidad
+                    </a>
+
+                </div>
+
+            </section>
+            <section class="search-section">
+
+            <!-- buscador -->
+
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar personaje...">
+            </div>
+
+            <!-- categorias -->
+            <div class="quick-categories">
+                <button class="category">Princesas</button>
+                <button class="category">Superhéroes</button>
+                <button class="category">Disney</button>
+                <button class="category">Dibujitos</button>
+                <button class="category">Cabezones</button>
+                <button class="category">Tendencia</button>
+                <button class="category">Clásicos</button>
+                <button class="category">Animalitos</button>
+            </div>
+        </section>
+
+        <!-- CARDS -->
+
+        <section class="cards-grid">
+
+            <article class="card">
+                <div class="card-image">🦸</div>
+                <div class="card-content">
+                    <h3 class="card-title">Spider-Man</h3>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-image">🦸</div>
+                <div class="card-content">
+                    <h3 class="card-title">Spider-Man</h3>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-image">🦸</div>
+                <div class="card-content">
+                    <h3 class="card-title">Spider-Man</h3>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-image">🦸</div>
+                <div class="card-content">
+                    <h3 class="card-title">Spider-Man</h3>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-image">🦸</div>
+                <div class="card-content">
+                    <h3 class="card-title">Spider-Man</h3>
+                </div>
+            </article>
         </section>
         <section class="view hidden" id="view-animaciones" color="orange">
             <h1 class="view-title">Animaciones</h1>
@@ -112,6 +217,7 @@
     </div>
 
     <script src="js/script.js"></script>
+    <script src="js/disfraces.js"></script>
 
 
 

@@ -8,7 +8,7 @@
   width: 100%;
   padding: .5rem 2rem;
   background: var(--nav-bg);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px var(--nav-shadow);
   top: 0;
   z-index: 100;
   transition: transform 0.3s ease;
@@ -31,6 +31,7 @@
   cursor: pointer;
   transition: transform 0.2s ease;
   text-decoration: none;
+  user-select: none;
 }
 
 .logo .logo-img img {
@@ -68,7 +69,7 @@
 
   font: 500 1rem "Poppins", sans-serif;
 
-  box-shadow: 0 4px 10px rgba(var(--nav-wsp-shadow-rgb), 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 3px 7px rgba(var(--nav-ig-shadow-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 
   transition: all 0.25s ease;
   margin-right: 1rem;
@@ -76,7 +77,7 @@
 
 .instagram-btn:hover {
   transform: scale(1.08);
-  box-shadow: 0 6px 14px rgba(var(--nav-wsp-shadow-rgb), 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 10px rgba(var(--nav-ig-shadow-hover-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 }
 
 .instagram-btn::before {
@@ -130,7 +131,7 @@
 
   font: 500 1rem "Poppins", sans-serif;
 
-  box-shadow: 0 4px 10px rgba(var(--nav-wsp-shadow-rgb), 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 3px 7px rgba(var(--nav-wsp-shadow-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 
   transition: all 0.25s ease;
   margin-right: 1rem;
@@ -138,7 +139,7 @@
 
 .whatsapp-btn:hover {
   transform: scale(1.08);
-  box-shadow: 0 6px 14px rgba(var(--nav-wsp-shadow-rgb), 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 10px rgba(var(--nav-wsp-shadow-hover-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 }
 
 .whatsapp-btn::before {

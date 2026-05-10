@@ -1,13 +1,16 @@
 #view-nosotros {
   --accent-color: rgb(var(--yellow-rgb));
+  --accent-color-rgb: var(--yellow-rgb);
   --accent-bg: var(--yellow-bg);
 }
 
 .nav-yellow{
   --nav-bg: rgb(var(--yellow-rgb));
+  --nav-shadow: rgba(0, 0, 0, 0.3);
   --nav-text: white;
   --nav-text2: white;
   --nav-ig-bg: rgb(var(--yellow-rgb));
+  --nav-ig-shadow-rgb: (0,0,0);
   --nav-wsp-bg: rgb(var(--yellow-rgb));
   --nav-wsp-border-color: rgba(255, 255, 255, 1);
   --nav-wsp-color: white;

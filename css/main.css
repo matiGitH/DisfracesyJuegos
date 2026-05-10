@@ -33,22 +33,28 @@ html, body {
   --orange-shadow-rgb: 255, 170, 90;
 
   --yellow-bg: #ffec99;
-  --blue-bg:   #d9efff;
+  --blue-bg:   #f7fbff;
   --red-bg:    #ffc5c5;
   --green-bg:  #c4fcb8;
   --orange-bg: #ffd0b5;
 
   --accent-color: #000;
+  --accent-color-rgb: 0, 0, 0;
   --accent-bg: white;
 
   --nav-bg: white;
+  --nav-shadow: rgba(0, 0, 0, 0.1);
   --nav-text: rgb(var(--green-rgb));
   --nav-text2: rgb(var(--yellow-rgb));
   --nav-ig-bg: #ff2d95;
+  --nav-ig-shadow-rgba: 255, 45, 149, 0.4;
+  --nav-ig-shadow-hover-rgba: 255, 45, 149, 0.6;
   --nav-wsp-bg: #22cc60;
   --nav-wsp-border-color: rgba(0, 0, 0, 0.5);
   --nav-wsp-color: white;
-  --nav-wsp-shadow-rgb: 37, 211, 102;
+  --nav-wsp-shadow-rgba: 37, 211, 102, 0.4;
+  --nav-wsp-shadow-hover-rgba: 37, 211, 102, 0.6;
+  --nav-links-inset-opacity: 0.3;
 }
 
 #splash-wrap {
@@ -273,17 +279,17 @@ html, body {
   left: 0;
   display: flex;
   width: 100%;
-  height: 150%;
+  height: fit-content;
   justify-content: center;
   align-items: flex-start;
   background-color: var(--accent-bg);
 }
 
 .view h1 {
-  font-family: "DynaPuff", cursive;
   color: var(--accent-color);
-  font-size: clamp(2rem, 5vw, 5rem);
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  font-size: 6rem;
+  text-shadow: 0 5px 15px rgba(var(--accent-color-rgb), 0.15);
   transition: opacity 0.2s ease;
-  margin-top: 7rem;
+  margin-top: 6.5rem;
+  text-shadow: 0 5px 15px rgba(var(--blue-rgb),0.15);
 }
