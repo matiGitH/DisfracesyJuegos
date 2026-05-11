@@ -418,6 +418,18 @@ const costumes = [
     }
 ];
 
+const popupOverlay =
+    document.querySelector(".popup-overlay");
+
+const popupImage =
+    document.querySelector(".popup-image img");
+
+const popupTitle =
+    document.querySelector(".popup-title");
+
+const relatedGrid =
+    document.querySelector(".related-grid");
+
 const cardsGrid = document.querySelector(".cards-grid");
 
 
@@ -450,6 +462,12 @@ costumes.forEach(costume => {
 
     // agregar card
     cardsGrid.appendChild(card);
+
+    // click en card
+    card.addEventListener("click", () => {
+
+    openPopup(costume);
+    });
 });
 
 
@@ -565,3 +583,90 @@ function normalize(text) {
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "");
 }
+
+function openPopup(costume){
+
+    // imagen
+    popupImage.src = costume.image;
+
+    // título
+    popupTitle.textContent = costume.name;
+
+    // limpiar relacionados
+    relatedGrid.innerHTML = "";
+
+    // buscar relacionados
+    const related = costumes.filter(other => {
+
+        // evitar mismo personaje
+        if(other === costume) return false;
+
+        // tags compartidos
+        const sharedTags =
+            other.tags.filter(tag =>
+                costume.tags.includes(tag)
+            );
+
+        return sharedTags.length >= 2;
+    });
+
+    // crear relacionados
+    related.forEach(other => {
+
+        const relatedCard =
+            document.createElement("div");
+
+        relatedCard.classList.add(
+            "related-card"
+        );
+
+        relatedCard.innerHTML = `
+            <img src="${other.image}">
+            <p>${other.name}</p>
+        `;
+
+        // abrir relacionado
+        relatedCard.addEventListener(
+            "click",
+            () => openPopup(other)
+        );
+
+        relatedGrid.appendChild(
+            relatedCard
+        );
+    });
+
+    // mostrar popup
+    popupOverlay.classList.remove(
+        "hidden"
+    );
+    // evitar scroll del fondo
+    document.body.style.overflow = "hidden";
+    // ocultar nav
+    document.querySelector("header").classList.add("nav-hidden");
+}
+
+const popupClose =
+    document.querySelector(".popup-close");
+
+popupClose.addEventListener("click", () => {
+
+    popupOverlay.classList.add("hidden");
+    // permitir scroll del fondo
+    document.body.style.overflow = "auto";
+    // mostrar nav
+    document.querySelector("header").classList.remove("nav-hidden");
+});
+
+// cerrar popup al hacer click fuera del contenido
+popupOverlay.addEventListener("click", (e) => {
+
+    if(e.target === popupOverlay){
+
+        popupOverlay.classList.add("hidden");
+        // permitir scroll del fondo
+        document.body.style.overflow = "auto";
+        // mostrar nav
+        document.querySelector("header").classList.remove("nav-hidden");
+    }
+});

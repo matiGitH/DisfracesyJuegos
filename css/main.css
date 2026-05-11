@@ -5,6 +5,7 @@ body.no-interaction {
 
 .hidden {
   display: none !important;
+  pointer-events: none;
 }
 
 * {
