@@ -32,12 +32,6 @@ html, body {
   --green-shadow-rgb: 37, 211, 102;
   --orange-shadow-rgb: 255, 170, 90;
 
-  --yellow-bg: #ffec99;
-  --blue-bg:   #f7fbff;
-  --red-bg:    #ffc5c5;
-  --green-bg:  #c4fcb8;
-  --orange-bg: #ffd0b5;
-
   --accent-color: #000;
   --accent-color-rgb: 0, 0, 0;
   --accent-bg: white;

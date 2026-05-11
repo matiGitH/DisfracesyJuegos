@@ -13,13 +13,13 @@ const costumes = [
     {
         name: "Ana",
         image: "images/disfraces/ana-cabezon.jpg",
-        tags: ["frozen","anna","disney","princesas","clasicos","tendencia"]
+        tags: ["frozen","anna","disney","princesas","tendencia"]
     },
 
     {
         name: "Ana",
         image: "images/disfraces/ana.jpg",
-        tags: ["frozen","anna","disney","princesas","clasicos","tendencia"]
+        tags: ["frozen","anna","disney","princesas","tendencia"]
     },
     {
         name: "Axel",
@@ -29,7 +29,7 @@ const costumes = [
     {
         name: "Bartolito",
         image: "images/disfraces/bartolito.jpg",
-        tags: ["granja de zenon", "zenon","dibujitos","animales","clasicos"]
+        tags: ["granja de zenon", "zenon","dibujitos","animales"]
     },
     {
         name: "Batman",
@@ -109,7 +109,7 @@ const costumes = [
     {
         name: "Darth Vader",
         image: "images/disfraces/darth-vader.jpg",
-        tags: ["star wars","villano", "clasicos"]
+        tags: ["star wars","villano"]
     },
     {
         name: "Deriva",
@@ -174,7 +174,7 @@ const costumes = [
     {
         name: "Jazmín",
         image: "images/disfraces/jazmin.jpg",
-        tags: ["aladdin", "aladin", "disney", "princesas", "clasicos"]
+        tags: ["aladdin", "aladin", "disney", "princesas"]
     },
     {
         name: "Jessie",
@@ -224,7 +224,7 @@ const costumes = [
     {
         name: "Merlín",
         image: "images/disfraces/merlin.jpg",
-        tags: ["mago", "clasicos", "disney"]
+        tags: ["mago", "disney"]
     },
     {
         name: "Merlina",
@@ -319,7 +319,7 @@ const costumes = [
     {
         name: "Pocoyó",
         image: "images/disfraces/pocoyo.jpg",
-        tags: ["dibujitos", "clasicos"]
+        tags: ["dibujitos"]
     },
     {
         name: "Power Ranger",
