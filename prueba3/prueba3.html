@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Globos - Preview</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+    --red-rgb: 255, 27, 28;
+
+    --accent-color:
+        rgb(var(--red-rgb));
+
+    --accent-color-rgb:
+        var(--red-rgb);
+
+    --accent-soft:
+        #fff4f4;
+
+    --accent-soft-2:
+        #ffe8e8;
+
+    --dark-red:
+        #b31217;
+
+    --text:
+        #2a2a2a;
+
+    --card-bg:
+        rgba(255,255,255,.8);
+
+    --shadow:
+        0 12px 30px rgba(var(--accent-color-rgb), .10);
+
+    --shadow-hover:
+        0 18px 40px rgba(var(--accent-color-rgb), .18);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #fff,
+            #fff7f7
+        );
+
+    color:var(--text);
+
+    overflow-x:hidden;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.page{
+
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    width:min(1250px, 94%);
+    margin-top:3rem;
+
+    display:grid;
+    grid-template-columns:
+        1.1fr .9fr;
+
+    gap:3rem;
+
+    align-items:center;
+}
+
+.hero-text h1{
+
+    font-size:
+        clamp(3rem, 7vw, 5.5rem);
+
+    line-height:.95;
+
+    color:var(--accent-color);
+
+    margin-bottom:1.2rem;
+}
+
+.hero-text p{
+
+    font-size:1.15rem;
+
+    line-height:1.7;
+
+    max-width:650px;
+
+    color:#555;
+}
+
+.hero-buttons{
+
+    margin-top:2rem;
+
+    display:flex;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.hero-btn{
+
+    border:none;
+    outline:none;
+
+    padding:1rem 1.6rem;
+
+    border-radius:999px;
+
+    font-family:inherit;
+    font-size:1rem;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+}
+
+.hero-btn.primary{
+
+    background:var(--accent-color);
+    color:white;
+
+    box-shadow:
+        0 10px 25px rgba(var(--accent-color-rgb), .25);
+}
+
+.hero-btn.secondary{
+
+    background:white;
+    color:var(--accent-color);
+
+    border:2px solid rgba(var(--accent-color-rgb), .18);
+}
+
+.hero-btn:hover{
+
+    transform:
+        translateY(-4px)
+        scale(1.02);
+}
+
+.hero-image{
+
+    position:relative;
+}
+
+.hero-image-box{
+
+    aspect-ratio:1 / 1;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .12),
+            rgba(var(--accent-color-rgb), .03)
+        );
+
+    border:
+        2px solid rgba(var(--accent-color-rgb), .08);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:2rem;
+    font-weight:700;
+    color:var(--accent-color);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+}
+
+/* =========================
+   PROMOS
+========================= */
+
+.promos{
+
+    width:min(1250px, 94%);
+    margin-top:4rem;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap:1.3rem;
+}
+
+.promo-card{
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:1.8rem;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.promo-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:6px;
+
+    background:var(--accent-color);
+}
+
+.promo-card:hover{
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:var(--shadow-hover);
+}
+
+.promo-badge{
+
+    display:inline-flex;
+
+    padding:.45rem .8rem;
+
+    border-radius:999px;
+
+    background:
+        rgba(var(--accent-color-rgb), .10);
+
+    color:var(--accent-color);
+
+    font-size:.85rem;
+    font-weight:700;
+
+    margin-bottom:1rem;
+}
+
+.promo-title{
+
+    font-size:1.45rem;
+    font-weight:700;
+
+    margin-bottom:.8rem;
+}
+
+.promo-price{
+
+    font-size:2rem;
+    font-weight:800;
+
+    color:var(--accent-color);
+
+    margin-bottom:.8rem;
+}
+
+.promo-desc{
+
+    line-height:1.6;
+    color:#666;
+}
+
+/* =========================
+   QUICK NAV
+========================= */
+
+.quick-nav{
+
+    width:min(1250px, 94%);
+    margin-top:4rem;
+
+    display:flex;
+    gap:1rem;
+
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.quick-btn{
+
+    border:none;
+    outline:none;
+
+    background:white;
+
+    padding:1rem 1.3rem;
+
+    border-radius:999px;
+
+    font-family:inherit;
+    font-weight:700;
+
+    color:var(--accent-color);
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 20px rgba(var(--accent-color-rgb), .08);
+
+    transition:.25s ease;
+}
+
+.quick-btn:hover{
+
+    background:var(--accent-color);
+    color:white;
+
+    transform:
+        translateY(-3px);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.balloon-section{
+
+    width:min(1250px, 94%);
+    margin-top:5rem;
+}
+
+.section-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+
+    gap:2rem;
+
+    margin-bottom:1.8rem;
+}
+
+.section-title{
+
+    font-size:2.5rem;
+    font-weight:800;
+
+    color:var(--accent-color);
+}
+
+.section-prices{
+
+    display:flex;
+    gap:.8rem;
+    flex-wrap:wrap;
+}
+
+.price-tag{
+
+    background:white;
+
+    padding:.8rem 1rem;
+
+    border-radius:16px;
+
+    font-weight:700;
+
+    box-shadow:
+        0 8px 18px rgba(var(--accent-color-rgb), .08);
+}
+
+.price-tag strong{
+
+    color:var(--accent-color);
+}
+
+/* =========================
+   HORIZONTAL GALLERY
+========================= */
+
+.gallery{
+
+    display:flex;
+    gap:1.2rem;
+
+    overflow-x:auto;
+
+    scroll-snap-type:x mandatory;
+
+    padding-bottom:.5rem;
+}
+
+.gallery::-webkit-scrollbar{
+
+    height:10px;
+}
+
+.gallery::-webkit-scrollbar-thumb{
+
+    background:
+        rgba(var(--accent-color-rgb), .2);
+
+    border-radius:999px;
+}
+
+.gallery-card{
+
+    min-width:280px;
+
+    scroll-snap-align:start;
+
+    background:white;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s ease;
+
+    flex-shrink:0;
+}
+
+.gallery-card:hover{
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:var(--shadow-hover);
+}
+
+.gallery-image{
+
+    aspect-ratio:1 / 1;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .16),
+            rgba(var(--accent-color-rgb), .05)
+        );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:var(--accent-color);
+
+    font-weight:700;
+    font-size:1.1rem;
+}
+
+.gallery-content{
+
+    padding:1.2rem;
+}
+
+.gallery-content h3{
+
+    font-size:1.2rem;
+    margin-bottom:.4rem;
+}
+
+.gallery-content p{
+
+    color:#666;
+    line-height:1.5;
+}
+
+/* =========================
+   EVENTS
+========================= */
+
+.events{
+
+    width:min(1250px, 94%);
+    margin-top:6rem;
+}
+
+.events-title{
+
+    text-align:center;
+
+    font-size:3rem;
+    font-weight:800;
+
+    color:var(--accent-color);
+
+    margin-bottom:1rem;
+}
+
+.events-subtitle{
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:0 auto 2.5rem;
+
+    line-height:1.7;
+    color:#666;
+}
+
+.events-gallery{
+
+    display:flex;
+    gap:1.5rem;
+
+    overflow-x:auto;
+
+    padding-bottom:1rem;
+}
+
+.event-card{
+
+    min-width:380px;
+
+    border-radius:34px;
+
+    overflow:hidden;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    flex-shrink:0;
+}
+
+.event-image{
+
+    aspect-ratio:16 / 10;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .16),
+            rgba(var(--accent-color-rgb), .04)
+        );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:var(--accent-color);
+
+    font-size:1.2rem;
+    font-weight:700;
+}
+
+.event-content{
+
+    padding:1.5rem;
+}
+
+.event-content h3{
+
+    margin-bottom:.6rem;
+    font-size:1.3rem;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.final-cta{
+
+    width:min(1100px, 92%);
+    margin:6rem auto;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--accent-color),
+            #ff5d5d
+        );
+
+    border-radius:42px;
+
+    padding:4rem 2rem;
+
+    text-align:center;
+
+    color:white;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.final-cta::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255,255,255,.2),
+            transparent 40%
+        );
+}
+
+.final-cta h2{
+
+    font-size:
+        clamp(2.2rem, 5vw, 4rem);
+
+    line-height:1;
+
+    margin-bottom:1rem;
+
+    position:relative;
+}
+
+.final-cta p{
+
+    position:relative;
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.7;
+
+    opacity:.95;
+}
+
+.final-cta button{
+
+    position:relative;
+
+    margin-top:2rem;
+
+    border:none;
+    outline:none;
+
+    padding:1rem 1.8rem;
+
+    border-radius:999px;
+
+    background:white;
+
+    color:var(--accent-color);
+
+    font-family:inherit;
+    font-size:1rem;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+}
+
+.final-cta button:hover{
+
+    transform:
+        translateY(-4px)
+        scale(1.03);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:950px){
+
+    .hero{
+
+        grid-template-columns:1fr;
+    }
+
+    .section-header{
+
+        flex-direction:column;
+        align-items:flex-start;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<main class="page">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                Globos<br>
+                para cada fiesta
+            </h1>
+
+            <p>
+                Globos con helio, metalizados, personalizados, transparentes con confetti y mucho más. Elegí el estilo que más te guste y armá una decoración inolvidable.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="hero-btn primary">
+                    Ver promociones
+                </button>
+
+                <button class="hero-btn secondary">
+                    Consultar por WhatsApp
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-image-box">
+                IMAGEN PRINCIPAL
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROMOS -->
+
+    <section class="promos">
+
+        <article class="promo-card">
+
+            <div class="promo-badge">
+                MÁS PEDIDO
+            </div>
+
+            <h3 class="promo-title">
+                10 metalizados
+            </h3>
+
+            <div class="promo-price">
+                $8.000
+            </div>
+
+            <p class="promo-desc">
+                Perfectos para cumpleaños y decoraciones rápidas. Elegí colores surtidos.
+            </p>
+
+        </article>
+
+        <article class="promo-card">
+
+            <div class="promo-badge">
+                COMBO
+            </div>
+
+            <h3 class="promo-title">
+                Deco completa
+            </h3>
+
+            <div class="promo-price">
+                Desde $25.000
+            </div>
+
+            <p class="promo-desc">
+                Mix de globos metalizados, transparentes y números gigantes.
+            </p>
+
+        </article>
+
+        <article class="promo-card">
+
+            <div class="promo-badge">
+                LIQUIDACIÓN
+            </div>
+
+            <h3 class="promo-title">
+                Globos especiales
+            </h3>
+
+            <div class="promo-price">
+                Oferta única
+            </div>
+
+            <p class="promo-desc">
+                Diseños únicos y modelos limitados a precios rebajados.
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- QUICK NAV -->
+
+    <section class="quick-nav">
+
+        <button class="quick-btn" data-target="latex">
+            Latex
+        </button>
+
+        <button class="quick-btn" data-target="metalizados">
+            Metalizados
+        </button>
+
+        <button class="quick-btn" data-target="cristal">
+            Cristal
+        </button>
+
+        <button class="quick-btn" data-target="letras">
+            Letras
+        </button>
+
+        <button class="quick-btn" data-target="gigantes">
+            Números gigantes
+        </button>
+
+    </section>
+
+    <!-- LATEX -->
+
+    <section class="balloon-section" id="latex">
+
+        <div class="section-header">
+
+            <div>
+                <h2 class="section-title">
+                    Latex
+                </h2>
+            </div>
+
+            <div class="section-prices">
+
+                <div class="price-tag">
+                    <strong>Con helio:</strong> $3.500
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO LATEX</div>
+                <div class="gallery-content">
+                    <h3>Colores clásicos</h3>
+                    <p>Ideal para cumpleaños y decoraciones simples.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO LATEX</div>
+                <div class="gallery-content">
+                    <h3>Mix pastel</h3>
+                    <p>Combinaciones suaves y modernas.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO LATEX</div>
+                <div class="gallery-content">
+                    <h3>Fiestas infantiles</h3>
+                    <p>Decoraciones coloridas y alegres.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- METALIZADOS -->
+
+    <section class="balloon-section" id="metalizados">
+
+        <div class="section-header">
+
+            <div>
+                <h2 class="section-title">
+                    Metalizados
+                </h2>
+            </div>
+
+            <div class="section-prices">
+
+                <div class="price-tag">
+                    <strong>Sin helio:</strong> $900
+                </div>
+
+                <div class="price-tag">
+                    <strong>Con helio:</strong> $7.500
+                </div>
+
+                <div class="price-tag">
+                    <strong>Mensaje:</strong> +$1.000
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO METALIZADO</div>
+                <div class="gallery-content">
+                    <h3>Estrella</h3>
+                    <p>Perfectos para destacar mesas y fondos.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO METALIZADO</div>
+                <div class="gallery-content">
+                    <h3>Corazón</h3>
+                    <p>Muy pedidos para regalos y sorpresas.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO METALIZADO</div>
+                <div class="gallery-content">
+                    <h3>Personalizados</h3>
+                    <p>Agregá nombres o mensajes especiales.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CRISTAL -->
+
+    <section class="balloon-section" id="cristal">
+
+        <div class="section-header">
+
+            <div>
+                <h2 class="section-title">
+                    Cristal transparente
+                </h2>
+            </div>
+
+            <div class="section-prices">
+
+                <div class="price-tag">
+                    <strong>Con helio:</strong> $3.500
+                </div>
+
+                <div class="price-tag">
+                    <strong>Confetti:</strong> +$1.000
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO CRISTAL</div>
+                <div class="gallery-content">
+                    <h3>Con confetti</h3>
+                    <p>Uno de los estilos más modernos y elegantes.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO CRISTAL</div>
+                <div class="gallery-content">
+                    <h3>Mix premium</h3>
+                    <p>Ideal para eventos especiales.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO CRISTAL</div>
+                <div class="gallery-content">
+                    <h3>Decoración delicada</h3>
+                    <p>Perfectos para combinar con metalizados.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- LETRAS -->
+
+    <section class="balloon-section" id="letras">
+
+        <div class="section-header">
+
+            <div>
+                <h2 class="section-title">
+                    Letras y números
+                </h2>
+            </div>
+
+            <div class="section-prices">
+
+                <div class="price-tag">
+                    <strong>Sin helio:</strong> $2.000
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO LETRAS</div>
+                <div class="gallery-content">
+                    <h3>Nombres</h3>
+                    <p>Armá palabras y frases especiales.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO LETRAS</div>
+                <div class="gallery-content">
+                    <h3>Números pequeños</h3>
+                    <p>Perfectos para mesas dulces y fondos.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- GIGANTES -->
+
+    <section class="balloon-section" id="gigantes">
+
+        <div class="section-header">
+
+            <div>
+                <h2 class="section-title">
+                    Números gigantes
+                </h2>
+            </div>
+
+            <div class="section-prices">
+
+                <div class="price-tag">
+                    <strong>Sin helio:</strong> $2.000
+                </div>
+
+                <div class="price-tag">
+                    <strong>Con helio:</strong> $11.000
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO GIGANTE</div>
+                <div class="gallery-content">
+                    <h3>Números de 1 metro</h3>
+                    <p>Los protagonistas de cualquier decoración.</p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <div class="gallery-image">FOTO GIGANTE</div>
+                <div class="gallery-content">
+                    <h3>Colores premium</h3>
+                    <p>Dorados, plateados y colores intensos.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- EVENTOS -->
+
+    <section class="events">
+
+        <h2 class="events-title">
+            Eventos reales
+        </h2>
+
+        <p class="events-subtitle">
+            Algunas decoraciones y setups realizados para cumpleaños, eventos y celebraciones.
+        </p>
+
+        <div class="events-gallery">
+
+            <article class="event-card">
+                <div class="event-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="event-content">
+                    <h3>Cumpleaños infantil</h3>
+                    <p>Decoración completa con globos metalizados y pastel.</p>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <div class="event-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="event-content">
+                    <h3>Evento elegante</h3>
+                    <p>Mix de cristal transparente y tonos neutros.</p>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <div class="event-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="event-content">
+                    <h3>Decoración temática</h3>
+                    <p>Combinaciones personalizadas según el evento.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="final-cta">
+
+        <h2>
+            ¿Ya sabés qué estilo querés?
+        </h2>
+
+        <p>
+            Contanos qué globos te gustaron y te ayudamos a elegir la mejor combinación para tu fiesta.
+        </p>
+
+        <button>
+            Consultar por WhatsApp
+        </button>
+
+    </section>
+
+</main>
+
+<script>
+
+// smooth scroll
+
+const quickButtons =
+    document.querySelectorAll(".quick-btn");
+
+quickButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const target =
+            document.getElementById(
+                button.dataset.target
+            );
+
+        target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    });
+});
+
+</script>
+
+</body>
+</html>

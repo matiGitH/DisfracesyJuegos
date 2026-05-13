@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-<title>Disfraces - Demo</title>
+<title>Globos</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
@@ -24,395 +24,700 @@
 }
 
 body{
-    font-family:"Nunito", sans-serif;
-    background:#eef7ff;
-    color:#18415f;
+    background:#ffffff;
+    font-family:"Poppins",sans-serif;
+    color:#2a2a2a;
 }
 
+
 /* =========================
-   VARIABLES
+   ROOT
 ========================= */
 
 :root{
 
-    --blue-main:#24acfa;
+    --red-rgb: 255, 27, 28;
 
-    --blue-soft:#dff3ff;
-    --blue-soft-2:#edf8ff;
+    --accent-color:
+        rgb(var(--red-rgb));
 
-    --blue-dark:#1277b3;
+    --accent-color-rgb:
+        var(--red-rgb);
 
-    --white:#ffffff;
+    --accent-bg:
+        #fff5f5;
 
-    --shadow:
-        0 10px 30px rgba(36,172,250,.16);
+    --card-bg:
+        rgba(255,255,255,.75);
 
-    --radius-xl:32px;
-    --radius-lg:24px;
+    --text:
+        #2a2a2a;
+
+    --red-dark:
+        #c71b1c;
+
+    --red-dark-rgb:
+        199, 27, 28;
 }
+
 
 /* =========================
-   MAIN LAYOUT
+   VIEW
 ========================= */
 
-.page{
-    width:min(1200px, 92%);
-    margin:auto;
-    padding:4rem 0 6rem;
+#view-globos{
+
+    min-height:100vh;
+
+    background:
+        linear-gradient(
+            180deg,
+            #fff5f5 0%,
+            #fffafa 100%
+        );
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    overflow:hidden;
 }
+
 
 /* =========================
-   HEADER
+   HERO
 ========================= */
 
-.hero{
-    text-align:center;
-    margin-bottom:2rem;
+.globos-hero{
+
+    width:min(1250px,92%);
+
+    display:grid;
+
+    grid-template-columns:
+        1.1fr .9fr;
+
+    gap:3rem;
+
+    align-items:center;
+
+    padding:
+        7rem 0 4rem;
 }
 
-.hero h1{
-    font-family:"DynaPuff", cursive;
-    font-size:clamp(2.5rem, 7vw, 5rem);
+.hero-content h1{
 
-    color:var(--blue-main);
+    font-family:"Fredoka",sans-serif;
 
-    text-shadow:
-        0 4px 12px rgba(36,172,250,.2);
+    font-size:
+        clamp(3rem,6vw,5rem);
+
+    line-height:1;
+
+    color:
+        var(--red-dark);
+
+    margin-bottom:1.2rem;
 }
 
-.hero p{
-    margin-top:1rem;
+.hero-content p{
 
     font-size:1.15rem;
 
-    color:#4d6d85;
+    line-height:1.7;
+
+    max-width:650px;
+
+    color:#4d4d4d;
+
+    margin-bottom:2rem;
 }
+
 
 /* =========================
    PROMO BOX
 ========================= */
 
-.promo-box{
-
-    margin-top:2.5rem;
-
-    background:linear-gradient(
-        135deg,
-        var(--blue-soft),
-        var(--white)
-    );
-
-    border:3px solid rgba(36,172,250,.15);
-
-    border-radius:var(--radius-xl);
-
-    padding:2rem;
+.hero-promo{
 
     display:flex;
-    gap:2rem;
     align-items:center;
+    gap:1rem;
 
-    box-shadow:var(--shadow);
-}
+    width:fit-content;
 
-/* izquierda */
-
-.promo-left{
-    flex:1;
-}
-
-.promo-tag{
-
-    display:inline-block;
-
-    background:var(--blue-main);
-    color:white;
-
-    font-weight:800;
-
-    padding:.5rem 1rem;
-
-    border-radius:999px;
-
-    margin-bottom:1rem;
-
-    box-shadow:
-        0 8px 18px rgba(36,172,250,.25);
-}
-
-.promo-left h2{
-
-    font-size:2rem;
-    font-weight:800;
-
-    line-height:1.1;
-
-    color:var(--blue-dark);
-
-    margin-bottom:1rem;
-}
-
-.promo-left p{
-
-    font-size:1.05rem;
-    line-height:1.6;
-
-    color:#54738a;
-}
-
-/* derecha */
-
-.promo-right{
-
-    width:320px;
-
-    background:white;
+    padding:
+        1rem 1.4rem;
 
     border-radius:24px;
 
-    padding:1.5rem;
+    background:
+        white;
 
     box-shadow:
-        0 10px 25px rgba(36,172,250,.14);
+        0 14px 35px rgba(var(--accent-color-rgb),.12);
 }
 
-.price-box{
+.hero-promo-badge{
+
+    width:58px;
+    height:58px;
+
+    border-radius:18px;
+
+    background:
+        rgba(var(--accent-color-rgb),.12);
+
     display:flex;
-    justify-content:space-between;
+    justify-content:center;
+    align-items:center;
 
-    padding:.9rem 0;
-
-    border-bottom:2px dashed rgba(36,172,250,.12);
+    font-size:1.6rem;
 }
 
-.price-box:last-child{
-    border:none;
+.hero-promo-text strong{
+
+    display:block;
+
+    font-size:1.1rem;
+
+    color:
+        var(--red-dark);
 }
 
-.price-label{
-    font-weight:700;
-    color:#54738a;
-}
-
-.price-value{
-    font-weight:800;
-    color:var(--blue-main);
-}
 
 /* =========================
-   SEARCH SECTION
+   HERO VISUAL
 ========================= */
 
-.search-section{
-    margin-top:3rem;
-}
-
-/* buscador */
-
-.search-bar{
+.hero-visual{
 
     position:relative;
 
+    min-height:480px;
+}
+
+.hero-main-image{
+
     width:100%;
+    height:100%;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .22),
+            rgba(var(--accent-color-rgb), .08)
+        );
+
+    border:
+        2px dashed rgba(var(--accent-color-rgb), .3);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:1.3rem;
+    font-weight:700;
+
+    color:
+        var(--red-dark);
+
+    overflow:hidden;
+
+    position:relative;
 }
 
-.search-bar input{
+.hero-main-image::before{
 
-    width:100%;
+    content:"";
 
-    border:none;
-    outline:none;
+    position:absolute;
 
-    background:white;
+    width:250px;
+    height:250px;
 
-    padding:1.2rem 1.5rem;
+    border-radius:50%;
 
-    border-radius:999px;
+    background:
+        rgba(var(--accent-color-rgb), .15);
 
-    font-size:1rem;
-
-    box-shadow:
-        0 8px 24px rgba(36,172,250,.12);
-
-    transition:.25s ease;
+    top:-60px;
+    right:-60px;
 }
 
-.search-bar input:focus{
+.hero-main-image::after{
 
-    transform:translateY(-2px);
+    content:"";
 
-    box-shadow:
-        0 14px 30px rgba(36,172,250,.2);
+    position:absolute;
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    background:
+        rgba(var(--accent-color-rgb), .08);
+
+    bottom:-40px;
+    left:-40px;
 }
+
 
 /* =========================
-   QUICK CATEGORIES
+   QUICK TYPES
 ========================= */
 
-.quick-categories{
+.quick-types{
+
+    width:min(1250px,92%);
 
     display:flex;
     flex-wrap:wrap;
 
     gap:1rem;
 
-    margin-top:1.5rem;
+    margin-bottom:4rem;
 }
 
-.category{
-
-    background:white;
+.quick-type{
 
     border:none;
 
-    padding:.8rem 1.2rem;
+    padding:
+        1rem 1.3rem;
 
     border-radius:999px;
 
-    font-family:"Nunito", sans-serif;
-    font-weight:800;
+    background:
+        white;
 
-    color:var(--blue-dark);
+    font-family:"Fredoka",sans-serif;
+
+    font-size:1rem;
 
     cursor:pointer;
 
-    box-shadow:
-        0 6px 18px rgba(36,172,250,.1);
-
     transition:.25s ease;
+
+    box-shadow:
+        0 8px 20px rgba(var(--accent-color-rgb), .08);
 }
 
-.category:hover{
+.quick-type:hover{
 
-    background:var(--blue-main);
+    background:
+        var(--accent-color);
+
     color:white;
 
-    transform:translateY(-3px);
+    transform:
+        translateY(-3px);
 }
 
+
 /* =========================
-   CARDS GRID
+   SECTIONS
 ========================= */
 
-.cards-grid{
+.globos-section{
 
-    margin-top:2.5rem;
+    width:min(1250px,92%);
+
+    margin-bottom:5rem;
+}
+
+.section-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+
+    margin-bottom:2rem;
+}
+
+.section-header h2{
+
+    font-family:"Fredoka",sans-serif;
+
+    font-size:2.2rem;
+
+    color:
+        var(--red-dark);
+
+    margin-bottom:.5rem;
+}
+
+.section-header p{
+
+    color:#555;
+
+    max-width:650px;
+
+    line-height:1.6;
+}
+
+
+/* =========================
+   MASONRY
+========================= */
+
+.masonry-grid{
+
+    columns:3 260px;
+
+    column-gap:1.2rem;
+}
+
+.masonry-item{
+
+    break-inside:avoid;
+
+    margin-bottom:1.2rem;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:
+        white;
+
+    box-shadow:
+        0 10px 30px rgba(var(--accent-color-rgb), .08);
+
+    transition:.3s ease;
+}
+
+.masonry-item:hover{
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        0 18px 38px rgba(var(--accent-color-rgb), .16);
+}
+
+.placeholder-image{
+
+    width:100%;
+
+    min-height:260px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .18),
+            rgba(var(--accent-color-rgb), .05)
+        );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:
+        var(--red-dark);
+
+    font-weight:700;
+
+    font-size:1rem;
+}
+
+.masonry-info{
+
+    padding:1rem 1.1rem;
+}
+
+.masonry-info h3{
+
+    font-size:1.05rem;
+
+    margin-bottom:.4rem;
+}
+
+.masonry-info p{
+
+    font-size:.92rem;
+
+    line-height:1.5;
+
+    color:#666;
+}
+
+
+/* =========================
+   PROMOS
+========================= */
+
+.promos-grid{
 
     display:grid;
 
     grid-template-columns:
-        repeat(auto-fit, minmax(220px, 1fr));
+        repeat(auto-fit,minmax(260px,1fr));
 
     gap:1.5rem;
 }
 
-/* =========================
-   CARD
-========================= */
-
-.card{
+.promo-card{
 
     background:white;
 
-    border-radius:var(--radius-lg);
+    border-radius:30px;
+
+    padding:1.8rem;
+
+    box-shadow:
+        0 14px 35px rgba(var(--accent-color-rgb), .08);
+
+    transition:.25s ease;
+}
+
+.promo-card:hover{
+
+    transform:
+        translateY(-6px);
+}
+
+.promo-tag{
+
+    display:inline-flex;
+
+    padding:
+        .45rem .9rem;
+
+    border-radius:999px;
+
+    background:
+        rgba(var(--accent-color-rgb), .1);
+
+    color:
+        var(--red-dark);
+
+    font-size:.82rem;
+
+    font-weight:700;
+
+    margin-bottom:1rem;
+}
+
+.promo-card h3{
+
+    font-size:1.4rem;
+
+    margin-bottom:.8rem;
+
+    font-family:"Fredoka",sans-serif;
+}
+
+.promo-card p{
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:1.4rem;
+}
+
+.promo-price{
+
+    font-size:1.4rem;
+
+    font-weight:800;
+
+    color:
+        var(--red-dark);
+}
+
+
+/* =========================
+   CLIENTES
+========================= */
+
+.clients-scroll{
+
+    display:flex;
+
+    gap:1.2rem;
+
+    overflow-x:auto;
+
+    padding-bottom:1rem;
+}
+
+.client-card{
+
+    min-width:320px;
+
+    border-radius:28px;
 
     overflow:hidden;
 
-    box-shadow:
-        0 10px 25px rgba(36,172,250,.12);
-
-    transition:.28s ease;
-
-    cursor:pointer;
-}
-
-.card:hover{
-
-    transform:
-        translateY(-8px)
-        scale(1.02);
+    background:white;
 
     box-shadow:
-        0 18px 35px rgba(36,172,250,.18);
+        0 10px 30px rgba(var(--accent-color-rgb), .08);
 }
 
-/* imagen */
+.client-image{
 
-.card-image{
-
-    width:100%;
     height:240px;
 
     background:
         linear-gradient(
             135deg,
-            #bfe7ff,
-            #e7f7ff
+            rgba(var(--accent-color-rgb), .2),
+            rgba(var(--accent-color-rgb), .06)
         );
 
     display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:
+        var(--red-dark);
+
+    font-weight:700;
+}
+
+.client-info{
+
+    padding:1rem 1.2rem;
+}
+
+
+/* =========================
+   CTA FINAL
+========================= */
+
+.final-cta{
+
+    width:min(1250px,92%);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgb(var(--accent-color-rgb)),
+            rgb(220,20,20)
+        );
+
+    border-radius:42px;
+
+    padding:
+        4rem 2rem;
+
+    text-align:center;
+
+    color:white;
+
+    margin:
+        1rem 0 5rem;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.final-cta::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.08);
+
+    top:-120px;
+    right:-80px;
+}
+
+.final-cta h2{
+
+    font-family:"Fredoka",sans-serif;
+
+    font-size:
+        clamp(2rem,4vw,3.2rem);
+
+    margin-bottom:1rem;
+
+    position:relative;
+}
+
+.final-cta p{
+
+    font-size:1.05rem;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+    margin:
+        0 auto 2rem;
+
+    position:relative;
+}
+
+.final-cta-btn{
+
+    display:inline-flex;
     align-items:center;
     justify-content:center;
 
-    font-size:4rem;
-}
-
-/* contenido */
-
-.card-content{
-    padding:1.2rem;
-}
-
-.card-title{
-
-    font-size:1.25rem;
-    font-weight:800;
-
-    color:var(--blue-dark);
-
-    margin-bottom:.6rem;
-}
-
-.card-info{
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-.card-type{
-
-    background:var(--blue-soft);
-
-    color:var(--blue-dark);
-
-    font-size:.85rem;
-    font-weight:800;
-
-    padding:.4rem .8rem;
+    padding:
+        1rem 1.6rem;
 
     border-radius:999px;
+
+    background:white;
+
+    color:
+        var(--red-dark);
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.25s ease;
+
+    position:relative;
 }
 
-.card-price{
+.final-cta-btn:hover{
 
-    font-weight:900;
-
-    color:var(--blue-main);
+    transform:
+        translateY(-4px)
+        scale(1.03);
 }
+
 
 /* =========================
    MOBILE
 ========================= */
 
-@media (max-width:850px){
+@media(max-width:950px){
 
-    .promo-box{
-        flex-direction:column;
+    .globos-hero{
+
+        grid-template-columns:1fr;
     }
 
-    .promo-right{
-        width:100%;
+    .hero-visual{
+
+        min-height:350px;
+    }
+
+    .section-header{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+        gap:1rem;
     }
 }
 
@@ -420,260 +725,332 @@ body{
 </head>
 <body>
 
-<div class="page">
+<section id="view-globos">
 
-    <!-- =====================
-         TITULO
-    ====================== -->
+    <!-- HERO -->
 
-    <section class="hero">
+    <section class="globos-hero">
 
-        <h1>Disfraces</h1>
+        <div class="hero-content">
 
-        <p>
-            Explorá personajes, buscá tu favorito y encontrá el disfraz ideal para tu evento ✨
-        </p>
-
-    </section>
-
-    <!-- =====================
-         PROMO BOX
-    ====================== -->
-
-    <section class="promo-box">
-
-        <div class="promo-left">
-
-            <div class="promo-tag">
-                Promos de esta semana 🎉
-            </div>
-
-            <h2>
-                Más de 80 personajes para elegir
-            </h2>
+            <h1>
+                Globos y decoraciones
+                para eventos
+            </h1>
 
             <p>
-                Tenemos disfraces clásicos, infantiles y cabezones.
-                Si no encontrás el personaje que buscás, consultanos igual 💙
-                ¡Siempre estamos agregando nuevos!
+                Con helio, personalizados, metalizados y mucho más.
+                Descubrí estilos, colores y combinaciones para hacer
+                tu evento único.
             </p>
 
+            <div class="hero-promo">
+
+                <div class="hero-promo-badge">
+                    🎈
+                </div>
+
+                <div class="hero-promo-text">
+                    <strong>
+                        Promo metalizados
+                    </strong>
+
+                    1 por $900 · 10 por $8000
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="promo-right">
+        <div class="hero-visual">
 
-            <div class="price-box">
-                <span class="price-label">
-                    Disfraces clásicos
-                </span>
-
-                <span class="price-value">
-                    desde $12.000
-                </span>
-            </div>
-
-            <div class="price-box">
-                <span class="price-label">
-                    Disfraces cabezones
-                </span>
-
-                <span class="price-value">
-                    desde $18.000
-                </span>
-            </div>
-
-            <div class="price-box">
-                <span class="price-label">
-                    Promo 2 disfraces
-                </span>
-
-                <span class="price-value">
-                    -15%
-                </span>
+            <div class="hero-main-image">
+                FOTO HERO / DECORACIÓN PRINCIPAL
             </div>
 
         </div>
 
     </section>
 
-    <!-- =====================
-         SEARCH + CATEGORIES
-    ====================== -->
 
-    <section class="search-section">
+    <!-- QUICK TYPES -->
 
-        <!-- buscador -->
+    <section class="quick-types">
 
-        <div class="search-bar">
+        <button class="quick-type">
+            Con helio
+        </button>
 
-            <input
-                type="text"
-                placeholder="Buscar personaje..."
-            >
+        <button class="quick-type">
+            Personalizados
+        </button>
+
+        <button class="quick-type">
+            Con confetti
+        </button>
+
+        <button class="quick-type">
+            Formas
+        </button>
+
+        <button class="quick-type">
+            Letras
+        </button>
+
+        <button class="quick-type">
+            Números
+        </button>
+
+        <button class="quick-type">
+            Metalizados
+        </button>
+
+    </section>
+
+
+    <!-- PERSONALIZADOS -->
+
+    <section class="globos-section">
+
+        <div class="section-header">
+
+            <div>
+                <h2>
+                    Globos personalizados
+                </h2>
+
+                <p>
+                    Frases, nombres y diseños especiales para cumpleaños,
+                    eventos y celebraciones.
+                </p>
+            </div>
 
         </div>
 
-        <!-- categorias -->
+        <div class="masonry-grid">
 
-        <div class="quick-categories">
+            <article class="masonry-item">
 
-            <button class="category">
-                Princesas
-            </button>
+                <div class="placeholder-image">
+                    FOTO
+                </div>
 
-            <button class="category">
-                Superhéroes
-            </button>
+                <div class="masonry-info">
+                    <h3>
+                        Diseño personalizado
+                    </h3>
 
-            <button class="category">
-                Disney
-            </button>
+                    <p>
+                        Mensajes y colores a elección.
+                    </p>
+                </div>
 
-            <button class="category">
-                TV
-            </button>
+            </article>
 
-            <button class="category">
-                Terror
-            </button>
+            <article class="masonry-item">
 
-            <button class="category">
-                Cabezones
-            </button>
+                <div class="placeholder-image" style="min-height:380px">
+                    FOTO
+                </div>
+
+                <div class="masonry-info">
+                    <h3>
+                        Bouquet premium
+                    </h3>
+
+                    <p>
+                        Ideal para sorprender.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="masonry-item">
+
+                <div class="placeholder-image" style="min-height:320px">
+                    FOTO
+                </div>
+
+                <div class="masonry-info">
+                    <h3>
+                        Combinaciones especiales
+                    </h3>
+
+                    <p>
+                        Colores y estilos únicos.
+                    </p>
+                </div>
+
+            </article>
 
         </div>
 
     </section>
 
-    <!-- =====================
-         CARDS
-    ====================== -->
 
-    <section class="cards-grid">
+    <!-- PROMOS -->
 
-        <!-- CARD -->
+    <section class="globos-section">
 
-        <article class="card">
+        <div class="section-header">
 
-            <div class="card-image">
-                🦸
+            <div>
+                <h2>
+                    Promociones
+                </h2>
+
+                <p>
+                    Packs armados para cumpleaños y eventos.
+                </p>
             </div>
 
-            <div class="card-content">
+        </div>
 
-                <h3 class="card-title">
-                    Spider-Man
-                </h3>
+        <div class="promos-grid">
 
-                <div class="card-info">
+            <article class="promo-card">
 
-                    <span class="card-type">
-                        Superhéroe
-                    </span>
-
-                    <span class="card-price">
-                        $12.000
-                    </span>
-
+                <div class="promo-tag">
+                    FAVORITO
                 </div>
 
-            </div>
-
-        </article>
-
-        <!-- CARD -->
-
-        <article class="card">
-
-            <div class="card-image">
-                👑
-            </div>
-
-            <div class="card-content">
-
-                <h3 class="card-title">
-                    Elsa
+                <h3>
+                    Combo Helio
                 </h3>
 
-                <div class="card-info">
+                <p>
+                    Globos metalizados + helio + combinación de colores.
+                </p>
 
-                    <span class="card-type">
-                        Princesa
-                    </span>
-
-                    <span class="card-price">
-                        $13.500
-                    </span>
-
+                <div class="promo-price">
+                    $8000
                 </div>
 
-            </div>
+            </article>
 
-        </article>
+            <article class="promo-card">
 
-        <!-- CARD -->
+                <div class="promo-tag">
+                    PREMIUM
+                </div>
 
-        <article class="card">
-
-            <div class="card-image">
-                🐭
-            </div>
-
-            <div class="card-content">
-
-                <h3 class="card-title">
-                    Mickey
+                <h3>
+                    Deco Completa
                 </h3>
 
-                <div class="card-info">
+                <p>
+                    Arco + números + globos especiales.
+                </p>
 
-                    <span class="card-type">
-                        Cabezón
-                    </span>
-
-                    <span class="card-price">
-                        $19.000
-                    </span>
-
+                <div class="promo-price">
+                    $16000
                 </div>
 
-            </div>
+            </article>
 
-        </article>
-
-        <!-- CARD -->
-
-        <article class="card">
-
-            <div class="card-image">
-                🧙
-            </div>
-
-            <div class="card-content">
-
-                <h3 class="card-title">
-                    Harry Potter
-                </h3>
-
-                <div class="card-info">
-
-                    <span class="card-type">
-                        Películas
-                    </span>
-
-                    <span class="card-price">
-                        $14.000
-                    </span>
-
-                </div>
-
-            </div>
-
-        </article>
+        </div>
 
     </section>
 
-</div>
+
+    <!-- CLIENTES -->
+
+    <section class="globos-section">
+
+        <div class="section-header">
+
+            <div>
+                <h2>
+                    Eventos reales
+                </h2>
+
+                <p>
+                    Algunos espacios decorados con nuestros globos.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="clients-scroll">
+
+            <article class="client-card">
+
+                <div class="client-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="client-info">
+                    Cumpleaños infantil
+                </div>
+
+            </article>
+
+            <article class="client-card">
+
+                <div class="client-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="client-info">
+                    Salón decorado
+                </div>
+
+            </article>
+
+            <article class="client-card">
+
+                <div class="client-image">
+                    FOTO EVENTO
+                </div>
+
+                <div class="client-info">
+                    Mesa principal
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA FINAL -->
+
+    <section class="final-cta">
+
+        <h2>
+            ¿Ya sabés qué estilo querés?
+        </h2>
+
+        <p>
+            Te ayudamos a elegir la combinación perfecta
+            para tu evento.
+        </p>
+
+        <a href="#" class="final-cta-btn">
+            Consultar por WhatsApp
+        </a>
+
+    </section>
+
+</section>
+
+<script>
+
+// placeholder js
+
+document.querySelectorAll(".quick-type")
+.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        console.log(
+            "scroll a sección"
+        );
+    });
+});
+
+</script>
 
 </body>
 </html>

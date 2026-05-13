@@ -272,19 +272,7 @@ html, body {
   position: absolute;
   top: 0;
   left: 0;
-  display: flex;
   width: 100%;
   height: fit-content;
-  justify-content: center;
-  align-items: flex-start;
   background-color: var(--accent-bg);
-}
-
-.view h1 {
-  color: var(--accent-color);
-  font-size: 6rem;
-  text-shadow: 0 5px 15px rgba(var(--accent-color-rgb), 0.15);
-  transition: opacity 0.2s ease;
-  margin-top: 6.5rem;
-  text-shadow: 0 5px 15px rgba(var(--blue-rgb),0.15);
 }

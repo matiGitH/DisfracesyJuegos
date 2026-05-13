@@ -32,9 +32,9 @@
 }
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
 .dis-hero{
@@ -44,6 +44,15 @@
   font-family:"Poppins",sans-serif;
   color:var(--text);
   width: 70%;
+}
+
+.dis-view-title {
+  color: var(--accent-color);
+  font-size: 6rem;
+  text-shadow: 0 5px 15px rgba(var(--accent-color-rgb), 0.15);
+  transition: opacity 0.2s ease;
+  margin-top: 6.5rem;
+  text-shadow: 0 5px 15px rgba(var(--blue-rgb),0.15);
 }
 
 .dis-hero-subtitle{
