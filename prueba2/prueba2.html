@@ -1,347 +1,205 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prueba 2</title>
-  <link rel="stylesheet" href="prueba2.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Globos - Opción 2</title>
+
+<style>
+
+:root{
+    --red-rgb: 255, 27, 28;
+    --accent: rgb(var(--red-rgb));
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#fff5f5;
+    font-family:Arial,sans-serif;
+    padding:1rem 1rem;
+}
+
+.balloon-section{
+
+    width:min(1100px, 94%);
+    margin:auto;
+
+    border-radius:32px;
+
+    padding:2rem;
+}
+
+.header{
+    display: flex;
+
+    margin-bottom:2rem;
+}
+
+.section-title{
+
+    font-size:2.5rem;
+    font-weight:900;
+
+    color:var(--accent);
+
+    margin-bottom:.8rem;
+}
+
+.section-subtitle{
+
+    color:#666;
+
+    max-width:700px;
+
+    line-height:1.6;
+
+    margin-bottom:1.5rem;
+}
+
+.header-prices{
+
+    display:flex;
+    gap:1rem;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.price-tag{
+
+    background:rgb(var(--red-rgb));
+
+    color:white;
+
+    padding:1rem 1.2rem;
+
+    border-radius:18px;
+
+    font-weight:800;
+
+    box-shadow:
+        0 10px 25px rgba(var(--red-rgb), .22);
+    width: fit-content;
+    height:fit-content
+}
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap:1.2rem;
+}
+
+.gallery-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    border:2px solid rgba(var(--red-rgb), .08);
+}
+
+.gallery-image{
+
+    aspect-ratio:1 / 1;
+
+    background:rgba(var(--red-rgb), .08);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:var(--accent);
+    font-weight:800;
+}
+
+.gallery-content{
+    padding:1.2rem;
+}
+
+.gallery-content h3{
+    margin-bottom:.5rem;
+}
+
+.gallery-content p{
+    color:#666;
+    line-height:1.5;
+}
+
+</style>
 </head>
 <body>
 
-    <section id="view-globos">
+<section class="balloon-section">
 
-        <!-- =========================
-            HERO
-        ========================== -->
+    <div class="header">
 
-        <section class="globos-hero">
+        <div class="header-info">
+            <h2 class="section-title">
+                Metalizados
+            </h2>
 
-            <div class="globos-hero-content">
+            <p class="section-subtitle">
+                Los más elegidos para cumpleaños, regalos y decoraciones modernas.
+            </p>
+        </div>
+        <div class="header-prices">
 
-                <span class="globos-badge">
-                    Decoraciones • Helio • Personalizados
-                </span>
-
-                <h1>
-                    Globos que transforman cualquier evento
-                </h1>
-
-                <p>
-                    Elegí el estilo, agregá helio, confetti o mensajes
-                    personalizados y armá una decoración única.
-                </p>
-
+            <div class="price-tag">
+                Sin helio · $900
             </div>
 
-        </section>
-
-
-        <!-- =========================
-            PROMOS / COMBOS
-        ========================== -->
-
-        <section class="globos-promos">
-
-            <div class="section-header">
-                <h2>Promos destacadas</h2>
-                <p>
-                    Aprovechá precios especiales y combinaciones listas
-                    para decorar rápido y ahorrar más.
-                </p>
+            <div class="price-tag">
+                Con helio · $7.500
             </div>
 
-            <div class="promo-grid">
-
-                <article class="promo-card featured">
-
-                    <div class="promo-label">
-                        MÁS PEDIDO
-                    </div>
-
-                    <h3>
-                        10 Metalizados
-                    </h3>
-
-                    <p class="promo-description">
-                        Elegí colores y formas surtidas.
-                    </p>
-
-                    <div class="promo-price">
-                        $8000
-                    </div>
-
-                    <div class="promo-extra">
-                        También disponibles con helio
-                    </div>
-
-                    <button>
-                        Consultar promo
-                    </button>
-
-                </article>
-
-                <article class="promo-card">
-
-                    <h3>
-                        Combo Helio
-                    </h3>
-
-                    <p class="promo-description">
-                        5 globos con helio + confetti
-                    </p>
-
-                    <div class="promo-price">
-                        Desde $19.500
-                    </div>
-
-                    <button>
-                        Ver opciones
-                    </button>
-
-                </article>
-
-                <article class="promo-card">
-
-                    <h3>
-                        Deco Completa
-                    </h3>
-
-                    <p class="promo-description">
-                        Mix de globos premium para mesas o fondos.
-                    </p>
-
-                    <div class="promo-price">
-                        Liquidación especial
-                    </div>
-
-                    <button>
-                        Ver disponibilidad
-                    </button>
-
-                </article>
-
+            <div class="price-tag">
+                Mensaje · +$1.000
             </div>
 
-        </section>
+        </div>
 
+    </div>
 
-        <!-- =========================
-            ARMÁ TU GLOBO
-        ========================== -->
+    <div class="gallery">
 
-        <section class="builder-section">
-
-            <div class="section-header">
-                <h2>Armá tu globo</h2>
-
-                <p>
-                    Elegí el tipo de globo y agregale extras
-                    personalizados.
-                </p>
+        <article class="gallery-card">
+            <div class="gallery-image">FOTO</div>
+            <div class="gallery-content">
+                <h3>Estrella</h3>
+                <p>Ideal para decorar espacios principales.</p>
             </div>
+        </article>
 
-            <div class="builder-grid">
-
-                <!-- CARD -->
-
-                <article class="balloon-card">
-
-                    <div class="balloon-image">
-                        FOTO
-                    </div>
-
-                    <div class="balloon-content">
-
-                        <h3>
-                            Metalizado
-                        </h3>
-
-                        <p>
-                            Estrellas, corazones, lunas y formas especiales.
-                        </p>
-
-                        <div class="price-table">
-
-                            <div class="price-row">
-                                <span>Sin helio</span>
-                                <strong>$900</strong>
-                            </div>
-
-                            <div class="price-row">
-                                <span>Con helio</span>
-                                <strong>$7500</strong>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <article class="balloon-card">
-
-                    <div class="balloon-image">
-                        FOTO
-                    </div>
-
-                    <div class="balloon-content">
-
-                        <h3>
-                            Número gigante
-                        </h3>
-
-                        <p>
-                            Números de 1 metro para cumpleaños y eventos.
-                        </p>
-
-                        <div class="price-table">
-
-                            <div class="price-row">
-                                <span>Sin helio</span>
-                                <strong>$2000</strong>
-                            </div>
-
-                            <div class="price-row">
-                                <span>Con helio</span>
-                                <strong>$11000</strong>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <article class="balloon-card">
-
-                    <div class="balloon-image">
-                        FOTO
-                    </div>
-
-                    <div class="balloon-content">
-
-                        <h3>
-                            Cristal transparente
-                        </h3>
-
-                        <p>
-                            Delicados, elegantes y perfectos para decoración.
-                        </p>
-
-                        <div class="price-table">
-
-                            <div class="price-row">
-                                <span>Con helio</span>
-                                <strong>$3500</strong>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
+        <article class="gallery-card">
+            <div class="gallery-image">FOTO</div>
+            <div class="gallery-content">
+                <h3>Corazón</h3>
+                <p>Perfectos para regalos y sorpresas.</p>
             </div>
+        </article>
 
-        </section>
-
-
-        <!-- =========================
-            ADD ONS
-        ========================== -->
-
-        <section class="addons-section">
-
-            <div class="section-header">
-                <h2>Extras personalizados</h2>
-
-                <p>
-                    Sumale detalles únicos a cualquier globo.
-                </p>
+        <article class="gallery-card">
+            <div class="gallery-image">FOTO</div>
+            <div class="gallery-content">
+                <h3>Personalizados</h3>
+                <p>Con nombres, frases o mensajes.</p>
             </div>
+        </article>
 
-            <div class="addons-grid">
+    </div>
 
-                <div class="addon-card">
+</section>
 
-                    <div class="addon-icon">
-                        ✨
-                    </div>
-
-                    <h3>
-                        Confetti
-                    </h3>
-
-                    <div class="addon-price">
-                        +$1000
-                    </div>
-
-                </div>
-
-                <div class="addon-card">
-
-                    <div class="addon-icon">
-                        ✍️
-                    </div>
-
-                    <h3>
-                        Mensaje personalizado
-                    </h3>
-
-                    <div class="addon-price">
-                        +$2000
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-            INSPIRACIÓN
-        ========================== -->
-
-        <section class="gallery-section">
-
-            <div class="section-header">
-                <h2>Inspirate</h2>
-
-                <p>
-                    Algunas decoraciones y combinaciones reales.
-                </p>
-            </div>
-
-            <div class="gallery-grid">
-
-                <div class="gallery-item tall">
-                    FOTO
-                </div>
-
-                <div class="gallery-item">
-                    FOTO
-                </div>
-
-                <div class="gallery-item">
-                    FOTO
-                </div>
-
-                <div class="gallery-item wide">
-                    FOTO
-                </div>
-
-                <div class="gallery-item">
-                    FOTO
-                </div>
-
-            </div>
-
-        </section>
-
-    </section>
 </body>
 </html>

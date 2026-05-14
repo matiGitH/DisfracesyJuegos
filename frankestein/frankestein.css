@@ -196,11 +196,11 @@ body{
    PROMO HEADER
 ========================= */
 
-.promo-header{
+.promo-header   {
 
   text-align: center;
 
-  margin-top: 6rem;
+  margin-top: 8rem;
   margin-bottom: 2.5rem;
 }
 
@@ -231,8 +231,6 @@ body{
 }
 
 .promo-card{
-
-
     position: relative;
 
 
@@ -244,12 +242,20 @@ body{
 
     padding: 2rem;
 
-    backdrop-filter: blur(14px);
-
-    box-shadow:
-        0 12px 35px rgba(var(--accent-color-rgb), .12);
+    box-shadow: var(--shadow);
 
     overflow: hidden;
+    
+    transition:.25s ease;
+}
+
+.promo-card:hover{
+
+    transform: translateY(-6px);
+
+    box-shadow:var(--shadow-hover);
+
+
 }
 
 .promo-info {
@@ -266,9 +272,6 @@ body{
 
   border:
       2px solid rgba(var(--accent-color-rgb), .25);
-
-  transform:
-      scale(1.03);
 }
 
 .promo-label{
@@ -348,6 +351,180 @@ body{
 
 .promo-card button:hover{
 
-  transform:
-      translateY(-2px);
+  transform: scale(1.03)
+}
+
+/* =========================
+   QUICK TYPES
+========================= */
+
+.quick-types{
+
+  width:min(1250px,92%);
+
+  display:flex;
+  justify-content: center;
+  flex-wrap:wrap;
+
+  gap:1rem;
+
+  margin-bottom:4rem;
+}
+
+.quick-type{
+
+  border:none;
+
+  padding: 1rem 1.3rem;
+
+  border-radius:999px;
+
+  background: white;
+
+  font-family:"Fredoka",sans-serif;
+  font-size:1rem;
+
+  cursor:pointer;
+
+  transition:.25s ease;
+
+  box-shadow: 0 8px 20px rgba(var(--accent-color-rgb), .08);
+}
+
+.quick-type:hover{
+
+  background: var(--accent-color);
+  color:white;
+
+  transform: translateY(-3px);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.globos-section{
+
+    width:min(1250px,92%);
+
+    margin-bottom:5rem;
+}
+
+.globos-header{
+
+    display:flex;
+    justify-content: center;
+    font-size: 3rem;
+
+    margin-top: 4rem;
+    margin-bottom:2rem;
+}
+
+.section-header{
+
+  display:flex;
+  justify-content: space-between;
+
+  margin-bottom:2rem;
+}
+
+.section-header h2{
+
+  font-family:"Fredoka",sans-serif;
+
+  font-size:2.2rem;
+
+  color: var(--accent-color);
+
+  margin-bottom:.5rem;
+}
+
+.section-header p{
+
+    color:#555;
+
+    max-width:650px;
+
+    line-height:1.6;
+}
+
+.header-prices{
+
+    display:flex;
+    gap:1rem;
+    align-items: center;
+    text-align: center;
+}
+
+.price-tag{
+
+    background:rgb(var(--red-rgb));
+
+    color:white;
+
+    padding:1rem 1.2rem;
+
+    border-radius:18px;
+
+    font-weight:800;
+
+    box-shadow:
+        0 10px 25px rgba(var(--red-rgb), .22);
+    width: fit-content;
+    height:fit-content
+}
+
+/* =========================
+   CLIENTES
+========================= */
+
+.clients-scroll{
+
+    display:flex;
+
+    gap:1.2rem;
+
+    overflow-x:auto;
+
+    padding-bottom:1rem;
+}
+
+.client-card{
+
+    min-width:320px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:white;
+
+    box-shadow:
+        0 10px 30px rgba(var(--accent-color-rgb), .08);
+}
+
+.client-image{
+
+    height:240px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--accent-color-rgb), .2),
+            rgba(var(--accent-color-rgb), .06)
+        );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:
+        var(--red-dark);
+
+    font-weight:700;
+}
+
+.client-info{
+
+    padding:1rem 1.2rem;
 }
