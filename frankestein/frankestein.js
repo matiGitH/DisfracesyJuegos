@@ -71,7 +71,9 @@ function initCarrousel(trackId) {
     /* ── Auto-detectar si se necesita scroll ─────────────────── */
     function checkOverflow() {
         const needsScroll = track.scrollWidth > track.clientWidth + 1;
-        onScroll(); // ← siempre, no solo cuando needsScroll es true
+        btnPrev.style.display = needsScroll ? '' : 'none';
+        btnNext.style.display = needsScroll ? '' : 'none';
+        onScroll();
     }
 
     // Se re-ejecuta cada vez que cambia el tamaño del contenedor
@@ -86,3 +88,6 @@ function initCarrousel(trackId) {
 initCarrousel('carrousel-latex');
 initCarrousel('carrousel-metalizados');
 initCarrousel('carrousel-cristal');
+initCarrousel('carrousel-letras-numeros')
+initCarrousel('carrousel-numeros-gigantes')
+initCarrousel('carrousel-clientes')
