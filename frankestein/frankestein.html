@@ -84,7 +84,7 @@
                         También disponibles con helio
                     </div>
                 </div>
-                <div class="promo-button">
+                <div class="promo-div-button">
                     <button>
                         Consultar promo
                     </button>
@@ -112,7 +112,7 @@
                         También disponibles con helio
                     </div>
                 </div>
-                <div class="promo-button">
+                <div class="promo-div-button">
                     <button>
                         Consultar promo
                     </button>
@@ -140,7 +140,7 @@
                         También disponibles con helio
                     </div>
                 </div>
-                <div class="promo-button">
+                <div class="promo-div-button">
                     <button>
                         Consultar promo
                     </button>
@@ -156,93 +156,87 @@
      </div>
     <!-- QUICK TYPES -->
 
-    <section class="quick-types">
-        <button class="quick-type">Latex</button>
+    <section class="quick-buttons">
+        <button class="quick-btn" data-target="latex">Latex</button>
 
-        <button class="quick-type">Metalizados</button>
+        <button class="quick-btn" data-target="metalizados">Metalizados</button>
 
-        <button class="quick-type">Cristal</button>
+        <button class="quick-btn" data-target="cristal">Cristal</button>
 
-        <button class="quick-type">Letras y Números</button>
+        <button class="quick-btn" data-target="letras-numeros">Letras y Números</button>
 
-        <button class="quick-type">Números Gigantes</button>
+        <button class="quick-btn" data-target="numeros-gigantes">Números Gigantes</button>
     </section>
 
     <!-- LATEX -->
 
-     <section class="globos-section">
-
-        <div class="section-header">
-
+    <section class="globos-section">
+    
+        <div class="section-header" id="latex">
             <div>
-                <h2>
-                    Latex
-                </h2>
+                <h2>Latex</h2>
+                <p>Acá va algo.</p>
             </div>
             <div class="header-prices">
-                <div class="price-tag">
-                    Con helio · $3.500
-                </div>
-
-                <div class="price-tag">
-                    Mensaje personalizado · +2.000
-                </div>
+                <div class="price-tag">Con helio · $3.500</div>
+                <div class="price-tag">Mensaje personalizado · +$2.000</div>
             </div>
-
         </div>
-
-        <div class="clients-scroll">
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Cumpleaños infantil
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Salón decorado
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Mesa principal
-                </div>
-
-            </article>
-
+    
+        <div class="carrousel-wrapper">
+    
+            <button class="carrousel-btn prev" aria-label="Anterior">&#8249;</button>
+    
+            <div class="carrousel" id="carrousel-latex">
+    
+                <!-- Sin pie de imagen: la imagen ocupa el 100% del card -->
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\comunes\redondos1-nobg.png" alt="Globos redondos">
+                    </div>
+                    <!-- sin .image-info → la imagen se estira al 100% automáticamente -->
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\comunes\redondos3-nobg.png" alt="Salón decorado">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\comunes\redondos4-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\comunes\redondos4-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\comunes\redondos4-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+            </div>
+    
+            <button class="carrousel-btn next" aria-label="Siguiente">&#8250;</button>
+    
         </div>
-
+    
     </section>
 
     <!-- METALIZADOS -->
 
     <section class="globos-section">
-
-        <div class="section-header">
-
+    
+        <div class="section-header" id="metalizados">
             <div>
-                <h2>
-                    Metalizados
-                </h2>
+                <h2>Metalizados</h2>
+                <p>Acá va algo.</p>
             </div>
             <div class="header-prices">
                 <div class="price-tag">
@@ -257,65 +251,65 @@
                     Mensaje personalizado · +$2.000
                 </div>
             </div>
-
         </div>
+    
+        <div class="carrousel-wrapper">
+    
+            <button class="carrousel-btn prev" aria-label="Anterior">&#8249;</button>
+    
+            <div class="carrousel" id="carrousel-metalizados">
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\corazones2-nobg.png" alt="Globos de corazones">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\estrellas1-nobg.png" alt="Globos de estrellas">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\corazones1-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
 
-        <div class="clients-scroll">
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\luna-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\corazones3-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
 
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Cumpleaños infantil
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Salón decorado
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Mesa principal
-                </div>
-
-            </article>
-
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\metalizados\estrellas2-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+            </div>
+    
+            <button class="carrousel-btn next" aria-label="Siguiente">&#8250;</button>
+    
         </div>
-
+    
     </section>
 
     <!-- Cristal -->
 
     <section class="globos-section">
-
-        <div class="section-header">
-
+    
+        <div class="section-header" id="cristal">
             <div>
-                <h2>
-                    Cristal (Transparente)
-                </h2>
-
-                <p>
-                    Globos transparentes, ideales para una decoración moderna.
-                </p>
+                <h2>Cristal</h2>
+                <p>Globos transparentes, ideales para una decoración moderna.</p>
             </div>
             <div class="header-prices">
 
@@ -329,58 +323,125 @@
                 <div class="price-tag">
                     Mensaje personalizado · +$2.000
                 </div>
-                
             </div>
-
         </div>
+    
+        <div class="carrousel-wrapper">
+    
+            <button class="carrousel-btn prev" aria-label="Anterior">&#8249;</button>
+    
+            <div class="carrousel" id="carrousel-cristal">
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti-msj2-nobg.png" alt="Globo transparente con mensaje">
+                    </div>
+                    <div class="image-info">Confetti con mensaje</div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti4-nobg.png" alt="Globos de estrellas">
+                    </div>
+                    <div class="image-info">Confetti de colores</div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti3-nobg.png" alt="Mesa principal">
+                    </div>
+                    <div class="image-info">Confetti de corazones</div>
+                </article>
 
-        <div class="clients-scroll">
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Cumpleaños infantil
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Salón decorado
-                </div>
-
-            </article>
-
-            <article class="client-card">
-
-                <div class="client-image">
-                    FOTO EVENTO
-                </div>
-
-                <div class="client-info">
-                    Mesa principal
-                </div>
-
-            </article>
-
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti-msj1-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\msj2-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+            </div>
+    
+            <button class="carrousel-btn next" aria-label="Siguiente">&#8250;</button>
+    
         </div>
+    
+    </section>
 
+    <!-- Letras y Números carousel -->
+
+    <section class="globos-section">
+    
+        <div class="section-header" id="letras-numeros">
+            <div>
+                <h2>Letras y Números</h2>
+                <p>letras y números metalizados de 45cm color plateado, ideales para cumpleaños, 
+                    aniversarios y eventos especiales.</p>
+            </div>
+            <div class="header-prices">
+                <div class="price-tag">
+                    Sin helio · $900
+                </div>
+
+                <div class="price-tag">
+                    Con helio · $7.500
+                </div>
+            </div>
+        </div>
+    
+        <div class="carrousel-wrapper">
+    
+            <button class="carrousel-btn prev" aria-label="Anterior">&#8249;</button>
+    
+            <div class="carrousel" id="carrousel-cristal">
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti-msj2-nobg.png" alt="Globo transparente con mensaje">
+                    </div>
+                    <div class="image-info">Confetti con mensaje</div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti4-nobg.png" alt="Globos de estrellas">
+                    </div>
+                    <div class="image-info">Confetti de colores</div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti3-nobg.png" alt="Mesa principal">
+                    </div>
+                    <div class="image-info">Confetti de corazones</div>
+                </article>
+
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\confetti-msj1-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+    
+                <article class="image-container">
+                    <div class="image">
+                        <img src="..\images\globos\cristal\msj2-nobg.png" alt="Mesa principal">
+                    </div>
+                </article>
+            </div>
+    
+            <button class="carrousel-btn next" aria-label="Siguiente">&#8250;</button>
+    
+        </div>
+    
     </section>
 
     <!-- Letras y Números -->
 
     <section class="globos-section">
 
-        <div class="section-header">
+        <div class="section-header" id="letras-numeros">
 
             <div>
                 <h2>
@@ -403,39 +464,39 @@
 
         </div>
 
-        <div class="clients-scroll">
+        <div class="carrousel">
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Cumpleaños infantil
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Salón decorado
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Mesa principal
                 </div>
 
@@ -449,7 +510,7 @@
 
     <section class="globos-section">
 
-        <div class="section-header">
+        <div class="section-header" id="numeros-gigantes">
 
             <div>
                 <h2>
@@ -472,39 +533,39 @@
 
         </div>
 
-        <div class="clients-scroll">
+        <div class="carrousel">
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Cumpleaños infantil
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Salón decorado
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Mesa principal
                 </div>
 
@@ -532,39 +593,39 @@
 
         </div>
 
-        <div class="clients-scroll">
+        <div class="carrousel">
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Cumpleaños infantil
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Salón decorado
                 </div>
 
             </article>
 
-            <article class="client-card">
+            <article class="image-container">
 
-                <div class="client-image">
+                <div class="image">
                     FOTO EVENTO
                 </div>
 
-                <div class="client-info">
+                <div class="image-info">
                     Mesa principal
                 </div>
 
@@ -572,6 +633,15 @@
 
         </div>
 
+    </section>
+    <!-- CTA FINAL -->
+
+    <section class="final-cta">
+        <h2>¿Ya sabés qué estilo querés?</h2>
+
+        <p>Te ayudamos a elegir la combinación perfecta para tu evento.</p>
+
+        <a href="#" class="final-cta-btn">Consultar por WhatsApp</a>
     </section>
 </main>
     <!-- link to the js  -->
