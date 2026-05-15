@@ -1,6 +1,6 @@
 const root = document.getElementById('view-globos');
 if (root) {
-    const quickButtons = root.querySelectorAll('.quick-btn');
+    const quickButtons = root.querySelectorAll('.gl-quick-btn');
 
     quickButtons.forEach(button => {
         button.addEventListener('click', () => {
@@ -15,8 +15,8 @@ if (root) {
     });
 
     // Hero primary button: scroll to promotions header
-    const heroPrimary = root.querySelector('.hero-btn.primary');
-    const promoHeader = root.querySelector('.promo-header');
+    const heroPrimary = root.querySelector('.gl-hero-btn.primary');
+    const promoHeader = root.querySelector('.gl-promo-header');
     if (heroPrimary && promoHeader) {
         heroPrimary.addEventListener('click', () => {
             promoHeader.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -33,10 +33,10 @@ if (root) {
  */
 function initCarrousel(trackId) {
     const track   = root ? root.querySelector('#' + trackId) : document.getElementById(trackId);
-    const wrapper = track.closest('.carrousel-wrapper');
-    const btnPrev = wrapper.querySelector('.carrousel-btn.prev');
-    const btnNext = wrapper.querySelector('.carrousel-btn.next');
-    const cards   = [...track.querySelectorAll('.image-container')];
+    const wrapper = track.closest('.gl-carrousel-wrapper');
+    const btnPrev = wrapper.querySelector('.gl-carrousel-btn.prev');
+    const btnNext = wrapper.querySelector('.gl-carrousel-btn.next');
+    const cards   = [...track.querySelectorAll('.gl-image-container')];
 
     if (!cards.length) return;
 
@@ -71,13 +71,10 @@ function initCarrousel(trackId) {
 
     /* ── Actualizar flechas al scrollear ─────────────────────── */
     function onScroll() {
-        const trackRect = track.getBoundingClientRect();
-        const style = getComputedStyle(track);
-        const paddingRight = parseFloat(style.paddingRight) || 0;
+        const atStart = track.scrollLeft <= 1;
+        const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 1;
 
-        const lastRect = cards[cards.length - 1].getBoundingClientRect();
-        const atEnd = lastRect.right <= trackRect.right - paddingRight + 1;
-
+        btnPrev.classList.toggle('hidden', atStart);
         btnNext.classList.toggle('hidden', atEnd);
     }
 
@@ -96,6 +93,8 @@ function initCarrousel(trackId) {
         btnNext.style.display = needsScroll ? '' : 'none';
 
         if (needsScroll) {
+            btnPrev.classList.add('hidden');
+            btnNext.classList.remove('hidden');
             requestAnimationFrame(() => {
                 track.scrollLeft = 0;
                 requestAnimationFrame(() => {

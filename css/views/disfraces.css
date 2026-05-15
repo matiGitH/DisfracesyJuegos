@@ -31,12 +31,6 @@
   --nav-links-inset-opacity: 0;
 }
 
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
 .dis-hero{
   display:flex;
   flex-direction:column;
