@@ -33,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
         // When splash animation ends:
         splash.addEventListener("transitionend", (e) => {
             if (e.propertyName !== "transform") return;
-            
 
             // Get target view and show it
             const targetId = splash.dataset.target;
@@ -41,6 +40,10 @@ document.addEventListener("DOMContentLoaded", () => {
             const ViewContainer = document.getElementById("view-container");
             targetView.classList.remove("hidden");
             ViewContainer.classList.remove("hidden");
+
+            // Update url to 'url#view-name'
+            const viewName = targetId.replace("view-", "");
+            history.pushState(null, "", "#" + viewName);
 
             // Get overlay and color
             const overlay = document.getElementById("transition-overlay");
@@ -82,6 +85,51 @@ document.addEventListener("DOMContentLoaded", () => {
             container.classList.add("active");
         });
     });
+});
+
+// Direct URL access via hash
+document.addEventListener("DOMContentLoaded", () => {
+    const hash = window.location.hash.replace("#", "");
+    if (!hash) return;
+
+    const targetId = "view-" + hash;
+    const targetView = document.getElementById(targetId);
+    if (!targetView) return;
+
+    // Mostrar view y container
+    const viewContainer = document.getElementById("view-container");
+    viewContainer.classList.remove("hidden");
+    targetView.classList.remove("hidden");
+
+    // Ocultar main
+    const mainView = document.getElementById("view-main");
+    mainView.style.display = "none";
+
+    // Aplicar color al nav
+    const nav = document.querySelector(".navbar");
+    const colorName = targetView.getAttribute("color");
+    if (colorName) nav.classList.add("nav-" + colorName);
+});
+
+// doesn't show the body until the page has completely loaded
+document.addEventListener("DOMContentLoaded", () => {
+    const hash = window.location.hash.replace("#", "");
+
+    if (hash) {
+        const targetId = "view-" + hash;
+        const targetView = document.getElementById(targetId);
+        if (targetView) {
+            document.getElementById("view-container").classList.remove("hidden");
+            targetView.classList.remove("hidden");
+            document.getElementById("view-main").style.display = "none";
+            const nav = document.querySelector(".navbar");
+            const colorName = targetView.getAttribute("color");
+            if (colorName) nav.classList.add("nav-" + colorName);
+        }
+    }
+
+    // Mostrar el body una vez que todo está listo
+    document.body.style.visibility = "visible";
 });
 
 // Me queda pendiente usar este codigo. Debe ejecutarse si el usuario regresa al main page. Este código elimina la etiqueta de color del nav volviendolo a la normalidad
