@@ -1,205 +1,282 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-<title>Globos - Opción 2</title>
+    <title>Living Lounge</title>
 
-<style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-:root{
-    --red-rgb: 255, 27, 28;
-    --accent: rgb(var(--red-rgb));
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    background:#fff5f5;
-    font-family:Arial,sans-serif;
-    padding:1rem 1rem;
-}
-
-.balloon-section{
-
-    width:min(1100px, 94%);
-    margin:auto;
-
-    border-radius:32px;
-
-    padding:2rem;
-}
-
-.header{
-    display: flex;
-
-    margin-bottom:2rem;
-}
-
-.section-title{
-
-    font-size:2.5rem;
-    font-weight:900;
-
-    color:var(--accent);
-
-    margin-bottom:.8rem;
-}
-
-.section-subtitle{
-
-    color:#666;
-
-    max-width:700px;
-
-    line-height:1.6;
-
-    margin-bottom:1.5rem;
-}
-
-.header-prices{
-
-    display:flex;
-    gap:1rem;
-    justify-content: flex-start;
-    align-items: center;
-}
-
-.price-tag{
-
-    background:rgb(var(--red-rgb));
-
-    color:white;
-
-    padding:1rem 1.2rem;
-
-    border-radius:18px;
-
-    font-weight:800;
-
-    box-shadow:
-        0 10px 25px rgba(var(--red-rgb), .22);
-    width: fit-content;
-    height:fit-content
-}
-
-.gallery{
-
-    display:grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap:1.2rem;
-}
-
-.gallery-card{
-
-    background:white;
-
-    border-radius:24px;
-
-    overflow:hidden;
-
-    border:2px solid rgba(var(--red-rgb), .08);
-}
-
-.gallery-image{
-
-    aspect-ratio:1 / 1;
-
-    background:rgba(var(--red-rgb), .08);
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    color:var(--accent);
-    font-weight:800;
-}
-
-.gallery-content{
-    padding:1.2rem;
-}
-
-.gallery-content h3{
-    margin-bottom:.5rem;
-}
-
-.gallery-content p{
-    color:#666;
-    line-height:1.5;
-}
-
-</style>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="prueba2.css">
 </head>
+
 <body>
 
-<section class="balloon-section">
+<div id="view-living">
 
-    <div class="header">
+    <!-- HERO -->
 
-        <div class="header-info">
-            <h2 class="section-title">
-                Metalizados
+    <section class="li-hero">
+
+        <div class="li-hero-text">
+
+            <div class="li-hero-tag">
+                Living lounge para eventos
+            </div>
+
+            <h1 class="li-hero-title">
+                Espacios cómodos,
+                <span>modernos y relajados</span>
+            </h1>
+
+            <p class="li-hero-subtitle">
+                Creamos sectores living para cumpleaños, eventos infantiles y reuniones.
+                Puffs cómodos, mesas blancas y detalles de color para transformar cualquier espacio.
+            </p>
+
+            <div class="li-hero-features">
+
+                <div class="li-feature">
+                    <h3>Puffs adultos</h3>
+                    <p>
+                        Blancos, amplios y elegantes.
+                    </p>
+                </div>
+
+                <div class="li-feature">
+                    <h3>Puffs infantiles</h3>
+                    <p>
+                        Más pequeños y coloridos.
+                    </p>
+                </div>
+
+                <div class="li-feature">
+                    <h3>Mesas decoradas</h3>
+                    <p>
+                        Caminos de colores a elección.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="li-hero-visual">
+
+            <div class="li-hero-main-image">
+                <img src="..\images\living\living5.jpeg" alt="">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRECIOS -->
+
+    <section class="li-price-section">
+
+        <article class="li-price-card">
+
+            <div class="li-price-top">
+
+                <h2>
+                    Living Adultos
+                </h2>
+
+                <p>
+                    Ideal para zonas chill, eventos nocturnos o espacios lounge.
+                </p>
+
+            </div>
+
+            <div class="li-price-content">
+
+                <div class="li-price-line">
+
+                    <div class="li-price-label">
+                        10 puffs + 2 mesas
+                    </div>
+
+                    <div class="li-price-value">
+                        $35.000
+                    </div>
+
+                </div>
+
+                <div class="li-price-line">
+
+                    <div class="li-price-label">
+                        20 puffs + 4 mesas
+                    </div>
+
+                    <div class="li-price-value">
+                        $70.000
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <article class="li-price-card">
+
+            <div class="li-price-top">
+
+                <h2>
+                    Living Infantil
+                </h2>
+
+                <p>
+                    Colorido, cómodo y pensado para chicos.
+                </p>
+
+            </div>
+
+            <div class="li-price-content">
+
+                <div class="li-price-line">
+
+                    <div class="li-price-label">
+                        10 puffs + 2 mesas
+                    </div>
+
+                    <div class="li-price-value">
+                        $25.000
+                    </div>
+
+                </div>
+
+                <div class="li-price-line">
+
+                    <div class="li-price-label">
+                        20 puffs + 4 mesas
+                    </div>
+
+                    <div class="li-price-value">
+                        $50.000
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- NOTA -->
+
+    <section class="li-note-box">
+
+        <h2>
+            Todo listo para tu evento
+        </h2>
+
+        <p>
+            Los caminos de mesa pueden combinarse con la temática del evento.
+            Actualmente contamos con hasta 20 puffs disponibles por categoría.
+        </p>
+
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="li-gallery-section">
+
+        <div class="li-gallery-header">
+
+            <h2 class="li-gallery-title">
+                Inspiración real
             </h2>
 
-            <p class="section-subtitle">
-                Los más elegidos para cumpleaños, regalos y decoraciones modernas.
+            <p class="li-gallery-subtitle">
+                Algunas ideas de armado y ambientación.
             </p>
-        </div>
-        <div class="header-prices">
-
-            <div class="price-tag">
-                Sin helio · $900
-            </div>
-
-            <div class="price-tag">
-                Con helio · $7.500
-            </div>
-
-            <div class="price-tag">
-                Mensaje · +$1.000
-            </div>
 
         </div>
 
-    </div>
+        <div class="li-masonry">
 
-    <div class="gallery">
+            <article class="li-masonry-item">
+                <div class="li-masonry-image tall">
+                    <img src="..\images\living\living1.jpeg" alt="">
+                </div>
+            </article>
 
-        <article class="gallery-card">
-            <div class="gallery-image">FOTO</div>
-            <div class="gallery-content">
-                <h3>Estrella</h3>
-                <p>Ideal para decorar espacios principales.</p>
-            </div>
-        </article>
+            <article class="li-masonry-item">
+                <div class="li-masonry-image medium">
+                    <img src="..\images\living\living4.jpeg" alt="">
+                </div>
+            </article>
 
-        <article class="gallery-card">
-            <div class="gallery-image">FOTO</div>
-            <div class="gallery-content">
-                <h3>Corazón</h3>
-                <p>Perfectos para regalos y sorpresas.</p>
-            </div>
-        </article>
+            <article class="li-masonry-item">
+                <div class="li-masonry-image small">
+                    <img src="..\images\living\living3.jpeg" alt="">
+                </div>
+            </article>
 
-        <article class="gallery-card">
-            <div class="gallery-image">FOTO</div>
-            <div class="gallery-content">
-                <h3>Personalizados</h3>
-                <p>Con nombres, frases o mensajes.</p>
-            </div>
-        </article>
+            <article class="li-masonry-item">
+                <div class="li-masonry-image tall">
+                    <img src="..\images\living\living7.jpeg" alt="">
+                </div>
+            </article>
 
-    </div>
+            <article class="li-masonry-item">
+                <div class="li-masonry-image medium">
+                    <img src="..\images\living\living-mini1.jpeg" alt="">
+                </div>
+            </article>
 
-</section>
+            <article class="li-masonry-item">
+                <div class="li-masonry-image small">
+                    <img src="..\images\living\living8.jpeg" alt="">
+                </div>
+            </article>
+
+            <article class="li-masonry-item">
+                <div class="li-masonry-image medium">
+                    <img src="..\images\living\living6.jpeg" alt="">
+                </div>
+            </article>
+
+            <article class="li-masonry-item">
+                <div class="li-masonry-image tall">
+                    <img src="..\images\living\living2.jpeg" alt="">
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="li-final-cta">
+
+        <div class="li-final-cta-text">
+
+            <h2>
+                ¿Ya imaginaste tu espacio?
+            </h2>
+
+            <p>
+                Consultanos disponibilidad, colores y armado.
+                Podemos ayudarte a combinar el living con la temática del evento.
+            </p>
+
+        </div>
+
+        <button class="li-final-button">
+            Consultar por WhatsApp
+        </button>
+
+    </section>
+
+</div>
 
 </body>
 </html>
