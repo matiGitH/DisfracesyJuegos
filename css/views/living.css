@@ -545,15 +545,6 @@ body{
 
     gap:
         1.3rem;
-
-    /*
-        FIX PRINCIPAL:
-        "dense" hace que cuando un ítem grande no entra en la posición actual,
-        el algoritmo NO deja el hueco vacío y sigue. En cambio, sigue buscando
-        hacia atrás para ver si algún ítem posterior más pequeño puede llenar
-        ese hueco. Elimina los espacios en blanco internos del grid.
-    */
-    /* grid-auto-flow: row dense; */
 }
 
 /* cards */
