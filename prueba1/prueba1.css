@@ -1,397 +1,199 @@
-
-/* =========================
-   RESET
-========================= */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+:root {
+    --yellow-rgb: 252, 226, 47;
 }
+#view-nosotros {
+  --accent-color: rgb(var(--yellow-rgb));
+  --accent-color-rgb: var(--yellow-rgb);
 
-body{
+  --accent:
+    rgb(var(--yellow-rgb));
 
-    font-family:
-        "Poppins",
-        sans-serif;
+  --accent-soft:
+    rgba(var(--yellow-rgb), .14);
 
-    background:
-        #fffaf7;
+  --yellow-dark:
+    #caa900;
 
-    color:
-        #2a2a2a;
+  background:
+    #fffdf4;
 
-    overflow-x:hidden;
-}
+  min-height:
+    100vh;
 
-/* =========================
-   VARIABLES
-========================= */
-
-:root{
-
-    --orange-rgb:
-        254, 145, 76;
-
-    --accent:
-        rgb(var(--orange-rgb));
-
-    --orange-dark:
-        #d96f2c;
-}
-
-/* =========================
-   MAIN
-========================= */
-
-.an-page{
-
-    width:100%;
-
-    display:flex;
-    flex-direction:column;
-    align-items:center;
+  padding-bottom:
+    7rem;
 }
 
 /* =========================
    HERO
 ========================= */
 
-.an-hero{
+.nos-hero{
 
-    width:min(1250px, 94%);
+    width:
+        min(1300px, 94%);
 
-    margin-top:5rem;
+    margin:
+        6rem auto 5rem;
 
-    display:grid;
+    display:
+        grid;
 
     grid-template-columns:
-        1fr 1fr;
+        1.1fr .9fr;
 
-    gap:4rem;
+    gap:
+        3rem;
 
-    align-items:center;
+    align-items:
+        center;
 }
 
-.an-hero-content{
+.nos-kicker{
 
-    display:flex;
-    flex-direction:column;
+    display:
+        inline-block;
 
-    gap:1.4rem;
-}
+    padding:
+        .5rem 1rem;
 
-.an-tag{
-
-    width:fit-content;
-
-    padding:.55rem 1rem;
-
-    border-radius:999px;
+    border-radius:
+        999px;
 
     background:
-        rgba(var(--orange-rgb), .14);
+        var(--accent-soft);
 
     color:
-        var(--orange-dark);
+        var(--yellow-dark);
 
-    font-size:.9rem;
-    font-weight:700;
+    font-weight:
+        700;
+
+    margin-bottom:
+        1.2rem;
+
+    font-family:
+        "Poppins",
+        sans-serif;
 }
 
-.an-title{
+.nos-hero-text h1{
 
     font-family:
         "Fredoka",
         sans-serif;
 
     font-size:
-        clamp(3rem, 7vw, 5.8rem);
+        clamp(3rem, 6vw, 5rem);
 
-    line-height:.95;
+    line-height:
+        1.05;
+
+    margin-bottom:
+        1.5rem;
 
     color:
-        var(--accent);
+        #222;
 }
 
-.an-subtitle{
+.nos-hero-text p{
 
-    max-width:
-        560px;
-
-    font-size:
-        1.05rem;
+    font-family:
+        "Poppins",
+        sans-serif;
 
     line-height:
         1.9;
 
     color:
         #555;
-}
 
-.an-div-button{
-
-    display:flex;
-
-    margin-top:.5rem;
-}
-
-.an-btn {
-
-    padding: 1rem 1.5rem;
-
-    border-radius: 18px;
-
-    text-decoration: none;
-
-    font-weight: 700;
-
-    transition: .25s ease;
-
-    background:
-        var(--accent);
-
-    color: white;
-
-    box-shadow:
-        0 14px 35px rgba(var(--orange-rgb), .22);
-}
-
-.an-btn:hover{
-
-    transform:
-        translateY(-3px);
-}
-
-
-/* =========================
-   HERO VISUAL
-========================= */
-
-.an-hero-visual {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-auto-rows: 160px;   /* unidad base; tall = 2 filas = 320px + gap */
-    gap: 1rem;
-}
-
-/* Que las fotos llenen su celda en lugar de usar altura fija */
-.an-hero-visual .an-photo {
-    height: auto;
-}
-
-/* google1 → col 1, filas 1-2 */
-.an-hero-visual .an-photo:nth-child(1) {
-    grid-row: span 2;
-}
-
-/* google4 → col 1, fila 3 (se fuerza para no ir a col 2) */
-.an-hero-visual .an-photo:nth-child(3) {
-    grid-column: 1;
-    grid-row: 3;
-}
-
-/* google2 → col 2, filas 2-3 */
-.an-hero-visual .an-photo:nth-child(4) {
-    grid-column: 2;
-    grid-row: span 2;
-}
-
-.an-photo{
-
-    border-radius:30px;
-
-    overflow:hidden;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(var(--orange-rgb), .18),
-            rgba(var(--orange-rgb), .05)
-        );
-
-    box-shadow:
-        0 18px 40px rgba(var(--orange-rgb), .12);
-}
-
-.an-photo img{
-
-    width:100%;
-    height:100%;
-
-    object-fit:cover;
-
-    display:block;
-}
-
-/* =========================
-   INFO STRIP
-========================= */
-
-.an-strip{
-
-    width:min(1200px, 94%);
-
-    margin-top:5rem;
-    padding:2rem;
-
-    border-radius:30px;
-
-    display:grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap:1.5rem;
-
-    background:white;
-
-    box-shadow:
-        0 16px 40px rgba(var(--orange-rgb), .10);
-}
-
-.an-strip-item{
-
-    padding:1rem;
-
-    display:flex;
-    flex-direction:column;
-
-    gap:.8rem;
-}
-
-.an-strip-item h3{
-
-    font-family:
-        "Fredoka",
-        sans-serif;
-
-    font-size:1.5rem;
-
-    color:
-        var(--orange-dark);
-}
-
-.an-strip-item p{
-
-    line-height:1.8;
-
-    color:#555;
-}
-
-/* =========================
-   SIMPLE GALLERY
-========================= */
-
-.an-gallery{
-
-    width:min(1200px, 94%);
-
-    margin-top:5rem;
-}
-
-.an-gallery-header{
-
-    margin-bottom:2rem;
-}
-
-.an-gallery-title{
-
-    font-family:
-        "Fredoka",
-        sans-serif;
+    max-width:
+        700px;
 
     font-size:
-        clamp(2.2rem, 5vw, 4rem);
-
-    color:
-        var(--accent);
-
-    margin-bottom:.7rem;
+        1.05rem;
 }
 
-.an-gallery-subtitle{
+.nos-hero-image{
 
-    color:#555;
-
-    line-height:1.8;
-
-    max-width:650px;
-}
-
-.an-gallery-grid{
-
-    display:grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap:1.2rem;
-}
-
-.an-gallery-card{
-
-    border-radius:28px;
-
-    overflow:hidden;
-
-    background:white;
-
-    box-shadow:
-        0 14px 35px rgba(var(--orange-rgb), .10);
-
-    transition:.28s ease;
-}
-
-.an-gallery-card:hover{
-
-    transform:
-        translateY(-6px);
-}
-
-.an-gallery-card img{
-
-    width:100%;
-    height:100%;
-
-    aspect-ratio:1/1.15;
-
-    object-fit:cover;
-
-    display:block;
-}
-
-/* =========================
-   ANIMATORS BOX
-========================= */
-
-.an-join{
-
-    width:min(950px, 92%);
-
-    margin:
-        5rem auto 6rem;
-
-    padding:
-        2.4rem;
+    height:
+        480px;
 
     border-radius:
-        32px;
-
-    text-align:center;
+        42px;
 
     background:
         linear-gradient(
             135deg,
-            rgba(var(--orange-rgb), .20),
-            rgba(var(--orange-rgb), .10)
+            rgba(var(--yellow-rgb), .20),
+            rgba(var(--yellow-rgb), .05)
         );
 
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    font-weight:
+        700;
+
+    color:
+        var(--yellow-dark);
+
     box-shadow:
-        0 18px 45px rgba(var(--orange-rgb), .10);
+        0 20px 50px rgba(0,0,0,.06);
 }
 
-.an-join h2{
+
+/* =========================
+   STORY GRID
+========================= */
+
+.nos-story-grid{
+
+    width:
+        min(1300px, 94%);
+
+    margin:
+        0 auto 3rem;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:
+        2rem;
+}
+
+.nos-story-grid.reverse{
+
+    grid-template-columns:
+        1fr 1fr;
+}
+
+.nos-story-card{
+
+    background:
+        white;
+
+    border-radius:
+        36px;
+
+    padding:
+        3rem;
+
+    box-shadow:
+        0 16px 45px rgba(0,0,0,.05);
+}
+
+.nos-story-card h2{
 
     font-family:
         "Fredoka",
@@ -400,65 +202,301 @@ body{
     font-size:
         clamp(2rem, 4vw, 3rem);
 
+    line-height:
+        1.15;
+
+    margin:
+        1rem 0 1.3rem;
+
     color:
-        var(--orange-dark);
-
-    margin-bottom:1rem;
+        #222;
 }
 
-.an-join p{
+.nos-story-card p{
 
-    max-width:650px;
+    font-family:
+        "Poppins",
+        sans-serif;
 
-    margin:auto;
+    line-height:
+        1.9;
 
-    line-height:1.9;
-
-    color:#555;
+    color:
+        #555;
 }
+
+.nos-label{
+
+    color:
+        var(--yellow-dark);
+
+    font-weight:
+        700;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+}
+
+.image-card{
+
+    min-height:
+        420px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--yellow-rgb), .20),
+            rgba(var(--yellow-rgb), .05)
+        );
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        var(--yellow-dark);
+
+    font-weight:
+        700;
+}
+
 
 /* =========================
-   RESPONSIVE
+   VALUES
 ========================= */
 
-@media (max-width: 950px){
+.nos-values{
 
-    .an-hero{
+    width:
+        min(1300px, 94%);
 
-        grid-template-columns:1fr;
-    }
-
-    .an-strip{
-
-        grid-template-columns:1fr;
-    }
-
-    .an-gallery-grid{
-
-        grid-template-columns:
-            repeat(2, 1fr);
-    }
+    margin:
+        6rem auto;
 }
 
-@media (max-width: 650px){
+.nos-values-header{
 
-    .an-buttons{
+    text-align:
+        center;
 
-        flex-direction:column;
+    margin-bottom:
+        3rem;
+}
+
+.nos-values-header h2{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    font-size:
+        clamp(2.3rem, 5vw, 4rem);
+
+    margin-top:
+        1rem;
+
+    color:
+        #222;
+}
+
+.nos-values-grid{
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+
+    gap:
+        1.5rem;
+}
+
+.nos-value-card{
+
+    background:
+        white;
+
+    border-radius:
+        32px;
+
+    padding:
+        2rem;
+
+    text-align:
+        center;
+
+    box-shadow:
+        0 14px 40px rgba(0,0,0,.05);
+
+    transition:
+        .25s ease;
+}
+
+.nos-value-card:hover{
+
+    transform:
+        translateY(-6px);
+}
+
+.nos-value-icon{
+
+    width:
+        72px;
+
+    height:
+        72px;
+
+    margin:
+        0 auto 1.2rem;
+
+    border-radius:
+        24px;
+
+    background:
+        var(--accent-soft);
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    font-size:
+        2rem;
+
+    color:
+        var(--yellow-dark);
+}
+
+.nos-value-card h3{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    margin-bottom:
+        .7rem;
+
+    font-size:
+        1.5rem;
+}
+
+.nos-value-card p{
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    color:
+        #666;
+
+    line-height:
+        1.8;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.nos-final-box{
+
+    width:
+        min(1000px, 92%);
+
+    margin:
+        0 auto;
+
+    padding:
+        4rem 2rem;
+
+    border-radius:
+        42px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--yellow-rgb), .22),
+            rgba(var(--yellow-rgb), .08)
+        );
+
+    text-align:
+        center;
+}
+
+.nos-final-box h2{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    font-size:
+        clamp(2.2rem, 5vw, 3.8rem);
+
+    margin-bottom:
+        1rem;
+
+    color:
+        #222;
+}
+
+.nos-final-box p{
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    color:
+        #555;
+
+    line-height:
+        1.9;
+
+    max-width:
+        700px;
+
+    margin:
+        0 auto;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:900px){
+
+    .nos-hero,
+    .nos-story-grid{
+
+        grid-template-columns:
+            1fr;
     }
 
-    .an-gallery-grid{
+    .nos-hero{
 
-        grid-template-columns:1fr;
+        margin-top:
+            4rem;
     }
 
-    .an-hero-visual{
+    .nos-hero-image{
 
-        grid-template-columns:1fr;
+        height:
+            340px;
     }
 
-    .tall,
-    .small{
-        height:260px;
+    .nos-story-card{
+
+        padding:
+            2rem;
     }
 }

@@ -111,7 +111,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (colorName) nav.classList.add("nav-" + colorName);
 });
 
+// Gestiona hashes y views para navegar entre URLs
 window.addEventListener("popstate", () => {
+    const overlay = document.getElementById("transition-overlay");
+    overlay.classList.add("hidden");
+    overlay.classList.remove("fade-out");
+
+    document.querySelectorAll(".splash").forEach(s => s.classList.remove("active"));
+    document.querySelectorAll(".container").forEach(c => c.classList.remove("active"));
+
     const hash = window.location.hash.replace("#", "");
 
     // Ocultar todas las views
@@ -153,3 +161,36 @@ document.fonts.ready.then(() => {
         document.body.classList.remove("no-transition");
     });
 });
+
+
+// =========================
+// REVIEWS CAROUSEL
+// =========================
+
+const reviewsTrack =
+    document.querySelector(".reviews-track");
+
+const leftArrow =
+    document.querySelector(".reviews-arrow.left");
+
+const rightArrow =
+    document.querySelector(".reviews-arrow.right");
+
+if(reviewsTrack){
+
+    rightArrow.addEventListener("click", () => {
+
+        reviewsTrack.scrollBy({
+            left: 380,
+            behavior: "smooth"
+        });
+    });
+
+    leftArrow.addEventListener("click", () => {
+
+        reviewsTrack.scrollBy({
+            left: -380,
+            behavior: "smooth"
+        });
+    });
+}

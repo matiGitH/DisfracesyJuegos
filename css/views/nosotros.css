@@ -1,9 +1,3 @@
-#view-nosotros {
-  --accent-color: rgb(var(--yellow-rgb));
-  --accent-color-rgb: var(--yellow-rgb);
-  --accent-bg: var(--yellow-bg);
-}
-
 .nav-yellow{
   --nav-bg: rgb(var(--yellow-rgb));
   --nav-shadow: rgba(0, 0, 0, 0.3);
@@ -15,4 +9,456 @@
   --nav-wsp-border-color: rgba(255, 255, 255, 1);
   --nav-wsp-color: white;
   --nav-wsp-shadow-rgb: (0,0,0);
+}
+
+/* =========================
+   NOSOTROS
+========================= */
+
+#view-nosotros{
+
+    --accent-color:
+        rgb(var(--yellow-rgb));
+
+    --accent-soft:
+        rgba(var(--yellow-rgb), .14);
+
+    --yellow-dark:
+        #d1b300;
+
+    background:
+        #fffdf6;
+
+    min-height:
+        100vh;
+
+    padding-bottom:
+        7rem;
+}
+
+
+/* =========================
+   GENERAL
+========================= */
+
+.nos-label{
+
+    display:
+        inline-block;
+
+    padding:
+        .45rem 1rem;
+
+    border-radius:
+        999px;
+
+    background:
+        var(--accent-soft);
+
+    color:
+        var(--yellow-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-weight:
+        700;
+
+    font-size:
+        .95rem;
+}
+
+.nos-story-text h2,
+.nos-memory-box h2,
+.nos-community-text h2,
+.nos-final-box h2{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    line-height:
+        1.1;
+
+    color:
+        #222;
+}
+
+.nos-story-text p,
+.nos-memory-box p,
+.nos-community-text p,
+.nos-final-box p{
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    line-height:
+        1.95;
+
+    color:
+        #555;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.nos-hero{
+
+    width:
+        min(1300px, 94%);
+
+    margin:
+        6rem auto 7rem;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.1fr .9fr;
+
+    gap:
+        4rem;
+
+    align-items:
+        center;
+}
+
+.nos-hero-text h1{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    font-size:
+        clamp(3rem, 6vw, 5.4rem);
+
+    line-height:
+        1.02;
+
+    margin:
+        1.5rem 0;
+
+    color:
+        #222;
+}
+
+.nos-hero-text p{
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        1.08rem;
+
+    line-height:
+        1.95;
+
+    color:
+        #555;
+
+    max-width:
+        650px;
+}
+
+.nos-kicker{
+
+    display:
+        inline-block;
+
+    padding:
+        .5rem 1rem;
+
+    border-radius:
+        999px;
+
+    background:
+        var(--accent-soft);
+
+    color:
+        var(--yellow-dark);
+
+    font-weight:
+        700;
+
+    margin-bottom:
+        1.2rem;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+}
+
+
+.nos-hero-image{
+
+    height:
+        520px;
+
+    border-radius:
+        42px;
+
+    overflow:
+        hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--yellow-rgb), .22),
+            rgba(var(--yellow-rgb), .06)
+        );
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        var(--yellow-dark);
+
+    font-weight:
+        700;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.06);
+}
+
+
+/* =========================
+   STORY SECTIONS
+========================= */
+
+.nos-story-section {
+
+    width:
+        min(1250px, 92%);
+
+    margin:
+        0 auto 4rem;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:
+        2.5rem;
+
+    align-items:
+        center;
+}
+
+.nos-story-section.reverse{
+
+    direction:
+        rtl;
+}
+
+.nos-story-section.reverse > *{
+
+    direction:
+        ltr;
+}
+
+.nos-story-text,
+.nos-community-text{
+
+    padding:
+        1rem;
+}
+
+.nos-story-text h2,
+.nos-community-text h2{
+
+    font-size:
+        clamp(2.2rem, 5vw, 4rem);
+
+    margin:
+        1.3rem 0 1.5rem;
+}
+
+.nos-story-image,
+.nos-community-image{
+
+    min-height:
+        420px;
+
+    border-radius:
+        38px;
+
+    overflow:
+        hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--yellow-rgb), .20),
+            rgba(var(--yellow-rgb), .05)
+        );
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        var(--yellow-dark);
+
+    font-weight:
+        700;
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.05);
+}
+
+
+/* =========================
+   MEMORY BOX
+========================= */
+
+.nos-memory-box{
+
+    width:
+        min(1100px, 92%);
+
+    margin:
+        6rem auto;
+
+    padding:
+        5rem 3rem;
+
+    border-radius:
+        42px;
+
+    text-align:
+        center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(var(--yellow-rgb), .18),
+            rgba(var(--yellow-rgb), .05)
+        );
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.04);
+}
+
+.nos-memory-box h2{
+
+    font-size:
+        clamp(2.5rem, 5vw, 4.3rem);
+
+    margin:
+        1.5rem auto;
+
+    max-width:
+        900px;
+}
+
+.nos-memory-box p{
+
+    max-width:
+        760px;
+
+    margin:
+        0 auto;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.nos-final-box{
+
+    width:
+        min(1050px, 92%);
+
+    margin:
+        7rem auto 0;
+
+    text-align:
+        center;
+}
+
+.nos-final-box h2{
+
+    font-size:
+        clamp(2.5rem, 5vw, 4.5rem);
+
+    max-width:
+        900px;
+
+    margin:
+        0 auto 1.5rem;
+}
+
+.nos-final-box p{
+
+    max-width:
+        720px;
+
+    margin:
+        0 auto;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:950px){
+
+    .nos-hero,
+    .nos-story-section,
+    .nos-community-section{
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .nos-story-section.reverse{
+
+        direction:
+            ltr;
+    }
+
+    .nos-hero{
+
+        margin-top:
+            4rem;
+    }
+
+    .nos-hero-image{
+
+        height:
+            340px;
+    }
+
+    .nos-story-image,
+    .nos-community-image{
+
+        min-height:
+            300px;
+    }
+
+    .nos-memory-box{
+
+        padding:
+            3rem 2rem;
+    }
 }

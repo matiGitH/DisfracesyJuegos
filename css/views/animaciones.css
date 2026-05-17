@@ -401,6 +401,18 @@
     color:#555;
 }
 
+.an-join-link {
+    color: var(--orange-dark);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: opacity 0.2s ease;
+}
+
+.an-join-link:hover {
+    opacity: 0.7;
+}
+
 /* =========================
    RESPONSIVE
 ========================= */

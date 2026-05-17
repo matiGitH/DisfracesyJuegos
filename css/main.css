@@ -54,7 +54,7 @@ html, body {
 
 #splash-wrap {
   width: 100%;
-  max-height: 200vh;
+  height: fit-content;
   overflow-y: hidden;
   overflow-x: hidden;
   position: relative;
@@ -210,6 +210,340 @@ html, body {
 .green.container span {
   top: 45%;
   rotate: -20deg;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews-section{
+
+    width: min(1350px, 94%);
+
+    margin:
+        6rem auto 8rem;
+
+    padding:
+        3rem;
+
+    border-radius:
+        42px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.95),
+            rgba(255,255,255,.75)
+        );
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.06);
+
+    overflow: hidden;
+}
+
+/* header */
+
+.reviews-header{
+
+    text-align:
+        center;
+
+    margin-bottom:
+        3rem;
+}
+
+.reviews-kicker{
+
+    display:inline-block;
+
+    padding:
+        .45rem 1rem;
+
+    border-radius:
+        999px;
+
+    background:
+        rgba(var(--yellow-rgb), .18);
+
+    color:
+        #c58f00;
+
+    font-weight:
+        700;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    margin-bottom:
+        1rem;
+}
+
+.reviews-title{
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+    font-size:
+        clamp(2.3rem, 5vw, 4rem);
+
+    line-height:
+        1.1;
+
+    margin-bottom:
+        1rem;
+
+    color:
+        #222;
+}
+
+.reviews-subtitle{
+
+    max-width:
+        650px;
+
+    margin:
+        0 auto;
+
+    font-size:
+        1.05rem;
+
+    line-height:
+        1.7;
+
+    color:
+        #5d5d5d;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+}
+
+/* carousel */
+
+.reviews-carousel{
+
+    position: relative;
+
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.reviews-track{
+
+    display:flex;
+    gap:1.5rem;
+
+    overflow-x:auto;
+
+    scroll-behavior:smooth;
+
+    scrollbar-width:none;
+
+    padding:
+        .5rem;
+}
+
+.reviews-track::-webkit-scrollbar{
+    display:none;
+}
+
+/* cards */
+
+.review-card{
+
+    min-width:
+        340px;
+
+    max-width:
+        340px;
+
+    padding:
+        1.7rem;
+
+    border-radius:
+        32px;
+
+    background:
+        white;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.06);
+
+    transition:
+        .25s ease;
+
+    flex-shrink:0;
+}
+
+.review-card:hover{
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        0 18px 38px rgba(0,0,0,.10);
+}
+
+/* top */
+
+.review-top{
+
+    display:flex;
+    align-items:center;
+    gap:1rem;
+
+    margin-bottom:
+        1rem;
+}
+
+.review-avatar{
+
+    width:56px;
+    height:56px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-weight:700;
+
+    font-size:1.2rem;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgb(var(--blue-rgb)),
+            rgb(var(--green-rgb))
+        );
+
+    flex-shrink:0;
+}
+
+.review-top h3{
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        1.05rem;
+
+    margin-bottom:
+        .15rem;
+}
+
+.review-avatar img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:
+        cover;
+
+    display:block;
+}
+
+/* stars */
+
+.review-stars{
+
+    color:
+        #ffbf00;
+
+    letter-spacing:
+        2px;
+
+    margin-bottom:
+        1rem;
+
+    font-size:
+        1.1rem;
+}
+
+/* text */
+
+.review-text{
+
+    line-height:
+        1.8;
+
+    color:
+        #444;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+}
+
+/* arrows */
+
+.reviews-arrow{
+
+    width:52px;
+    height:52px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+        0 8px 22px rgba(0,0,0,.08);
+
+    font-size:
+        2rem;
+
+    cursor:pointer;
+
+    transition:
+        .22s ease;
+
+    flex-shrink:0;
+}
+
+.reviews-arrow:hover{
+
+    transform:
+        scale(1.08);
+
+    background:
+        rgb(var(--blue-rgb));
+
+    color:white;
+}
+
+/* responsive */
+
+@media (max-width:900px){
+
+    .reviews-section{
+
+        padding:
+            2rem 1.2rem;
+    }
+
+    .review-card{
+
+        min-width:
+            85vw;
+
+        max-width:
+            85vw;
+    }
+
+    .reviews-arrow{
+
+        display:none;
+    }
 }
 
 /* 🔹 FOOTER */
