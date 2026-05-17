@@ -490,20 +490,17 @@ categoryButtons.forEach(button => {
 
     button.addEventListener("click", () => {
 
-        // obtener texto del botón y escribirlo en el input y disparar búsqueda
-        const rawCategory =
-            button.childNodes[0].textContent.trim();
+    const rawCategory = button.childNodes[0].textContent.trim();
 
-        const normalizedCategory =
-            normalize(rawCategory);
+    // Si ya está activa, deseleccionar
+    if (button.classList.contains("active")) {
+        searchInput.value = "";
+        searchInput.dispatchEvent(new Event("input"));
+        return;
+    }
 
-        // escribir texto lindo
-        searchInput.value = rawCategory;
-
-        // usar versión normalizada internamente
-        searchInput.dispatchEvent(
-            new Event("input")
-        );
+    searchInput.value = rawCategory;
+    searchInput.dispatchEvent(new Event("input"));
     });
 });
 
@@ -528,14 +525,13 @@ searchInput.addEventListener("input", () => {
 
     const query = normalize(searchInput.value);
 
-    // separar input en palabras
     const queryWords = query
         .split(" ")
         .filter(word => word.trim() !== "");
 
     updateActiveCategories(query);
 
-    let visibleCards = 0;
+    const visible = [];
 
     costumes.forEach(costume => {
 
@@ -544,28 +540,38 @@ searchInput.addEventListener("input", () => {
             ...costume.tags
         ].join(" "));
 
-        // TODAS las palabras deben existir
-        const matches = queryWords.every(word =>
+        const matches = queryWords.length === 0 || queryWords.every(word =>
             searchableText.includes(word)
         );
 
-        costume.element.style.display =
-            matches ? "" : "none";
-
-        if(matches){
-            visibleCards++;
+        if (matches) {
+            visible.push(costume);
+        } else {
+            costume.element.style.display = "none";
         }
     });
 
-    // mensaje sin resultados
+    // Ordenar: nombre primero, tags después
+    if (queryWords.length > 0) {
+        visible.sort((a, b) => {
+            const aName = queryWords.every(w => normalize(a.name).includes(w));
+            const bName = queryWords.every(w => normalize(b.name).includes(w));
+            if (aName && !bName) return -1;
+            if (!aName && bName) return 1;
+            return 0;
+        });
+    }
 
-    if(visibleCards === 0){
+    // Reordenar en el DOM y mostrar
+    visible.forEach(costume => {
+        costume.element.style.display = "";
+        cardsGrid.appendChild(costume.element);
+    });
 
+    if (visible.length === 0) {
         cardsGrid.classList.add("hidden");
         noResults.classList.remove("hidden");
-
     } else {
-
         cardsGrid.classList.remove("hidden");
         noResults.classList.add("hidden");
     }
