@@ -111,26 +111,61 @@ document.addEventListener("DOMContentLoaded", () => {
     if (colorName) nav.classList.add("nav-" + colorName);
 });
 
-// doesn't show the body until the page has completely loaded
-document.addEventListener("DOMContentLoaded", () => {
+window.addEventListener("popstate", () => {
     const hash = window.location.hash.replace("#", "");
 
-    if (hash) {
-        const targetId = "view-" + hash;
-        const targetView = document.getElementById(targetId);
-        if (targetView) {
-            document.getElementById("view-container").classList.remove("hidden");
-            targetView.classList.remove("hidden");
-            document.getElementById("view-main").style.display = "none";
-            const nav = document.querySelector(".navbar");
-            const colorName = targetView.getAttribute("color");
-            if (colorName) nav.classList.add("nav-" + colorName);
-        }
-    }
+    // Ocultar todas las views
+    document.querySelectorAll(".view").forEach(v => v.classList.add("hidden"));
 
-    // Mostrar el body una vez que todo está listo
-    document.body.style.visibility = "visible";
+    if (!hash) {
+        // Volver al main
+        document.getElementById("view-container").classList.add("hidden");
+        document.getElementById("view-main").style.display = "";
+
+        // Sacar el color del nav
+        const nav = document.querySelector(".navbar");
+        nav.className = "navbar";
+
+    } else {
+        // Mostrar la view correspondiente
+        const targetView = document.getElementById("view-" + hash);
+        if (!targetView) return;
+
+        document.getElementById("view-container").classList.remove("hidden");
+        document.getElementById("view-main").style.display = "none";
+        targetView.classList.remove("hidden");
+
+        // Aplicar color al nav
+        const nav = document.querySelector(".navbar");
+        nav.className = "navbar";
+        const colorName = targetView.getAttribute("color");
+        if (colorName) nav.classList.add("nav-" + colorName);
+        requestAnimationFrame(() => {
+        nav.classList.remove("no-transition");
+}       );
+    }
 });
+
+// doesn't show the body until the page has completely loaded
+// document.addEventListener("DOMContentLoaded", () => {
+//     const hash = window.location.hash.replace("#", "");
+
+//     if (hash) {
+//         const targetId = "view-" + hash;
+//         const targetView = document.getElementById(targetId);
+//         if (targetView) {
+//             document.getElementById("view-container").classList.remove("hidden");
+//             targetView.classList.remove("hidden");
+//             document.getElementById("view-main").style.display = "none";
+//             const nav = document.querySelector(".navbar");
+//             const colorName = targetView.getAttribute("color");
+//             if (colorName) nav.classList.add("nav-" + colorName);
+//         }
+//     }
+
+//     // Mostrar el body una vez que todo está listo
+//     document.body.style.visibility = "visible";
+// });
 
 // Me queda pendiente usar este codigo. Debe ejecutarse si el usuario regresa al main page. Este código elimina la etiqueta de color del nav volviendolo a la normalidad
 // // 🔹 Limpiar clases anteriores del tipo "nav-*"
