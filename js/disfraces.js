@@ -1,8 +1,13 @@
 const costumes = [
     {
+        name: "Payaso Plim Plim",
+        image: "images/disfraces/plim-plim.jpg",
+        tags: ["dibujitos", "clasicos", "payaso"]
+    },
+    {
         name: "Abejita",
         image: "images/disfraces/abejita.jpg",
-        tags: ["animales"]
+        tags: ["animales", "payaso plim plim"]
     },
     {
         name: "Alegría",
@@ -22,14 +27,44 @@ const costumes = [
         tags: ["frozen","anna","disney","princesas","tendencia"]
     },
     {
+        name: "Elsa",
+        image: "images/disfraces/elsa.jpg",
+        tags: ["frozen", "disney", "princesas"]
+    },
+    {
+        name: "Elsa",
+        image: "images/disfraces/elsa-cabezon.jpg",
+        tags: ["frozen", "disney", "princesas"]
+    },
+    {
+        name: "Olaf",
+        image: "images/disfraces/olaf.jpg",
+        tags: ["frozen", "disney"]
+    },
+    {
         name: "Axel",
         image: "images/disfraces/axel-madagascar.jpg",
         tags: ["madagascar","animales"]
     },
     {
+        name: "Zenón",
+        image: "images/disfraces/zenon.jpg",
+        tags: ["granja zenon", "dibujitos", "clasicos"]
+    },
+    {
         name: "Bartolito",
         image: "images/disfraces/bartolito.jpg",
-        tags: ["granja de zenon", "zenon","dibujitos","animales"]
+        tags: ["granja zenon","dibujitos","animales"]
+    },
+    {
+        name: "Vaca Lola",
+        image: "images/disfraces/vaca-lola.jpg",
+        tags: ["granja zenon", "dibujitos", "animales", "clasicos"]
+    },
+    {
+        name: "Superman",
+        image: "images/disfraces/superman.jpg",
+        tags: ["dc", "superheroes", "liga de la justicia", "clasicos", "tendencia"]
     },
     {
         name: "Batman",
@@ -37,14 +72,39 @@ const costumes = [
         tags: ["dc", "liga de la justicia", "dibujitos", "superheroes", "clasicos"]
     },
     {
+        name: "Mujer Maravilla",
+        image: "images/disfraces/mujer-maravilla.jpg",
+        tags: ["dc", "superheroes", "liga de la justicia", "wonder woman"]
+    },
+    {
+        name: "Flash",
+        image: "images/disfraces/flash.jpg",
+        tags: ["dc", "superheroes", "liga de la justicia"]
+    },
+    {
+        name: "Iron Man",
+        image: "images/disfraces/iron-man.jpg",
+        tags: ["marvel","superheroes","avenger", "clasicos"]
+    },
+    {
+        name: "Capitán América",
+        image: "images/disfraces/capitan-america.png",
+        tags: ["marvel","superheroes", "vengador", "clasicos"]
+    },
+    {
+        name: "Hulk",
+        image: "images/disfraces/hulk.jpg",
+        tags: ["marvel","superheroes","avenger", "clasicos"]
+    },
+    {
+        name: "Spiderman",
+        image: "images/disfraces/spiderman.jpg",
+        tags: ["marvel", "superheroes", "avenger", "clasicos"]
+    },
+    {
         name: "Bella",
         image: "images/disfraces/bella.jpg",
         tags: ["bella y la bestia", "disney", "princesas", "clasicos"]
-    },
-    {
-        name: "Ben 10",
-        image: "images/disfraces/ben-10.jpg",
-        tags: ["cartoon network","dibujitos","superheroes","accion","clasicos"]
     },
     {
         name: "Bestia",
@@ -55,6 +115,71 @@ const costumes = [
         name: "Blancanieves",
         image: "images/disfraces/blancanieves.jpg",
         tags: ["disney","princesas","clasicos"]
+    },
+    {
+        name: "Maléfica",
+        image: "images/disfraces/malefica.jpg",
+        tags: ["la bella durmiente", "disney", "villano"]
+    },
+    {
+        name: "Jazmín",
+        image: "images/disfraces/jazmin.jpg",
+        tags: ["aladdin", "aladin", "disney", "princesas"]
+    },
+    {
+        name: "Mirabel",
+        image: "images/disfraces/mirabel.jpg",
+        tags: ["encanto", "disney", "princesas"]
+    },
+    {
+        name: "Moana",
+        image: "images/disfraces/moana.jpg",
+        tags: ["moana", "disney", "princesas"]
+    },
+    {
+        name: "Princesa Sofía",
+        image: "images/disfraces/princesa-sofia.jpg",
+        tags: ["disney", "princesas", "dibujitos"]
+    },
+    {
+        name: "Rapunzel",
+        image: "images/disfraces/rapunzel-cabezon.jpg",
+        tags: ["enredados", "disney", "princesas", "tendencia"]
+    },
+    {
+        name: "Rapunzel",
+        image: "images/disfraces/rapunzel.jpg",
+        tags: ["enredados", "disney", "princesas", "tendencia"]
+    },
+    {
+        name: "Sirenita",
+        image: "images/disfraces/sirenita.jpg",
+        tags: ["disney", "princesas", "clasicos"]
+    },
+    {
+        name: "Ben 10",
+        image: "images/disfraces/ben-10.jpg",
+        tags: ["cartoon network","dibujitos","superheroes","accion","clasicos"]
+    },
+    {
+        name: "Power Ranger",
+        image: "images/disfraces/power-ranger.jpg",
+        tags: ["superheroes", "clasicos"]
+    },
+    {
+        name: "Tortuga Ninja",
+        image: "images/disfraces/tortuga-ninja.jpg",
+        tags: ["tortuga ninja", "superheroes", "clasicos"]
+    },
+    {
+        name: "Sonic",
+        image: "images/disfraces/sonic.jpg",
+        tags: ["sonic", "juego", "superheroes"]
+    },
+    {
+        name: "Stitch",
+        image: "images/disfraces/stitch.jpg",
+        tags: ["lilo y stitch", "disney", "tendencia"]
     },
     {
         name: "Blue Rainbow",
@@ -72,9 +197,19 @@ const costumes = [
         tags: ["dibujitos", "nickelodeon", "clasicos"]
     },
     {
+        name: "Woody",
+        image: "images/disfraces/woody.jpg",
+        tags: ["toy story", "disney", "pixar", "clasicos"]
+    },
+    {
         name: "Buzz Lightyear",
         image: "images/disfraces/buzz-lightyear.png",
-        tags: ["toy story", "disney", "pixar", "superheroes"]
+        tags: ["toy story", "disney", "pixar"]
+    },
+    {
+        name: "Jessie",
+        image: "images/disfraces/jessie-N.jpg",
+        tags: ["toy story", "disney", "pixar"]
     },
     {
         name: "Campanita",
@@ -87,24 +222,34 @@ const costumes = [
         tags: ["clasicos"]
     },
     {
-        name: "Capibara",
-        image: "images/disfraces/capibara.jpg",
-        tags: ["animales"]
-    },
-    {
-        name: "Capitán América",
-        image: "images/disfraces/capitan-america.png",
-        tags: ["marvel","superheroes", "vengador", "clasicos"]
-    },
-    {
         name: "Catboy",
         image: "images/disfraces/catboy.jpg",
+        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
+    },
+    {
+        name: "Owlette",
+        image: "images/disfraces/owlette.jpg",
+        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
+    },
+    {
+        name: "Gekko",
+        image: "images/disfraces/gekko.jpg",
         tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
     },
     {
         name: "Chase",
         image: "images/disfraces/chase.jpg",
         tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "perro", "tendencia"]
+    },
+    {
+        name: "Marshall",
+        image: "images/disfraces/marshall.jpg",
+        tags: ["paw patrol","patrulla canina","dibujitos","animales","perro", "tendencia"]
+    },
+    {
+        name: "Skye",
+        image: "images/disfraces/skye.jpg",
+        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "tendencia"]
     },
     {
         name: "Darth Vader",
@@ -117,6 +262,11 @@ const costumes = [
         tags: ["fortnite", "juego", "tendencia"]
     },
     {
+        name: "Messi",
+        image: "images/disfraces/messi.jpg",
+        tags: ["seleccion argentina", "futbol", "tendencia", "dibu"]
+    },
+    {
         name: "Dibu",
         image: "images/disfraces/dibu.jpg",
         tags: ["seleccion argentina", "futbol", "tendencia", "messi"]
@@ -127,29 +277,24 @@ const costumes = [
         tags: ["animales"]
     },
     {
+        name: "Capibara",
+        image: "images/disfraces/capibara.jpg",
+        tags: ["animales"]
+    },
+    {
+        name: "Oso (Masha y el Oso)",
+        image: "images/disfraces/oso.jpg",
+        tags: ["masha y el oso", "dibujitos", "animales"]
+    },
+    {
+        name: "Unicornio",
+        image: "images/disfraces/unicornio.jpg",
+        tags: ["animales"]
+    },
+    {
         name: "Dra Juguetes",
         image: "images/disfraces/dra-juguetes.jpg",
         tags: ["doctora juguetes", "disney", "dibujitos"]
-    },
-    {
-        name: "Elsa",
-        image: "images/disfraces/elsa.jpg",
-        tags: ["frozen", "disney", "princesas"]
-    },
-    {
-        name: "Elsa",
-        image: "images/disfraces/elsa-cabezon.jpg",
-        tags: ["frozen", "disney", "princesas"]
-    },
-    {
-        name: "Flash",
-        image: "images/disfraces/flash.jpg",
-        tags: ["dc", "superheroes", "liga de la justicia"]
-    },
-    {
-        name: "Gekko",
-        image: "images/disfraces/gekko.jpg",
-        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
     },
     {
         name: "Goku",
@@ -157,29 +302,9 @@ const costumes = [
         tags: ["dragon ball", "superheroes", "clasicos", "juego"]
     },
     {
-        name: "Hulk",
-        image: "images/disfraces/hulk.jpg",
-        tags: ["marvel","superheroes","avenger", "clasicos"]
-    },
-    {
-        name: "Iron Man",
-        image: "images/disfraces/iron-man.jpg",
-        tags: ["marvel","superheroes","avenger", "clasicos"]
-    },
-    {
         name: "Jake el Pirata",
         image: "images/disfraces/jake-el-pirata.jpg",
         tags: ["disney","dibujitos"]
-    },
-    {
-        name: "Jazmín",
-        image: "images/disfraces/jazmin.jpg",
-        tags: ["aladdin", "aladin", "disney", "princesas"]
-    },
-    {
-        name: "Jessie",
-        image: "images/disfraces/jessie-N.jpg",
-        tags: ["toy story", "disney", "pixar"]
     },
     {
         name: "Kitty (clásica)",
@@ -199,27 +324,17 @@ const costumes = [
     {
         name: "Ladybug",
         image: "images/disfraces/ladybug.jpg",
-        tags: ["miraculous", "superheroes", "tendencia", "dibujitos"]
+        tags: ["miraculous", "miraculus", "superheroes", "tendencia", "dibujitos"]
+    },
+    {
+        name: "Mario",
+        image: "images/disfraces/mario.jpg",
+        tags: ["mario bros","nintendo","juego","clasicos", "luigi"]
     },
     {
         name: "Luigi",
         image: "images/disfraces/luigi.jpg",
         tags: ["mario bros", "nintendo", "juego", "clasicos"]
-    },
-    {
-        name: "Maléfica",
-        image: "images/disfraces/malefica.jpg",
-        tags: ["la bella durmiente", "disney", "villano"]
-    },
-    {
-        name: "Mario",
-        image: "images/disfraces/mario.jpg",
-        tags: ["mario bros","nintendo","juego","clasicos"]
-    },
-    {
-        name: "Marshall",
-        image: "images/disfraces/marshall.jpg",
-        tags: ["paw patrol","patrulla canina","dibujitos","animales","perro", "tendencia"]
     },
     {
         name: "Merlín",
@@ -232,11 +347,6 @@ const costumes = [
         tags: ["wednesday", "tendencia"]
     },
     {
-        name: "Messi",
-        image: "images/disfraces/messi.jpg",
-        tags: ["seleccion argentina", "futbol", "tendencia", "dibu"]
-    },
-    {
         name: "Mickey (clásico)",
         image: "images/disfraces/mickey-clasico.jpg",
         tags: ["disney", "clasicos", "raton", "mouse", "minnie"]
@@ -247,49 +357,19 @@ const costumes = [
         tags: ["disney", "clasicos", "raton", "mouse", "minnie"]
     },
     {
-        name: "Minion",
-        image: "images/disfraces/minion.jpg",
-        tags: ["mi villano favorito", "tendencia"]
-    },
-    {
         name: "Minnie",
         image: "images/disfraces/minnie.jpg",
         tags: ["disney", "clasicos"]
     },
     {
-        name: "Mirabel",
-        image: "images/disfraces/mirabel.jpg",
-        tags: ["encanto", "disney", "princesas"]
-    },
-    {
-        name: "Moana",
-        image: "images/disfraces/moana.jpg",
-        tags: ["moana", "disney", "princesas"]
-    },
-    {
-        name: "Mujer Maravilla",
-        image: "images/disfraces/mujer-maravilla.jpg",
-        tags: ["dc", "superheroes", "liga de la justicia"]
+        name: "Minion",
+        image: "images/disfraces/minion.jpg",
+        tags: ["mi villano favorito", "tendencia"]
     },
     {
         name: "Muñeca Lol",
         image: "images/disfraces/muñeca-lol.jpg",
         tags: ["lol surprise"]
-    },
-    {
-        name: "Olaf",
-        image: "images/disfraces/olaf.jpg",
-        tags: ["frozen", "disney"]
-    },
-    {
-        name: "Oso (Masha y el Oso)",
-        image: "images/disfraces/oso.jpg",
-        tags: ["masha y el oso", "dibujitos", "animales"]
-    },
-    {
-        name: "Owlette",
-        image: "images/disfraces/owlette.jpg",
-        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
     },
     {
         name: "Papá Noel",
@@ -312,34 +392,9 @@ const costumes = [
         tags: ["peppa pig", "dibujitos", "animales", "clasicos"]
     },
     {
-        name: "Payaso Plim Plim",
-        image: "images/disfraces/plim-plim.jpg",
-        tags: ["dibujitos", "clasicos"]
-    },
-    {
         name: "Pocoyó",
         image: "images/disfraces/pocoyo.jpg",
         tags: ["dibujitos"]
-    },
-    {
-        name: "Power Ranger",
-        image: "images/disfraces/power-ranger.jpg",
-        tags: ["superheroes", "clasicos"]
-    },
-    {
-        name: "Princesa Sofía",
-        image: "images/disfraces/princesa-sofia.jpg",
-        tags: ["disney", "princesas", "dibujitos"]
-    },
-    {
-        name: "Rapunzel",
-        image: "images/disfraces/rapunzel-cabezon.jpg",
-        tags: ["enredados", "disney", "princesas", "tendencia"]
-    },
-    {
-        name: "Rapunzel",
-        image: "images/disfraces/rapunzel.jpg",
-        tags: ["enredados", "disney", "princesas", "tendencia"]
     },
     {
         name: "Sapo Pepe",
@@ -347,69 +402,14 @@ const costumes = [
         tags: ["animales", "clasicos"]
     },
     {
-        name: "Sirenita",
-        image: "images/disfraces/sirenita.jpg",
-        tags: ["disney", "princesas", "clasicos"]
-    },
-    {
-        name: "Skye",
-        image: "images/disfraces/skye.jpg",
-        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "tendencia"]
-    },
-    {
-        name: "Sonic",
-        image: "images/disfraces/sonic.jpg",
-        tags: ["sonic", "juego"]
-    },
-    {
-        name: "Spiderman",
-        image: "images/disfraces/spiderman.jpg",
-        tags: ["marvel", "superheroes", "avenger", "clasicos"]
-    },
-    {
-        name: "Stitch",
-        image: "images/disfraces/stitch.jpg",
-        tags: ["lilo y stitch", "disney", "tendencia"]
-    },
-    {
         name: "Sullivan",
         image: "images/disfraces/sullivan.jpg",
         tags: ["monster inc", "disney", "pixar"]
     },
     {
-        name: "Superman",
-        image: "images/disfraces/superman.jpg",
-        tags: ["dc", "superheroes", "liga de la justicia", "clasicos", "tendencia"]
-    },
-    {
-        name: "Tortuga Ninja",
-        image: "images/disfraces/tortuga-ninja.jpg",
-        tags: ["tortuga ninja", "superheroes", "clasicos"]
-    },
-    {
-        name: "Unicornio",
-        image: "images/disfraces/unicornio.jpg",
-        tags: ["animales"]
-    },
-    {
-        name: "Vaca Lola",
-        image: "images/disfraces/vaca-lola.jpg",
-        tags: ["granja de zenon", "dibujitos", "animales", "clasicos"]
-    },
-    {
         name: "Vampirina",
         image: "images/disfraces/vampirina.jpg",
         tags: ["disney", "dibujitos"]
-    },
-    {
-        name: "Woody",
-        image: "images/disfraces/woody.jpg",
-        tags: ["toy story", "disney", "pixar", "clasicos"]
-    },
-    {
-        name: "Zenón",
-        image: "images/disfraces/zenon.jpg",
-        tags: ["granja de zenon", "dibujitos", "clasicos"]
     },
     {
         name: "Zombie",
