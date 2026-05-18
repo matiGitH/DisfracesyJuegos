@@ -15,11 +15,15 @@
   align-items: center;
 } 
 
-.nav-blue{
+.nav-blue {
   --nav-bg: rgb(var(--blue-rgb));
   --nav-shadow: rgba(0, 0, 0, 0.3);
   --nav-text: white;
   --nav-text2: white;
+
+  --nav-tiktok-bg: rgb(var(--blue-rgb));
+  --nav-tiktok-border-size: 2px;
+  --nav-tiktok-border-color: rgba(255, 255, 255, 1);
 
   --nav-ig-bg: rgb(var(--blue-rgb));
   --nav-ig-border-size: 2px;

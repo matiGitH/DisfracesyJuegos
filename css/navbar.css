@@ -8,7 +8,7 @@
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: .5rem 2rem;
+  padding: .9rem 2rem;
   background: var(--nav-bg);
   box-shadow: 0 2px 4px var(--nav-shadow);
   top: 0;
@@ -55,12 +55,12 @@
   align-items: center;
   justify-content: center;
 
-  margin-right: 0.5rem;
+  margin-right: 0.6rem;
 }
 
 .logo .logo-img img {
   display: block;
-  width: 4rem;
+  width: 3.6rem;
 
   filter:
     drop-shadow(0 2px 4px rgba(0,0,0,0.10))
@@ -230,6 +230,7 @@
   position: relative;
   display: flex;
   align-items: center;
+  gap: 0.5rem;
 
   background: var(--nav-wsp-bg);
   color: var(--nav-links-color);
@@ -257,7 +258,6 @@
   border: 2px solid var(--nav-wsp-border-color);
   border-radius: 999px;
 
-  /* 🔹 oculto inicialmente */
   clip-path: inset(0% 50% 0% 50%);
 
   transition: clip-path 0.5s ease;
@@ -266,14 +266,13 @@
 }
 
 .whatsapp-btn:hover::before {
-  /* 🔹 revela todo el contorno */
   clip-path: inset(0 0 0 0);
 }
 
 .whatsapp-icon {
   display: flex;
   align-items: center;
-  width: 2.5rem;
+  width: 1.6rem;
 }
 
 .whatsapp-icon img {
@@ -285,7 +284,10 @@
   letter-spacing: 0.5px;
 }
 
-/* BACK BUTTON */
+/* =========================
+   BACK BUTTON
+========================= */
+
 .back-btn {
   display: none;
   align-items: center;
@@ -324,4 +326,51 @@
 
 .back-btn:active {
   transform: scale(0.94) translateX(-1px);
+}
+
+/* ========================= */
+/* RESPONSIVE — MOBILE       */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: .9rem 1.2rem;
+  }
+
+  /* Solo ícono, sin texto */
+  .logo-text {
+    display: none;
+  }
+
+  .logo .logo-img img {
+    width: 3.8rem;
+  }
+
+  .nav-links {
+    gap: 0.4rem;
+  }
+
+  /* Ocultar textos de botones */
+  .tiktok-text,
+  .instagram-text,
+  .whatsapp-text {
+    display: none;
+  }
+
+  /* Botones icon-only */
+  .tiktok-btn,
+  .instagram-btn,
+  .whatsapp-btn {
+    padding: 0.65rem;
+    margin-right: 0;
+  }
+
+  /* Igualar tamaño de íconos */
+  .tiktok-icon,
+  .instagram-icon,
+  .whatsapp-icon {
+    width: 1.5rem;
+  }
+
 }

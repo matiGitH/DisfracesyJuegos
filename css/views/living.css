@@ -1,16 +1,20 @@
-.nav-green{
-  --nav-bg: rgb(var(--green-rgb));
-  --nav-shadow: rgba(0, 0, 0, 0.3);
-  --nav-text: white;
-  --nav-text2: white;
+.nav-green {
+    --nav-bg: rgb(var(--green-rgb));
+    --nav-shadow: rgba(0, 0, 0, 0.3);
+    --nav-text: white;
+    --nav-text2: white;
 
-  --nav-ig-bg: rgb(var(--green-rgb));
-  --nav-ig-border-size: 2px;
-  --nav-ig-border-color: rgba(255, 255, 255, 1);
+    --nav-tiktok-bg: rgb(var(--green-rgb));
+    --nav-tiktok-border-size: 2px;
+    --nav-tiktok-border-color: rgba(255, 255, 255, 1);
 
-  --nav-wsp-bg: rgb(var(--green-rgb));
-  --nav-wsp-border-color: rgba(255, 255, 255, 1);
-  --nav-wsp-color: white;
+    --nav-ig-bg: rgb(var(--green-rgb));
+    --nav-ig-border-size: 2px;
+    --nav-ig-border-color: rgba(255, 255, 255, 1);
+
+    --nav-wsp-bg: rgb(var(--green-rgb));
+    --nav-wsp-border-color: rgba(255, 255, 255, 1);
+    --nav-wsp-color: white;
 }
 
 /* =========================

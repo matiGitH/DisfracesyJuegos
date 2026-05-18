@@ -617,3 +617,64 @@ html, body {
     background-color: var(--accent-bg);
 
 }
+
+/* =========================
+   HERO — MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "text   text"
+      "red    yellow"
+      "blue   blue"
+      "orange green";
+    min-height: auto;
+    margin-top: 5rem;
+    padding-bottom: 2rem;
+    justify-items: center;
+    align-items: center;
+  }
+
+  .hero-text {
+    grid-area: text;
+    margin-top: 0;
+    padding: 1.5rem 1.2rem;
+  }
+
+  .hero-text h2 { font-size: 1.5rem; }
+  .hero-text p  { font-size: 0.95rem; }
+
+  /* Sacar posicionamiento absoluto */
+  .container {
+    position: relative;
+    width: 48vw;
+    top: auto;
+    left: auto;
+    transform: none;
+  }
+
+  /* Grid areas */
+  .red.container    { grid-area: red; }
+  .yellow.container { grid-area: yellow; }
+  .orange.container { grid-area: orange; }
+  .green.container  { grid-area: green; rotate: 0deg; }
+
+  .blue.container {
+    grid-area: blue;
+    width: 65vw;
+  }
+
+  /* Resetear overrides de spans */
+  .blue.container span,
+  .orange.container span,
+  .green.container span {
+    top: 50%;
+  }
+
+  .green.container span  { rotate: 0deg; }
+
+}

@@ -30,20 +30,24 @@
         0 18px 40px rgba(var(--accent-color-rgb), .18);
 }
 
-.nav-red{
-  --nav-bg: rgb(var(--red-rgb));
-  --nav-shadow: rgba(0, 0, 0, 0.3);
-  --nav-text: white;
-  --nav-text2: white;
+.nav-red {
+    --nav-bg: rgb(var(--red-rgb));
+    --nav-shadow: rgba(0, 0, 0, 0.3);
+    --nav-text: white;
+    --nav-text2: white;
 
-  --nav-ig-bg: rgb(var(--red-rgb));
-  --nav-ig-border-size: 2px;
-  --nav-ig-border-color: rgba(255, 255, 255, 1);
+    --nav-tiktok-bg: rgb(var(--red-rgb));
+    --nav-tiktok-border-size: 2px;
+    --nav-tiktok-border-color: rgba(255, 255, 255, 1);
 
-  --nav-wsp-bg: rgb(var(--red-rgb));
-  --nav-wsp-border-color: rgba(255, 255, 255, 1);
-  --nav-wsp-color: white;
-  --nav-links-inset-opacity: 0;
+    --nav-ig-bg: rgb(var(--red-rgb));
+    --nav-ig-border-size: 2px;
+    --nav-ig-border-color: rgba(255, 255, 255, 1);
+
+    --nav-wsp-bg: rgb(var(--red-rgb));
+    --nav-wsp-border-color: rgba(255, 255, 255, 1);
+    --nav-wsp-color: white;
+    --nav-links-inset-opacity: 0;
 }
 
 
