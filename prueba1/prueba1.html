@@ -1,204 +1,468 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>Animaciones</title>
+<title>Navbar Ideas</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="prueba1.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f7fbff;
+    font-family:"Poppins", sans-serif;
+    color:#2b2b2b;
+    padding:2rem;
+}
+
+.demo-wrapper{
+    display:flex;
+    flex-direction:column;
+    gap:3rem;
+
+    width:min(1100px, 100%);
+    margin:auto;
+}
+
+.demo-title{
+    font-family:"Fredoka", sans-serif;
+    font-size:2.5rem;
+    margin-bottom:.5rem;
+}
+
+.demo-subtitle{
+    color:#666;
+    margin-bottom:2rem;
+}
+
+.option-block{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+.option-label{
+    font-weight:700;
+    color:#24acfa;
+}
+
+.fake-page{
+    border-radius:32px;
+    overflow:hidden;
+    background:white;
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.08);
+}
+
+.navbar{
+    height:82px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 2rem;
+
+    background:white;
+
+    border-bottom:
+        1px solid rgba(0,0,0,.06);
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.logo-circle{
+    width:52px;
+    height:52px;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgb(36,172,250),
+            rgb(125,228,42)
+        );
+
+    flex-shrink:0;
+}
+
+.brand{
+    font-family:"Fredoka", sans-serif;
+    font-size:1.5rem;
+    font-weight:600;
+}
+
+.brand span{
+    color:rgb(252,226,47);
+}
+
+/* fake content */
+
+.content{
+    padding:3rem 2rem;
+    min-height:220px;
+}
+
+.content h2{
+    font-family:"Fredoka", sans-serif;
+    font-size:2.5rem;
+    margin-bottom:1rem;
+}
+
+.content p{
+    max-width:650px;
+    line-height:1.7;
+    color:#555;
+}
+
+/* =========================
+   OPTION 1
+========================= */
+
+.back-button{
+    display:flex;
+    align-items:center;
+    gap:.7rem;
+
+    padding:.7rem 1rem;
+
+    border:none;
+    border-radius:999px;
+
+    background:
+        rgba(36,172,250,.10);
+
+    color:
+        rgb(36,172,250);
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+}
+
+.back-button:hover{
+
+    transform:
+        translateY(-2px);
+
+    background:
+        rgba(36,172,250,.18);
+}
+
+.arrow{
+    font-size:1.1rem;
+}
+
+/* =========================
+   OPTION 2
+========================= */
+
+.logo-home{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+
+    text-decoration:none;
+    color:inherit;
+}
+
+.home-pill{
+
+    padding:.5rem .9rem;
+
+    border-radius:999px;
+
+    background:
+        rgba(125,228,42,.12);
+
+    color:
+        rgb(70,150,20);
+
+    font-size:.9rem;
+    font-weight:700;
+}
+
+/* =========================
+   OPTION 3
+========================= */
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.mini-home{
+
+    width:44px;
+    height:44px;
+
+    border:none;
+    border-radius:14px;
+
+    background:
+        rgba(255,145,76,.14);
+
+    color:
+        rgb(254,145,76);
+
+    font-size:1.2rem;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+}
+
+.mini-home:hover{
+
+    transform:
+        translateY(-2px);
+
+    background:
+        rgba(255,145,76,.24);
+}
+
+/* =========================
+   OPTION 4
+========================= */
+
+.breadcrumb{
+    display:flex;
+    align-items:center;
+    gap:.7rem;
+
+    font-weight:600;
+}
+
+.breadcrumb-home{
+
+    color:
+        rgb(36,172,250);
+}
+
+.breadcrumb-current{
+
+    color:#666;
+}
+
+.breadcrumb-separator{
+    color:#aaa;
+}
+
+</style>
 </head>
 <body>
 
-<main id="view-disfraces">
+<div class="demo-wrapper">
 
-    <section id="view-nosotros">
+    <div>
+        <h1 class="demo-title">
+            Opciones para el botón de volver
+        </h1>
 
-        <!-- HERO -->
+        <p class="demo-subtitle">
+            Manteniendo el estilo moderno y colorido de tu sitio.
+        </p>
+    </div>
 
-        <section class="nos-hero">
+    <!-- OPTION 1 -->
 
-            <div class="nos-hero-text">
+    <section class="option-block">
 
-                <span class="nos-kicker">
-                    DisfracesyJuegos
-                </span>
+        <div class="option-label">
+            Opción 1 — Botón “Volver” separado (la más clara)
+        </div>
 
-                <h1>
-                    Más de 15 años acompañando eventos
-                </h1>
+        <div class="fake-page">
 
-                <p>
-                    Empezamos como un proyecto familiar y con el tiempo
-                    nos convertimos en una forma de ayudar a que cada
-                    cumpleaños, reunión o festejo tenga algo especial.
-                </p>
+            <header class="navbar">
 
-            </div>
+                <div class="logo-area">
 
-            <div class="nos-hero-image">
-                FOTO
-            </div>
+                    <div class="logo-circle"></div>
 
-        </section>
-
-
-        <!-- STORY BLOCK 1 -->
-
-        <section class="nos-story-grid">
-
-            <article class="nos-story-card large-text">
-
-                <span class="nos-label">
-                    Lo que hacemos
-                </span>
-
-                <h2>
-                    Queremos que organizar un evento sea más simple
-                </h2>
-
-                <p>
-                    Reunimos distintas opciones para fiestas y eventos
-                    en un solo lugar: disfraces, globos, livings y
-                    animaciones. La idea siempre fue ofrecer soluciones
-                    prácticas y accesibles para quienes quieren festejar
-                    sin complicarse.
-                </p>
-
-            </article>
-
-            <article class="nos-story-card image-card">
-                FOTO CLIENTES
-            </article>
-
-        </section>
-
-
-        <!-- STORY BLOCK 2 -->
-
-        <section class="nos-story-grid reverse">
-
-            <article class="nos-story-card image-card">
-                FOTO EVENTO
-            </article>
-
-            <article class="nos-story-card">
-
-                <span class="nos-label">
-                    Nuestra forma de trabajar
-                </span>
-
-                <h2>
-                    Atención cercana y trato humano
-                </h2>
-
-                <p>
-                    Al ser un emprendimiento familiar, valoramos mucho
-                    la confianza y el trato directo con cada cliente.
-                    Nos gusta acompañar cada consulta de manera simple,
-                    clara y personalizada.
-                </p>
-
-            </article>
-
-        </section>
-
-
-        <!-- VALUES -->
-
-        <section class="nos-values">
-
-            <div class="nos-values-header">
-
-                <span class="nos-label">
-                    Lo que valoramos
-                </span>
-
-                <h2>
-                    Cosas simples que para nosotros importan mucho
-                </h2>
-
-            </div>
-
-            <div class="nos-values-grid">
-
-                <article class="nos-value-card">
-
-                    <div class="nos-value-icon">
-                        ★
+                    <div class="brand">
+                        Disfraces<span>yJuegos</span>
                     </div>
 
-                    <h3>
-                        Responsabilidad
-                    </h3>
+                </div>
 
-                    <p>
-                        Cuidamos la puntualidad y el estado
-                        de cada producto.
-                    </p>
+                <button class="back-button">
+                    <span class="arrow">←</span>
+                    Volver al inicio
+                </button>
 
-                </article>
+            </header>
 
-                <article class="nos-value-card">
+            <div class="content">
+                <h2>Vista de Globos</h2>
 
-                    <div class="nos-value-icon">
-                        ♥
-                    </div>
-
-                    <h3>
-                        Cercanía
-                    </h3>
-
-                    <p>
-                        Nos gusta mantener una atención
-                        cálida y directa.
-                    </p>
-
-                </article>
-
-                <article class="nos-value-card">
-
-                    <div class="nos-value-icon">
-                        ✦
-                    </div>
-
-                    <h3>
-                        Experiencia
-                    </h3>
-
-                    <p>
-                        Más de una década trabajando
-                        en eventos y fiestas.
-                    </p>
-
-                </article>
-
+                <p>
+                    Esta opción mantiene intacta la identidad visual del logo
+                    y agrega un CTA súper explícito para regresar.
+                </p>
             </div>
 
-        </section>
-
-
-        <!-- FINAL -->
-
-        <section class="nos-final-box">
-
-            <h2>
-                Gracias por acompañarnos
-            </h2>
-
-            <p>
-                Cada evento es distinto, y nos alegra poder seguir
-                formando parte de tantos momentos importantes.
-            </p>
-
-        </section>
+        </div>
 
     </section>
-</main>
+
+    <!-- OPTION 2 -->
+
+    <section class="option-block">
+
+        <div class="option-label">
+            Opción 2 — Mantener logo + pill “Inicio”
+        </div>
+
+        <div class="fake-page">
+
+            <header class="navbar">
+
+                <a class="logo-home" href="#">
+
+                    <div class="logo-circle"></div>
+
+                    <div class="brand">
+                        Disfraces<span>yJuegos</span>
+                    </div>
+
+                    <div class="home-pill">
+                        Inicio
+                    </div>
+
+                </a>
+
+            </header>
+
+            <div class="content">
+                <h2>Vista de Living</h2>
+
+                <p>
+                    Muy elegante y minimalista. Hace entender que toda la zona
+                    izquierda sirve para volver.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OPTION 3 -->
+
+    <section class="option-block">
+
+        <div class="option-label">
+            Opción 3 — Flecha visual + marca
+        </div>
+
+        <div class="fake-page">
+
+            <header class="navbar">
+
+                <div class="nav-left">
+
+                    <button class="mini-home">
+                        ←
+                    </button>
+
+                    <div class="logo-area">
+
+                        <div class="logo-circle"></div>
+
+                        <div class="brand">
+                            Disfraces<span>yJuegos</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="content">
+                <h2>Vista de Disfraces</h2>
+
+                <p>
+                    Se siente más “app moderna”. La flecha queda clarísima,
+                    pero sacrifica un poco de limpieza visual.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OPTION 4 -->
+
+    <section class="option-block">
+
+        <div class="option-label">
+            Opción 4 — Breadcrumb elegante
+        </div>
+
+        <div class="fake-page">
+
+            <header class="navbar">
+
+                <div class="breadcrumb">
+
+                    <span class="breadcrumb-home">
+                        Inicio
+                    </span>
+
+                    <span class="breadcrumb-separator">
+                        /
+                    </span>
+
+                    <span class="breadcrumb-current">
+                        Animaciones
+                    </span>
+
+                </div>
+
+                <div class="logo-area">
+
+                    <div class="logo-circle"></div>
+
+                    <div class="brand">
+                        Disfraces<span>yJuegos</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="content">
+                <h2>Vista de Animaciones</h2>
+
+                <p>
+                    Más profesional y web-like. Muy útil porque además le dice
+                    al usuario exactamente dónde está parado.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
 
 </body>
 </html>

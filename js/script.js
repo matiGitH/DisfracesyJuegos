@@ -60,6 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const nav = document.querySelector(".navbar");
             const colorName = targetView.getAttribute("color");
             nav.classList.add("nav-" + colorName);
+            nav.classList.add("nav-in-view");
 
             // Scroll to top
             window.scrollTo(0, 0);
@@ -109,6 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const nav = document.querySelector(".navbar");
     const colorName = targetView.getAttribute("color");
     if (colorName) nav.classList.add("nav-" + colorName);
+    nav.classList.add("nav-in-view");
 });
 
 // Gestiona hashes y views para navegar entre URLs
@@ -148,6 +150,7 @@ window.addEventListener("popstate", () => {
         nav.className = "navbar";
         const colorName = targetView.getAttribute("color");
         if (colorName) nav.classList.add("nav-" + colorName);
+        nav.classList.add("nav-in-view");
         requestAnimationFrame(() => {
         nav.classList.remove("no-transition");
 }       );
@@ -160,6 +163,38 @@ document.fonts.ready.then(() => {
     requestAnimationFrame(() => {
         document.body.classList.remove("no-transition");
     });
+});
+
+// =========================
+// BACK BUTTONS
+// =========================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const backButtons = document.querySelectorAll(
+        ".back-btn, .an-back-button"
+    );
+
+    backButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            // Scroll to top
+            window.scrollTo({
+                top: 0,
+                behavior: "instant"
+            });
+
+            // Navigate to homepage
+            history.pushState(null, "", location.pathname);
+
+            window.dispatchEvent(
+                new PopStateEvent("popstate", { state: null })
+            );
+        });
+
+    });
+
 });
 
 
