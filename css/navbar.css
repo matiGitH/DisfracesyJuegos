@@ -1,4 +1,7 @@
-/* NAVBAR */
+/* =========================
+   NAVBAR
+========================= */
+
 .navbar {
   position: fixed;
   display: flex;
@@ -23,7 +26,10 @@
   gap: 0.5rem;
 }
 
-/* LOGO */
+/* =========================
+   LOGO (nav left)
+========================= */
+
 .logo {
   display: flex;
   flex-direction: row;
@@ -44,7 +50,6 @@
     opacity 0.2s ease;
 }
 
-/* imagen */
 .logo .logo-img {
   display: flex;
   align-items: center;
@@ -57,7 +62,6 @@
   display: block;
   width: 4rem;
 
-  /* profundidad más moderna */
   filter:
     drop-shadow(0 2px 4px rgba(0,0,0,0.10))
     drop-shadow(0 1px 1px rgba(255,255,255,0.35));
@@ -67,11 +71,8 @@
     filter 0.25s ease;
 }
 
-/* texto */
 .logo-text {
   color: var(--nav-text);
-
-  /* sombra menos dura y más moderna */
   text-shadow:
     0 1px 2px rgba(0,0,0,0.12);
 }
@@ -80,12 +81,10 @@
   color: var(--nav-text2);
 }
 
-/* interacción */
 .logo:hover {
   transform: scale(1.03);
 }
 
-/* pequeña rotación juguetona */
 .logo:hover .logo-img img {
   transform: rotate(-6deg) scale(1.05);
 
@@ -99,14 +98,18 @@
   gap: 1rem;
 }
 
-.instagram-btn {
+/* =========================
+   TIKTOK BUTTON
+========================= */
+
+.tiktok-btn {
   position: relative;
   display: flex;
   align-items: center;
   gap: 0.5rem;
 
-  background: var(--nav-ig-bg);
-  color: var(--nav-wsp-color);
+  background: var(--nav-tiktok-bg);
+  color: var(--nav-links-color);
   text-decoration: none;
 
   padding: .7rem 1rem;
@@ -114,15 +117,74 @@
 
   font: 500 1rem "Poppins", sans-serif;
 
-  box-shadow: 0 3px 7px rgba(var(--nav-ig-shadow-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
+  transition: transform 0.25s ease;
+  margin-right: 1rem;
+}
 
-  transition: all 0.25s ease;
+.tiktok-btn:hover {
+  transform: scale(1.08);
+}
+
+.tiktok-btn::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 999px;
+
+  clip-path: inset(0% 50% 0% 50%);
+
+  transition: clip-path 0.5s ease;
+
+  pointer-events: none;
+}
+
+.tiktok-btn:hover::before {
+  clip-path: inset(0 0 0 0);
+}
+
+.tiktok-icon {
+  display: flex;
+  align-items: center;
+  width: 1.6rem;
+}
+
+.tiktok-icon img {
+  width: 100%;
+}
+
+.tiktok-text {
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
+
+/* =========================
+   INSTAGRAM BUTTON
+========================= */
+
+.instagram-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  background: var(--nav-ig-bg);
+  color: var(--nav-links-color);
+  text-decoration: none;
+
+  padding: .7rem 1rem;
+  border-radius: 999px;
+
+  font: 500 1rem "Poppins", sans-serif;
+
+  transition: transform 0.25s ease;
   margin-right: 1rem;
 }
 
 .instagram-btn:hover {
   transform: scale(1.08);
-  box-shadow: 0 4px 10px rgba(var(--nav-ig-shadow-hover-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 }
 
 .instagram-btn::before {
@@ -131,10 +193,9 @@
   position: absolute;
   inset: 0;
 
-  border: 2px solid var(--nav-wsp-border-color);
+  border: var(--nav-ig-border-size) solid var(--nav-ig-border-color);
   border-radius: 999px;
 
-  /* 🔹 oculto inicialmente */
   clip-path: inset(0% 50% 0% 50%);
 
   transition: clip-path 0.5s ease;
@@ -143,7 +204,6 @@
 }
 
 .instagram-btn:hover::before {
-  /* 🔹 revela todo el contorno */
   clip-path: inset(0 0 0 0);
 }
 
@@ -162,13 +222,17 @@
   letter-spacing: 0.5px;
 }
 
+/* =========================
+   WHATSAPP BUTTON
+========================= */
+
 .whatsapp-btn {
   position: relative;
   display: flex;
   align-items: center;
 
   background: var(--nav-wsp-bg);
-  color: var(--nav-wsp-color);
+  color: var(--nav-links-color);
   text-decoration: none;
 
   padding: .2rem 1rem;
@@ -176,15 +240,12 @@
 
   font: 500 1rem "Poppins", sans-serif;
 
-  box-shadow: 0 3px 7px rgba(var(--nav-wsp-shadow-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
-
-  transition: all 0.25s ease;
+  transition: transform 0.25s ease;
   margin-right: 1rem;
 }
 
 .whatsapp-btn:hover {
   transform: scale(1.08);
-  box-shadow: 0 4px 10px rgba(var(--nav-wsp-shadow-hover-rgba)), inset 0 1px 0 rgba(255, 255, 255, --var(--nav-links-inset-opacity));
 }
 
 .whatsapp-btn::before {

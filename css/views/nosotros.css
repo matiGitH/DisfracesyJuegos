@@ -3,12 +3,14 @@
   --nav-shadow: rgba(0, 0, 0, 0.3);
   --nav-text: white;
   --nav-text2: white;
+
   --nav-ig-bg: rgb(var(--yellow-rgb));
-  --nav-ig-shadow-rgb: (0,0,0);
+  --nav-ig-border-size: 2px;
+  --nav-ig-border-color: rgba(255, 255, 255, 1);
+
   --nav-wsp-bg: rgb(var(--yellow-rgb));
   --nav-wsp-border-color: rgba(255, 255, 255, 1);
   --nav-wsp-color: white;
-  --nav-wsp-shadow-rgb: (0,0,0);
 }
 
 /* =========================
