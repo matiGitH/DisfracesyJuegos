@@ -618,63 +618,169 @@ html, body {
 
 }
 
-/* =========================
-   HERO — MOBILE
-========================= */
-
 @media (max-width: 768px) {
+ 
+    /* ==================================
+       HERO
+    ================================== */
+ 
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        margin-top: 5rem;
+        min-height: auto;
+        overflow: visible;
+ 
+        --splash-gap: -40vw; /* ← distancia entre splashes
+                                   negativo = se superponen
+                                   positivo = más separación  */
+    }
+ 
+    /* ==================================
+       HERO TEXT
+    ================================== */
+ 
+    .hero-text {
+        position: relative;
+        width: 100%;
+        margin-top: 0;
+        padding: 1.5rem 1.2rem;
+        text-align: center;
+        z-index: 2;
+        margin-bottom: 13rem;
+    }
+ 
+    .hero-text h2 { font-size: 2rem; }
+    .hero-text p  { font-size: 1rem; }
+ 
+    /* ==================================
+       CONTAINERS — reset compartido
+    ================================== */
+ 
+    .container {
+        position: relative;
+        width: 110vw;
+        top:  auto;
+        left: auto;
+        transform: none;
+        margin-bottom: var(--splash-gap);
+    }
+ 
+    /* ==================================
+       ORDEN vertical
+    ================================== */
+ 
+    .red.container    { order: 1; } /* Globos      */
+    .blue.container   { order: 2; } /* Disfraces   */
+    .green.container  { order: 3; } /* Living      */
+    .orange.container { order: 4; } /* Animaciones */
+    .yellow.container { order: 5; } /* Nosotros    */
+ 
+    /* ==================================
+       GLOBOS (red)
+    ================================== */
+ 
+    .red.container {
+        width: 110vw;
+        top:  auto;
+        left: 30vw;
+    }
+    .red.container span {
+        top: calc(50% + 0.2rem);
+        left: calc(50% + 0.5rem);
+        font-size: 3rem;
+    }
+ 
+    /* ==================================
+       DISFRACES (blue)
+    ================================== */
+ 
+    .blue.container {
+        width: 110vw;
+        top:  20vw;
+        left: 80vw;
+    }
+    .blue.container span {
+        top: calc(50% - 1rem);
+        left: calc(50% - 1rem);
+        font-size: 2.5rem;
+    }
+ 
+    /* ==================================
+       LIVING (green)
+    ================================== */
+ 
+    .green.container {
+        top:    43vw;
+        left:   8vw;
+        rotate: 20deg;
+    }
+    .green.container span {
+        top:       calc(50% - 1rem);
+        left: calc(50% - .3rem);
+        font-size: 3rem;
+        rotate:    -20deg;
+    }
+ 
+    /* ==================================
+       ANIMACIONES (orange)
+    ================================== */
+ 
+    .orange.container {
+        top:  40vw;
+        left: 75vw;
+        rotate: 5deg;
+    }
+    .orange.container span {
+        top:       calc(50% + 1.4rem);
+        left: calc(50% - .9rem);
+        font-size: 1.9rem;
+        rotate: -5deg;
+    }
+ 
+    /* ==================================
+       NOSOTROS (yellow)
+    ================================== */
+ 
+    .yellow.container {
+        width: 120vw;
+        top:  65vw;
+        left: 10vw;
+        rotate: 15deg;
+    }
+    .yellow.container span {
+        top: calc(50% - 1.4rem);
+        left: calc(50% + 1rem);
+        font-size: 1.9rem;
+        rotate: -15deg;
+    }
+ 
+}
 
-  .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-      "text   text"
-      "red    yellow"
-      "blue   blue"
-      "orange green";
-    min-height: auto;
-    margin-top: 5rem;
-    padding-bottom: 2rem;
-    justify-items: center;
-    align-items: center;
-  }
+/* Elimina el highlight azul al tocar */
+.container,
+.splash {
+    -webkit-tap-highlight-color: transparent;
+}
 
-  .hero-text {
-    grid-area: text;
-    margin-top: 0;
-    padding: 1.5rem 1.2rem;
-  }
+/* Cancela animación del splash al hover */
+.container:hover img {
+    animation: none;
+}
 
-  .hero-text h2 { font-size: 1.5rem; }
-  .hero-text p  { font-size: 0.95rem; }
+/* Cancela opacity y animación del span al hover */
+.container:hover span {
+    opacity: 1;
+    animation: none;
+}
 
-  /* Sacar posicionamiento absoluto */
-  .container {
-    position: relative;
-    width: 48vw;
-    top: auto;
-    left: auto;
-    transform: none;
-  }
+/* Fade out del splash */
+.container.active span {
+    opacity: 0;
+}
 
-  /* Grid areas */
-  .red.container    { grid-area: red; }
-  .yellow.container { grid-area: yellow; }
-  .orange.container { grid-area: orange; }
-  .green.container  { grid-area: green; rotate: 0deg; }
-
-  .blue.container {
-    grid-area: blue;
-    width: 65vw;
-  }
-
-  /* Resetear overrides de spans */
-  .blue.container span,
-  .orange.container span,
-  .green.container span {
-    top: 50%;
-  }
-
-  .green.container span  { rotate: 0deg; }
-
+.container span {
+    transition: opacity 0.5s ease;
 }
