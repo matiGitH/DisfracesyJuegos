@@ -757,30 +757,63 @@ html, body {
         rotate: -15deg;
     }
  
+
+
+    /* Elimina el highlight azul al tocar */
+    .container,
+    .splash {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Cancela animación del splash al hover */
+    .container:hover img {
+        animation: none;
+    }
+
+    /* Cancela opacity y animación del span al hover */
+    .container:hover span {
+        opacity: 1;
+        animation: none;
+    }
+
+    /* Fade out del splash */
+    .container.active span {
+        opacity: 0;
+    }
+
+    .container span {
+        transition: opacity 0.5s ease;
+    }
+
 }
 
-/* Elimina el highlight azul al tocar */
-.container,
-.splash {
+/* =========================
+   DISABLE HOVER ON MOBILE
+========================= */
+
+@media (hover: none) {
+
+  * {
     -webkit-tap-highlight-color: transparent;
-}
+  }
 
-/* Cancela animación del splash al hover */
-.container:hover img {
-    animation: none;
-}
+  .logo:hover,
+  .logo:hover .logo-img img,
+  .instagram-btn:hover,
+  .tiktok-btn:hover,
+  .whatsapp-btn:hover,
+  .review-card:hover,
+  .reviews-arrow:hover,
+  .li-masonry-item:hover {
 
-/* Cancela opacity y animación del span al hover */
-.container:hover span {
-    opacity: 1;
-    animation: none;
-}
+    transform: none !important;
+    animation: none !important;
+  }
 
-/* Fade out del splash */
-.container.active span {
-    opacity: 0;
-}
+  .instagram-btn:hover::before,
+  .tiktok-btn:hover::before,
+  .whatsapp-btn:hover::before {
 
-.container span {
-    transition: opacity 0.5s ease;
+    clip-path: inset(0% 50% 0% 50%) !important;
+  }
 }

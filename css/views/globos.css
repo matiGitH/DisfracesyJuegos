@@ -83,19 +83,15 @@
    HERO
 ========================= */
 
-.gl-hero{
+.gl-hero {
+    width: min(1250px, 94%);
+    margin-top: 4rem;
 
-    width:min(1250px, 94%);
-    margin-top:4rem;
-
-    display: flex;
-    justify-content: center;
-    align-items:center;
+    display: grid;
+    grid-template-columns: 55fr 45fr;
+    gap: 2rem;
+    align-items: center;
     height: calc(100vh - 3rem);
-}
-
-.gl-hero-text {
-    width: 55%;
 }
 
 .gl-hero-text h1{
@@ -173,8 +169,7 @@
         scale(1.02);
 }
 
-.gl-hero-image{
-    width: 45%;
+.gl-hero-image {
     display: flex;
     justify-content: center;
 }
@@ -182,7 +177,8 @@
 .gl-hero-image-box{
 
     aspect-ratio:1 / 1.2;
-    width: 30vw;
+    width: 100%;
+    max-width: 420px;
 
     border-radius:40px;
 
@@ -802,3 +798,141 @@
         translateY(-4px)
         scale(1.03);
 }
+
+@media (max-width: 768px) {
+ 
+    /* ==================================
+       HERO
+    ================================== */
+ 
+    .gl-hero {
+        grid-template-columns: 1fr;
+        height: auto;
+        margin-top: 5rem;
+        padding: 2rem 0;
+        gap: 1.5rem;
+    }
+ 
+    .gl-hero-text {
+        text-align: center;
+    }
+ 
+    .gl-hero-text h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+ 
+    .gl-hero-text p {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+ 
+    .gl-hero-buttons {
+        justify-content: center;
+    }
+ 
+    .gl-hero-image-box {
+        aspect-ratio: 4 / 3;  /* evita que sea demasiado alta en mobile */
+    }
+ 
+    /* ==================================
+       PROMOS
+    ================================== */
+ 
+    .gl-globos-promos {
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+    }
+ 
+    .gl-promo-header h2 {
+        font-size: 2.2rem;
+    }
+ 
+    /* ==================================
+       GLOBOS HEADER
+    ================================== */
+ 
+    .gl-globos-header {
+        font-size: 2.2rem;
+        margin-top: 2rem;
+        margin-bottom: 1.5rem;
+    }
+ 
+    /* ==================================
+       QUICK BUTTONS
+    ================================== */
+ 
+    .gl-quick-buttons {
+        gap: 0.6rem;
+        margin-bottom: 2.5rem;
+    }
+ 
+    .gl-quick-btn {
+        padding: 0.7rem 1rem;
+        font-size: 0.9rem;
+    }
+ 
+    /* ==================================
+       SECTION HEADERS
+    ================================== */
+ 
+    .gl-globos-section {
+        margin-bottom: 3rem;
+    }
+ 
+    .gl-section-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+ 
+    .gl-section-header p {
+        max-width: 100%;
+    }
+ 
+    .gl-header-prices {
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+ 
+    .gl-price-tag {
+        font-size: 0.9rem;
+        padding: 0.7rem 1rem;
+    }
+ 
+    /* ==================================
+       CAROUSEL
+    ================================== */
+ 
+    .gl-carrousel {
+        max-height: 55vh;
+        padding: 0.5rem 0.3rem 1rem;
+    }
+ 
+    /* Cards verticales: más anchas en mobile para swipe cómodo */
+    .gl-image-container {
+        width: clamp(200px, 60vw, 280px);
+        height: calc(55vh - 2rem);
+    }
+ 
+    /* Cards horizontales */
+    .gl-image-container-hor {
+        height: clamp(160px, 40vw, 260px);
+        width: calc(55vh - 2rem);
+    }
+ 
+    /* En mobile el swipe es nativo, los botones sobran */
+    .gl-carrousel-btn {
+        display: none;
+    }
+ 
+    /* ==================================
+       CTA FINAL
+    ================================== */
+ 
+    .gl-final-cta {
+        border-radius: 24px;
+        padding: 2.5rem 1.5rem;
+        margin: 1rem 0 3rem;
+    }
+ 
+}
+ 
