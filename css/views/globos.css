@@ -429,7 +429,7 @@
 
     transition:.25s ease;
 
-    box-shadow: 0 8px 20px rgba(var(--accent-color-rgb), .08);
+    box-shadow: 0 4px 10px rgba(var(--accent-color-rgb), .12);
 }
 
 .gl-quick-btn:hover{
@@ -593,7 +593,8 @@
     transition: transform .25s ease, box-shadow .25s ease;
 }
 
-.gl-image-container:hover {
+.gl-image-container:hover,
+.gl-image-container-hor:hover {
     transform: translateY(-4px);
     box-shadow: 0 18px 40px rgba(var(--accent-color-rgb), .18);
 }
@@ -933,13 +934,29 @@
 
     .gl-hero-btn,
     .gl-quick-btn,
-    .gl-final-cta-btn {
+    .gl-final-cta-btn,
+    .gl-promo-card,
+    .gl-image-container,
+    .gl-image-container-hor {
     transform: none !important;
     animation: none !important;
   }
 
+    .gl-image-container:hover,
+    .gl-image-container-hor:hover {
+        box-shadow:
+            0 10px 30px rgba(var(--accent-color-rgb), .1) !important;
+    }
+
   .gl-quick-btn {
     color: inherit !important;
     background-color: inherit !important;
+  }
+
+  .gl-quick-btn:active {
+    background: var(--accent-color) !important;
+    color:white !important;
+
+    transform: translateY(-3px) !important;
   }
 }
