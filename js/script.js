@@ -172,7 +172,7 @@ document.fonts.ready.then(() => {
 document.addEventListener("DOMContentLoaded", () => {
 
     const backButtons = document.querySelectorAll(
-        ".back-btn, .an-back-button"
+        ".back-btn, .an-back-button, .nos-back-button"
     );
 
     backButtons.forEach(button => {

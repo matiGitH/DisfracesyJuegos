@@ -373,4 +373,21 @@
     width: 1.5rem;
   }
 
-}
+  .navbar {
+    --nav-icon-size: 1.5rem;
+    /* ← tamaño en main */
+  }
+
+  .navbar.nav-in-view {
+    --nav-icon-size: 1.7rem;
+    /* ← tamaño en views */
+  }
+
+  /* Reemplazá el bloque actual que tiene width: 1.5rem fijo */
+  .tiktok-icon,
+  .instagram-icon,
+  .whatsapp-icon {
+    width: var(--nav-icon-size);
+  }
+
+  }
