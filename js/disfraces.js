@@ -12,19 +12,19 @@ const costumes = [
     {
         name: "Alegría",
         image: "images/disfraces/alegria-N.jpg",
-        tags: ["intensamente", "inside out", "pixar", "disney", "tendencia"]
+        tags: ["intensamente", "inside out", "pixar", "disney", "tendencias"]
     },
 
     {
         name: "Ana",
         image: "images/disfraces/ana-cabezon.jpg",
-        tags: ["frozen","anna","disney","princesas","tendencia"]
+        tags: ["frozen","anna","disney","princesas","tendencias"]
     },
 
     {
         name: "Ana",
         image: "images/disfraces/ana.jpg",
-        tags: ["frozen","anna","disney","princesas","tendencia"]
+        tags: ["frozen","anna","disney","princesas","tendencias"]
     },
     {
         name: "Elsa",
@@ -64,7 +64,7 @@ const costumes = [
     {
         name: "Superman",
         image: "images/disfraces/superman.jpg",
-        tags: ["dc", "superheroes", "liga de la justicia", "clasicos", "tendencia"]
+        tags: ["dc", "superheroes", "liga de la justicia", "clasicos", "tendencias"]
     },
     {
         name: "Batman",
@@ -144,12 +144,12 @@ const costumes = [
     {
         name: "Rapunzel",
         image: "images/disfraces/rapunzel-cabezon.jpg",
-        tags: ["enredados", "disney", "princesas", "tendencia"]
+        tags: ["enredados", "disney", "princesas", "tendencias"]
     },
     {
         name: "Rapunzel",
         image: "images/disfraces/rapunzel.jpg",
-        tags: ["enredados", "disney", "princesas", "tendencia"]
+        tags: ["enredados", "disney", "princesas", "tendencias"]
     },
     {
         name: "Sirenita",
@@ -179,12 +179,12 @@ const costumes = [
     {
         name: "Stitch",
         image: "images/disfraces/stitch.jpg",
-        tags: ["lilo y stitch", "disney", "tendencia"]
+        tags: ["lilo y stitch", "disney", "tendencias"]
     },
     {
         name: "Blue Rainbow",
         image: "images/disfraces/blue-rainbow.jpg",
-        tags: ["rainbow friends","roblox","juego","dibujitos","tendencia"]
+        tags: ["rainbow friends","roblox","juego","dibujitos","tendencias"]
     },
     {
         name: "Bluey",
@@ -224,32 +224,32 @@ const costumes = [
     {
         name: "Catboy",
         image: "images/disfraces/catboy.jpg",
-        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
+        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencias"]
     },
     {
         name: "Owlette",
         image: "images/disfraces/owlette.jpg",
-        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
+        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencias"]
     },
     {
         name: "Gekko",
         image: "images/disfraces/gekko.jpg",
-        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencia"]
+        tags: ["pj masks", "heroes en pijama", "dibujitos", "superheroes", "disney", "tendencias"]
     },
     {
         name: "Chase",
         image: "images/disfraces/chase.jpg",
-        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "perro", "tendencia"]
+        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "perro", "tendencias"]
     },
     {
         name: "Marshall",
         image: "images/disfraces/marshall.jpg",
-        tags: ["paw patrol","patrulla canina","dibujitos","animales","perro", "tendencia"]
+        tags: ["paw patrol","patrulla canina","dibujitos","animales","perro", "tendencias"]
     },
     {
         name: "Skye",
         image: "images/disfraces/skye.jpg",
-        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "tendencia"]
+        tags: ["paw patrol", "patrulla canina", "dibujitos", "animales", "tendencias"]
     },
     {
         name: "Darth Vader",
@@ -259,17 +259,17 @@ const costumes = [
     {
         name: "Deriva",
         image: "images/disfraces/deriva.jpg",
-        tags: ["fortnite", "juego", "tendencia"]
+        tags: ["fortnite", "juego", "tendencias"]
     },
     {
         name: "Messi",
         image: "images/disfraces/messi.jpg",
-        tags: ["seleccion argentina", "futbol", "tendencia", "dibu"]
+        tags: ["seleccion argentina", "futbol", "tendencias", "dibu"]
     },
     {
         name: "Dibu",
         image: "images/disfraces/dibu.jpg",
-        tags: ["seleccion argentina", "futbol", "tendencia", "messi"]
+        tags: ["seleccion argentina", "futbol", "tendencias", "messi"]
     },
     {
         name: "Dinosaurio",
@@ -324,7 +324,7 @@ const costumes = [
     {
         name: "Ladybug",
         image: "images/disfraces/ladybug.jpg",
-        tags: ["miraculous", "miraculus", "superheroes", "tendencia", "dibujitos"]
+        tags: ["miraculous", "miraculus", "superheroes", "tendencias", "dibujitos"]
     },
     {
         name: "Mario",
@@ -344,7 +344,7 @@ const costumes = [
     {
         name: "Merlina",
         image: "images/disfraces/merlina.jpg",
-        tags: ["wednesday", "tendencia"]
+        tags: ["wednesday", "tendencias"]
     },
     {
         name: "Mickey (clásico)",
@@ -364,7 +364,7 @@ const costumes = [
     {
         name: "Minion",
         image: "images/disfraces/minion.jpg",
-        tags: ["mi villano favorito", "tendencia"]
+        tags: ["mi villano favorito", "tendencias"]
     },
     {
         name: "Muñeca Lol",

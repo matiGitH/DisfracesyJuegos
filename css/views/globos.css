@@ -1,7 +1,5 @@
 :root{
 
-    --red-rgb: 255, 27, 28;
-
     --accent-color:
         rgb(var(--red-rgb));
 
@@ -53,30 +51,20 @@
 
 #view-globos {
 
-    font-family:"Fredoka",sans-serif;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 
-    background:#fff5f5;
+    font-family: "Fredoka", sans-serif;
+    background: #fff5f5;
+    color: var(--text);
 
-    color:var(--text);
-
-    overflow-x:hidden;
+    overflow-x: hidden;
 }
-
 
 #view-globos button {
     font-family: inherit;
-}
-
-/* =========================
-   MAIN
-========================= */
-
-#view-globos {
-
-    width:100%;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
 }
 
 /* =========================
@@ -468,6 +456,7 @@
 
     display:flex;
     justify-content: center;
+    text-align: center;
     font-size: 3rem;
 
     margin-top: 4rem;
@@ -831,7 +820,7 @@
     }
  
     .gl-hero-image-box {
-        aspect-ratio: 4 / 3;  /* evita que sea demasiado alta en mobile */
+        aspect-ratio: 1 / 1.2;
     }
  
     /* ==================================
@@ -915,10 +904,14 @@
  
     /* Cards horizontales */
     .gl-image-container-hor {
-        height: clamp(160px, 40vw, 260px);
-        width: calc(55vh - 2rem);
+
+        width:
+            clamp(240px, 72vw, 340px);
+
+        height:
+            clamp(190px, 52vw, 260px);
     }
- 
+
     /* En mobile el swipe es nativo, los botones sobran */
     .gl-carrousel-btn {
         display: none;
@@ -936,3 +929,18 @@
  
 }
  
+
+@media (hover: none) {
+
+    .gl-hero-btn,
+    .gl-quick-btn,
+    .gl-final-cta-btn {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .gl-quick-btn {
+    color: inherit !important;
+    background-color: inherit !important;
+  }
+}
