@@ -22,11 +22,9 @@
   --nav-text2: white;
 
   --nav-tiktok-bg: rgb(var(--blue-rgb));
-  --nav-tiktok-border-size: 2px;
-  --nav-tiktok-border-color: rgba(255, 255, 255, 1);
+  --nav-tiktok-border-color: rgba(255, 255, 255, 0.5);
 
   --nav-ig-bg: rgb(var(--blue-rgb));
-  --nav-ig-border-size: 2px;
   --nav-ig-border-color: rgba(255, 255, 255, 1);
 
   --nav-wsp-bg: rgb(var(--blue-rgb));

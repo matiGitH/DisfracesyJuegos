@@ -193,7 +193,7 @@
   position: absolute;
   inset: 0;
 
-  border: var(--nav-ig-border-size) solid var(--nav-ig-border-color);
+  border: 2px solid var(--nav-ig-border-color);
   border-radius: 999px;
 
   clip-path: inset(0% 50% 0% 50%);

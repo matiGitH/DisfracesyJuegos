@@ -47,8 +47,8 @@ html, body {
     --nav-tiktok-shadow-rgba: white;
 
     --nav-ig-bg: #ff2d95;
-    --nav-ig-border-size: 4px;
-    --nav-ig-border-color: rgba(180, 0, 100, 0.6);
+    --nav-ig-border-size: 2px;
+    --nav-ig-border-color: rgba(0, 0, 0, 0.5);
     --nav-ig-shadow-rgba: 255, 45, 149, 0.4;
     --nav-ig-shadow-hover-rgba: 255, 45, 149, 0.6;
 
