@@ -165,6 +165,13 @@
   line-height:1.5;
 }
 
+.dis-promo-note{
+    margin-top: .25rem;
+    font-size: .9rem;
+    font-weight: 600;
+    color: var(--blue-dark);
+}
+
 /* =========================
    CTA
 ========================= */
